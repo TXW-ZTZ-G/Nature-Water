@@ -1,0 +1,65 @@
+network,threshold,year,gain_pp,hour_cov,hour_det,same_hour
+Apalachicola Bay,2.0,2024,0.0,8,8,True
+Apalachicola Bay,3.2,2024,-0.08047376889488854,14,10,False
+Apalachicola Bay,4.0,2024,-5.950471325895304,14,10,False
+Apalachicola Bay,5.0,2024,-2.1794032144406863,16,8,False
+Ashepoo Combahee Edisto Basin,2.0,2023,0.0,8,8,True
+Ashepoo Combahee Edisto Basin,2.0,2024,0.0,8,8,True
+Ashepoo Combahee Edisto Basin,3.2,2023,0.0,8,8,True
+Ashepoo Combahee Edisto Basin,3.2,2024,-0.8754320310691722,10,8,False
+Ashepoo Combahee Edisto Basin,4.0,2023,1.7310984651429207,12,8,False
+Ashepoo Combahee Edisto Basin,4.0,2024,-2.145076184211709,12,8,False
+Ashepoo Combahee Edisto Basin,5.0,2023,2.9766609109547595,16,8,False
+Ashepoo Combahee Edisto Basin,5.0,2024,0.03549587816157301,16,8,False
+Delaware,2.0,2023,0.0,8,8,True
+Delaware,2.0,2024,0.0,8,8,True
+Delaware,3.2,2023,0.6646117956635028,12,8,False
+Delaware,3.2,2024,0.09980039282832948,12,8,False
+Delaware,4.0,2023,0.7562284060455288,12,8,False
+Delaware,4.0,2024,1.147045328866487,12,8,False
+Delaware,5.0,2023,0.8557002525135465,12,8,False
+Delaware,5.0,2024,1.6619250149690519,12,8,False
+Grand Bay,2.0,2024,0.0,10,8,False
+Grand Bay,3.2,2024,-8.745986790439243,16,8,False
+Grand Bay,4.0,2024,-9.85241220292849,16,8,False
+Grand Bay,5.0,2024,-10.275128011866835,14,8,False
+Guana Tolomato Matanzas,2.0,2024,0.0,10,10,True
+Guana Tolomato Matanzas,3.2,2023,-0.010655153694150987,8,10,False
+Guana Tolomato Matanzas,3.2,2024,-1.1051501386191673,8,10,False
+Guana Tolomato Matanzas,4.0,2023,0.0,10,10,True
+Guana Tolomato Matanzas,4.0,2024,2.423288091956894,10,8,False
+Guana Tolomato Matanzas,5.0,2023,0.9634327747912921,14,8,False
+Guana Tolomato Matanzas,5.0,2024,0.39786824066406956,14,8,False
+Jacques Cousteau,4.0,2023,-9.278747432181433,12,8,False
+Jacques Cousteau,5.0,2023,7.660319696495013,12,8,False
+Jacques Cousteau,5.0,2024,-5.531302300241981,12,8,False
+North Inlet-Winyah Bay,2.0,2023,0.0,8,8,True
+North Inlet-Winyah Bay,3.2,2023,0.0,8,8,True
+North Inlet-Winyah Bay,4.0,2023,0.0,8,8,True
+North Inlet-Winyah Bay,5.0,2023,1.9114452501914354,12,8,False
+Rookery Bay,2.0,2023,-5.756579719931899,10,8,False
+Rookery Bay,2.0,2024,2.5911352722712477,10,8,False
+Rookery Bay,3.2,2023,0.019591910377454377,14,8,False
+Rookery Bay,3.2,2024,2.4432472013318867,14,8,False
+Rookery Bay,4.0,2023,2.2378286333387454,16,8,False
+Rookery Bay,4.0,2024,3.2057611292958295,14,8,False
+Rookery Bay,5.0,2023,3.317990690738087,14,8,False
+Rookery Bay,5.0,2024,2.822007277512408,14,8,False
+San Francisco Bay,2.0,2023,0.0,8,8,True
+San Francisco Bay,2.0,2024,0.0,8,8,True
+San Francisco Bay,3.2,2023,0.0,8,8,True
+San Francisco Bay,3.2,2024,0.0,8,8,True
+San Francisco Bay,4.0,2023,0.0,8,8,True
+San Francisco Bay,4.0,2024,0.0,8,8,True
+San Francisco Bay,5.0,2023,0.0,8,8,True
+San Francisco Bay,5.0,2024,0.0,8,8,True
+Weeks Bay,2.0,2023,1.7567987867277388,10,8,False
+Weeks Bay,3.2,2023,0.0,8,8,True
+Weeks Bay,4.0,2023,0.0,8,8,True
+Weeks Bay,5.0,2023,0.7852321205367585,10,8,False
+Wells,3.2,2023,0.0,8,8,True
+Wells,3.2,2024,0.0,8,8,True
+Wells,4.0,2023,0.0,8,8,True
+Wells,4.0,2024,0.0,8,8,True
+Wells,5.0,2023,-10.707973818769648,10,8,False
+Wells,5.0,2024,0.0,8,8,True

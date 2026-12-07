@@ -1,0 +1,174 @@
+{
+ "status": "post hoc (audit round, 2026-12-03)",
+ "source": "local WQP files (clock/wqp_manifest.csv), screened by clock_run.screen/clocks (amended run)",
+ "a_amended": {
+  "jurisdictions": 38,
+  "organisations": 120,
+  "records": 573398,
+  "median_quarter_hour": "10:15",
+  "median_minute": "10:28",
+  "share_before_0900": 0.2053378366889148,
+  "share_before_0900_minutes": 0.20533783668891484
+ },
+ "a_frozen_before_dev1": {
+  "jurisdictions": 37,
+  "median_quarter_hour": "10:30",
+  "share_before_0900": 0.20540769615517618,
+  "records": 567223
+ },
+ "b_distinct_visits": 400803,
+ "b_records": 573398,
+ "c_organisation_profiles": {
+  "SDDENR_WQX": {
+   "records": 14689,
+   "passes": true,
+   "states": "Iowa;Minnesota;Nebraska;South Dakota",
+   "recorded_hour_counts": {
+    "1": 2022,
+    "2": 1816,
+    "3": 1156,
+    "4": 636,
+    "5": 306,
+    "6": 110,
+    "7": 77,
+    "8": 498,
+    "9": 1460,
+    "10": 2139,
+    "11": 2234,
+    "12": 2235
+   },
+   "tz_codes": {
+    "CDT": 8993,
+    "MDT": 4426,
+    "CST": 692,
+    "MST": 578
+   },
+   "latest_recorded": "12:59:00",
+   "earliest_recorded": "01:00:00"
+  },
+  "AZDEQ_SW": {
+   "records": 1817,
+   "passes": true,
+   "states": "Arizona;California",
+   "recorded_hour_counts": {
+    "1": 144,
+    "2": 123,
+    "3": 59,
+    "4": 35,
+    "5": 30,
+    "6": 22,
+    "7": 87,
+    "8": 269,
+    "9": 314,
+    "10": 319,
+    "11": 231,
+    "12": 184
+   },
+   "tz_codes": {
+    "MST": 1791,
+    "EST": 26
+   },
+   "latest_recorded": "12:58:00",
+   "earliest_recorded": "01:00:00"
+  },
+  "ARDEQH2O_WQX": {
+   "records": 882,
+   "passes": true,
+   "states": "Arkansas;Louisiana;Missouri;Oklahoma",
+   "recorded_hour_counts": {
+    "10": 2,
+    "11": 8,
+    "12": 20,
+    "13": 70,
+    "14": 91,
+    "15": 122,
+    "16": 148,
+    "17": 125,
+    "18": 104,
+    "19": 81,
+    "20": 52,
+    "21": 31,
+    "22": 18,
+    "23": 10
+   },
+   "tz_codes": {
+    "CDT": 882
+   },
+   "latest_recorded": "23:55:00",
+   "earliest_recorded": "10:50:00"
+  }
+ },
+ "c_orgs_in_dropped_states": {
+  "South Dakota": [
+   "MNPCA",
+   "SDDENR_WQX"
+  ],
+  "Arizona": [
+   "AZDEQ_SW",
+   "UTAHDWQ_WQX"
+  ],
+  "Arkansas": [
+   "21MSWQ_WQX",
+   "ARDEQH2O_WQX"
+  ]
+ },
+ "c_without_SD_AZ_AR": {
+  "jurisdictions": 35,
+  "organisations": 119,
+  "records": 562397,
+  "median_quarter_hour": "10:15",
+  "median_minute": "10:25",
+  "share_before_0900": 0.2081474063058419,
+  "share_before_0900_minutes": 0.2081474063058419
+ },
+ "c_rivers_all_state_clock": {
+  "gauges": 427,
+  "jurisdictions": 32,
+  "impaired": 40,
+  "impaired_jurisdictions": 16,
+  "FA_agency": 0.26852864583333336
+ },
+ "c_rivers_without_AR": {
+  "gauges": 416,
+  "jurisdictions": 31,
+  "impaired": 38,
+  "impaired_jurisdictions": 15,
+  "FA_agency": 0.2675638888888889
+ },
+ "c_rivers_gauges_by_dropped_state": {
+  "South Dakota": 0,
+  "Arizona": 0,
+  "Arkansas": 11
+ },
+ "c_reserve_sites_by_dropped_state": {
+  "South Dakota": 0,
+  "Arizona": 0,
+  "Arkansas": 0
+ },
+ "d_retrieved_jurisdictions": 50,
+ "d_rule": "clock_download.states(): jurisdictions of the river gauge candidates (rivers/river_sites.csv) and of the reserves",
+ "d_nevada_vermont": {
+  "Nevada": {
+   "retrieved": false,
+   "river_candidates": 0
+  },
+  "Vermont": {
+   "retrieved": false,
+   "river_candidates": 0
+  }
+ },
+ "d_retrieved_without_usable_clock": [
+  "Alabama",
+  "Idaho",
+  "Indiana",
+  "Kansas",
+  "Maine",
+  "Missouri",
+  "New Mexico",
+  "Puerto Rico",
+  "Rhode Island",
+  "Texas",
+  "Washington",
+  "Wyoming"
+ ]
+}

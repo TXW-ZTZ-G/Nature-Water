@@ -1,0 +1,38 @@
+{
+ "frozen_code": {
+  "_work/section_E_plan.py": "bd569fc6a85e7539382a424bfc1b02e9d5a3fdd81fb1c24678c0a40cac8257f6",
+  "_work/rivers/rivers_run.py": "799dc97d79928e6f6b2713c797d213060f3661b3707c2678c3eb4de859f9ae3f",
+  "_work/extract_E.py": "c227633a305531c821e317032a54d40a0ed5d46a112366e27dc110ef87bb7e45",
+  "_work/extract_E2.py": "ea9c221bf6514a74690e92b0008416e7e20c41717cf4b4052e06433f07f03162"
+ },
+ "other": {
+  "_work/roundC/ea_download.py": "9a4a851d13a98c33150426a796af3b77e5dbfb5ccb9e91fd28754ec0066fcdb3",
+  "_repro/data/geography/ne_10m_land.zip": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc"
+ },
+ "metadata": {
+  "stations": {
+   "sha256_decompressed": "06c1398a73342616955fce9fe24611926be6f7e006c90cd60d81a18f481bf025",
+   "bytes": 5213565,
+   "sha256_gz": "e085e6ab7207ddb1b44cd903c74f5e094e0098b2dfb2a372c375013ed3285383"
+  },
+  "measures": {
+   "sha256_decompressed": "faf36fddbc9a39aef5ef13cd0b5908c0ca586ae8c3d81120d11b61ecd3e0d54f",
+   "bytes": 3416041,
+   "sha256_gz": "1d90d2dbcced9170301a37e73708fe2655ed883d787f06e37a174a52719cb106"
+  }
+ },
+ "raw": {
+  "files": 1429,
+  "all_exist": true,
+  "all_sha256_match": true,
+  "all_newlines_equal_records_plus_1": true,
+  "newline_bytes_total": 6849655,
+  "records_total": 6848457,
+  "header_only_files": 231,
+  "extra_files_in_raw_dir": [],
+  "stations": 162,
+  "measures": 320,
+  "plan_stations_selected": 165,
+  "plan_stations_with_series": 162
+ }
+}

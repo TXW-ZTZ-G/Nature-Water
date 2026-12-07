@@ -1,0 +1,241 @@
+network,layer,year,threshold,step_minutes,season_start,season_end_exclusive,stations,station_codes,capacity,input_stations,individually_eligible,shared_days,valid_bins,sustained_days,planned_calendars,supported_calendars,calendars,event_calendars,detectable_calendars,overlap_conflicts,burden_conflicts,median_overlap_gap,median_burden_gap,reserve,scope,inventory_stations,retained_inventory_stations
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,92,35316,30,20,20,20,15,7,0,0,,,ace,independent coastal,6,6
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,92,35316,217,20,20,20,20,20,7,6,0.25,0.26164104228610957,ace,independent coastal,6,6
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,77,29567,36,20,19,19,13,6,0,0,,,ace,independent coastal,6,6
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,77,29567,188,20,19,19,19,19,9,9,0.25,0.2848124866822929,ace,independent coastal,6,6
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,96,36860,62,20,20,20,20,13,0,0,,,ace,independent coastal,6,6
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,96,36860,218,20,20,20,20,20,11,11,0.5,0.14187546461605954,ace,independent coastal,6,6
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,120,46034,91,20,20,20,20,15,2,2,0.625,0.5585808022536431,ace,independent coastal,6,6
+Ashepoo Combahee Edisto Basin,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,4,aceeiwq;acefcwq;acemcwq;acespwq,1,4,4,120,46034,270,20,20,20,20,20,10,7,0.5,0.011256113894044021,ace,independent coastal,6,6
+Apalachicola Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,3,apacpwq;apadbwq;apaebwq,1,3,3,81,23299,44,20,20,20,17,16,3,3,0.3333333333333333,0.274381741656476,apa,independent coastal,4,3
+Apalachicola Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,3,apacpwq;apadbwq;apaebwq,1,3,3,81,23299,73,20,20,20,18,17,4,4,0.5,0.38508885924657854,apa,independent coastal,4,3
+Apalachicola Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,2,apacpwq;apadbwq,1,3,2,84,16075,1,20,19,19,1,0,0,0,,,apa,independent coastal,4,3
+Apalachicola Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,2,apacpwq;apadbwq,1,3,2,84,16075,6,20,19,19,5,2,0,0,,,apa,independent coastal,4,3
+Apalachicola Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,3,apacpwq;apadbwq;apaebwq,1,3,3,81,23328,48,20,19,19,18,18,0,0,,,apa,independent coastal,4,3
+Apalachicola Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,3,apacpwq;apadbwq;apaebwq,1,3,3,81,23328,78,20,19,19,19,19,2,2,0.5,0.4570160843039378,apa,independent coastal,4,3
+Apalachicola Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,3,apacpwq;apadbwq;apaebwq,1,3,3,91,26202,49,20,18,18,15,14,0,0,,,apa,independent coastal,4,3
+Apalachicola Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,3,apacpwq;apadbwq;apaebwq,1,3,3,91,26202,81,20,18,18,17,16,1,1,0.5,0.45622435020519836,apa,independent coastal,4,3
+"Chesapeake Bay, Maryland",provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,cbmipwq;cbmmcwq;cbmocwq;cbmrrwq,1,4,4,103,39539,44,20,20,20,16,10,1,1,0.25,0.1226056945642795,cbm,discovery geography,6,6
+"Chesapeake Bay, Maryland",provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,cbmipwq;cbmmcwq;cbmocwq;cbmrrwq,1,4,4,103,39539,85,20,20,20,20,20,2,2,0.5,0.3990708893435029,cbm,discovery geography,6,6
+"Chesapeake Bay, Maryland",provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,cbmipwq;cbmmcwq;cbmocwq;cbmrrwq,1,4,4,97,37222,61,20,20,20,20,19,2,2,0.375,0.24426934097421205,cbm,discovery geography,6,6
+"Chesapeake Bay, Maryland",provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,cbmipwq;cbmmcwq;cbmocwq;cbmrrwq,1,4,4,97,37222,96,20,20,20,20,20,12,12,0.5833333333333334,0.377076411960133,cbm,discovery geography,6,6
+"Chesapeake Bay, Maryland",provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,cbm,discovery geography,6,6
+"Chesapeake Bay, Maryland",provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,cbm,discovery geography,6,6
+"Chesapeake Bay, Maryland",provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,cbm,discovery geography,6,6
+"Chesapeake Bay, Maryland",provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,cbm,discovery geography,6,6
+"Chesapeake Bay, Virginia",provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,109,41807,1,20,20,20,1,1,0,0,,,cbv,discovery geography,5,5
+"Chesapeake Bay, Virginia",provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,109,41807,41,20,20,20,15,11,0,0,,,cbv,discovery geography,5,5
+"Chesapeake Bay, Virginia",provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,97,37191,0,20,20,20,0,0,0,0,,,cbv,discovery geography,5,5
+"Chesapeake Bay, Virginia",provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,97,37191,70,20,20,20,18,14,5,5,0.25,0.06645360706097014,cbv,discovery geography,5,5
+"Chesapeake Bay, Virginia",provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,86,32937,1,20,18,18,1,0,0,0,,,cbv,discovery geography,5,5
+"Chesapeake Bay, Virginia",provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,86,32937,59,20,18,18,16,14,3,3,0.25,0.1892766508397843,cbv,discovery geography,5,5
+"Chesapeake Bay, Virginia",provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,104,39891,2,20,20,20,2,0,0,0,,,cbv,discovery geography,5,5
+"Chesapeake Bay, Virginia",provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,4,cbvcbwq;cbvgiwq;cbvspwq;cbvtcwq,1,4,4,104,39891,63,20,20,20,19,15,0,0,,,cbv,discovery geography,5,5
+Connecticut,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Connecticut,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Connecticut,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Connecticut,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Connecticut,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Connecticut,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Connecticut,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Connecticut,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,ctr,independent coastal,2,2
+Delaware,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,delblwq;deldswq;delllwq;delslwq,1,4,4,91,34943,124,20,20,20,20,20,12,12,0.5,0.1040658276863504,del,independent coastal,5,5
+Delaware,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,delblwq;deldswq;delllwq;delslwq,1,4,4,91,34943,214,20,20,20,20,20,12,12,0.8333333333333334,0.04465973534971629,del,independent coastal,5,5
+Delaware,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,delblwq;deldswq;delllwq;delslwq,1,4,4,92,35318,111,20,20,20,20,19,3,3,0.5,0.33922389529974667,del,independent coastal,5,5
+Delaware,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,delblwq;deldswq;delllwq;delslwq,1,4,4,92,35318,257,20,20,20,20,20,13,13,1.0,0.1783135336594456,del,independent coastal,5,5
+Delaware,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,3,deldswq;delllwq;delslwq,1,4,3,103,29657,126,20,20,20,20,20,7,7,0.5,0.1630220141885468,del,independent coastal,5,5
+Delaware,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,3,deldswq;delllwq;delslwq,1,4,3,103,29657,225,20,20,20,20,20,13,13,0.5,0.007690239010342536,del,independent coastal,5,5
+Delaware,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,4,delblwq;deldswq;delllwq;delslwq,1,4,4,116,44507,204,20,20,20,20,20,2,2,0.8333333333333334,0.6345710229324213,del,independent coastal,5,5
+Delaware,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,4,delblwq;deldswq;delllwq;delslwq,1,4,4,116,44507,337,20,20,20,20,20,7,11,0.5,0.04511091009519551,del,independent coastal,5,5
+Elkhorn Slough,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,elksmwq;elkvmwq,1,4,3,84,16123,0,20,20,20,0,0,0,0,,,elk,independent coastal,4,4
+Elkhorn Slough,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,elksmwq;elkvmwq,1,4,3,84,16123,10,20,20,20,4,3,0,0,,,elk,independent coastal,4,4
+Elkhorn Slough,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,3,elknmwq;elksmwq;elkvmwq,1,4,3,80,23030,77,20,20,20,20,20,1,1,0.3333333333333333,0.2555520651115013,elk,independent coastal,4,4
+Elkhorn Slough,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,3,elknmwq;elksmwq;elkvmwq,1,4,3,80,23030,112,20,20,20,20,20,0,0,,,elk,independent coastal,4,4
+Elkhorn Slough,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,2,elkapwq;elkvmwq,1,4,3,85,16263,71,20,19,19,19,18,0,0,,,elk,independent coastal,4,4
+Elkhorn Slough,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,2,elkapwq;elkvmwq,1,4,3,85,16263,83,20,19,19,19,19,0,0,,,elk,independent coastal,4,4
+Elkhorn Slough,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,2,elksmwq;elkvmwq,1,4,3,90,17272,0,20,20,20,0,0,0,0,,,elk,independent coastal,4,4
+Elkhorn Slough,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,2,elksmwq;elkvmwq,1,4,3,90,17272,3,20,20,20,2,0,0,0,,,elk,independent coastal,4,4
+Grand Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,gndbhwq;gndblwq,1,3,2,111,21294,70,20,20,20,20,20,0,0,,,gnd,independent coastal,5,5
+Grand Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,gndbhwq;gndblwq,1,3,2,111,21294,87,20,20,20,20,20,0,0,,,gnd,independent coastal,5,5
+Grand Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,gndbcwq;gndbhwq;gndblwq;gndpcwq,1,4,4,98,37622,78,20,20,20,20,20,0,0,,,gnd,independent coastal,5,5
+Grand Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,gndbcwq;gndbhwq;gndblwq;gndpcwq,1,4,4,98,37622,114,20,20,20,20,20,3,3,0.5,0.4257190179080971,gnd,independent coastal,5,5
+Grand Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,gndbcwq;gndbhwq;gndblwq;gndpcwq,1,4,4,84,32247,52,20,20,20,20,20,0,0,,,gnd,independent coastal,5,5
+Grand Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,gndbcwq;gndbhwq;gndblwq;gndpcwq,1,4,4,84,32247,89,20,20,20,20,20,0,0,,,gnd,independent coastal,5,5
+Grand Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,3,gndbcwq;gndblwq;gndpcwq,1,4,3,79,22745,2,20,18,18,2,1,0,0,,,gnd,independent coastal,5,5
+Grand Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,3,gndbcwq;gndblwq;gndpcwq,1,4,3,79,22745,33,20,18,18,14,13,7,7,0.3333333333333333,0.02526833053148836,gnd,independent coastal,5,5
+Great Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,grbgbwq;grblrwq;grborwq;grbsqwq,1,4,4,120,46065,0,20,20,0,0,0,0,0,,,grb,independent coastal,4,4
+Great Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,grbgbwq;grblrwq;grborwq;grbsqwq,1,4,4,120,46065,3,20,20,20,1,0,0,0,,,grb,independent coastal,4,4
+Great Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,grbgbwq;grblrwq;grborwq;grbsqwq,1,4,4,115,44147,1,20,20,20,1,0,0,0,,,grb,independent coastal,4,4
+Great Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,grbgbwq;grblrwq;grborwq;grbsqwq,1,4,4,115,44147,20,20,20,20,13,11,1,1,0.5,0.47634462151394424,grb,independent coastal,4,4
+Great Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,grb,independent coastal,4,4
+Great Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,grb,independent coastal,4,4
+Great Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,grb,independent coastal,4,4
+Great Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,grb,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,103,39552,0,20,20,20,0,0,0,0,,,gtm,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,103,39552,21,20,20,20,13,9,2,2,0.25,0.09832635983263599,gtm,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,79,30336,4,20,17,17,4,3,1,0,0.25,,gtm,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,79,30336,37,20,17,17,14,13,1,1,1.0,0.43455497382198954,gtm,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,104,39924,18,20,20,20,11,5,1,1,0.25,0.013965728274173639,gtm,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,104,39924,94,20,20,20,18,17,9,8,0.5,0.3091503267973857,gtm,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,84,32245,2,20,20,20,1,1,0,0,,,gtm,independent coastal,4,4
+Guana Tolomato Matanzas,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,4,gtmfmwq;gtmpcwq;gtmpiwq;gtmsswq,1,4,4,84,32245,45,20,20,20,14,13,7,4,0.5,0.1440397350993378,gtm,independent coastal,4,4
+Heʻeia,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,heekkwq;heer9wq,1,3,3,89,17085,0,20,20,0,0,0,0,0,,,hee,independent coastal,4,4
+Heʻeia,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,heekkwq;heer9wq,1,3,3,89,17085,2,20,20,20,2,0,0,0,,,hee,independent coastal,4,4
+Heʻeia,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,heekkwq;heephwq;heer9wq;heew2wq,1,4,4,89,34174,48,20,20,20,15,15,0,0,,,hee,independent coastal,4,4
+Heʻeia,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,heekkwq;heephwq;heer9wq;heew2wq,1,4,4,89,34174,107,20,20,20,20,20,0,0,,,hee,independent coastal,4,4
+Heʻeia,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,heekkwq;heephwq;heer9wq;heew2wq,1,4,4,116,44541,96,20,20,20,20,20,0,0,,,hee,independent coastal,4,4
+Heʻeia,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,heekkwq;heephwq;heer9wq;heew2wq,1,4,4,116,44541,144,20,20,20,20,20,0,0,,,hee,independent coastal,4,4
+Heʻeia,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,hee,independent coastal,4,4
+Heʻeia,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,hee,independent coastal,4,4
+Hudson River,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,hudscwq;hudtswq,1,4,4,101,19389,26,20,20,20,12,10,0,0,,,hud,independent coastal,6,6
+Hudson River,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,hudscwq;hudtswq,1,4,4,101,19389,67,20,20,20,20,17,0,0,,,hud,independent coastal,6,6
+Hudson River,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,hudbmwq;hudflwq;hudtnwq;hudtswq,1,4,4,100,38387,17,20,20,20,7,5,1,0,0.25,,hud,independent coastal,6,6
+Hudson River,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,hudbmwq;hudflwq;hudtnwq;hudtswq,1,4,4,100,38387,76,20,20,20,20,14,4,2,0.375,0.19029126213592237,hud,independent coastal,6,6
+Hudson River,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,hudbmwq;hudflwq;hudtnwq;hudtswq,1,4,4,101,38771,25,20,20,20,12,7,0,0,,,hud,independent coastal,6,6
+Hudson River,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,hudbmwq;hudflwq;hudtnwq;hudtswq,1,4,4,101,38771,92,20,20,20,20,19,2,2,0.5,0.34337166612769193,hud,independent coastal,6,6
+Hudson River,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,hud,independent coastal,6,6
+Hudson River,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,hud,independent coastal,6,6
+Jacques Cousteau,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,jacb6wq;jacb9wq;jacbawq;jacnewq,1,4,4,95,36455,0,20,20,0,0,0,0,0,,,jac,independent coastal,4,4
+Jacques Cousteau,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,jacb6wq;jacb9wq;jacbawq;jacnewq,1,4,4,95,36455,0,20,20,20,0,0,0,0,,,jac,independent coastal,4,4
+Jacques Cousteau,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,jacb6wq;jacb9wq;jacbawq;jacnewq,1,4,4,114,43773,0,20,20,0,0,0,0,0,,,jac,independent coastal,4,4
+Jacques Cousteau,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,jacb6wq;jacb9wq;jacbawq;jacnewq,1,4,4,114,43773,0,20,20,20,0,0,0,0,,,jac,independent coastal,4,4
+Jacques Cousteau,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,jacb6wq;jacb9wq;jacbawq;jacnewq,1,4,4,121,46444,0,20,20,20,0,0,0,0,,,jac,independent coastal,4,4
+Jacques Cousteau,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,jacb6wq;jacb9wq;jacbawq;jacnewq,1,4,4,121,46444,0,20,20,20,0,0,0,0,,,jac,independent coastal,4,4
+Jacques Cousteau,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,3,jacb6wq;jacbawq;jacnewq,1,4,4,84,24191,0,20,20,0,0,0,0,0,,,jac,independent coastal,4,4
+Jacques Cousteau,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,3,jacb6wq;jacbawq;jacnewq,1,4,4,84,24191,0,20,20,0,0,0,0,0,,,jac,independent coastal,4,4
+Jobos Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,job09wq;job19wq,1,4,2,81,15540,34,20,19,19,17,15,0,0,,,job,independent coastal,7,7
+Jobos Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,job09wq;job19wq,1,4,2,81,15540,62,20,19,19,19,19,0,0,,,job,independent coastal,7,7
+Jobos Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,2,job09wq;job20wq,1,2,2,86,16510,39,20,19,19,16,14,0,0,,,job,independent coastal,7,7
+Jobos Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,2,job09wq;job20wq,1,2,2,86,16510,78,20,19,19,19,19,0,0,,,job,independent coastal,7,7
+Jobos Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,3,0,0,0,0,20,0,0,0,0,0,0,,,job,independent coastal,7,7
+Jobos Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,3,0,0,0,0,20,0,0,0,0,0,0,,,job,independent coastal,7,7
+Jobos Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,job,independent coastal,7,7
+Jobos Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,job,independent coastal,7,7
+Kachemak Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,3,kach3wq;kachdwq;kacsdwq,1,3,3,119,34266,0,20,20,0,0,0,0,0,,,kac,independent coastal,10,6
+Kachemak Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,3,kach3wq;kachdwq;kacsdwq,1,3,3,119,34266,0,20,20,0,0,0,0,0,,,kac,independent coastal,10,6
+Kachemak Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,3,kach3wq;kachdwq;kacsdwq,1,3,3,118,33915,26,20,20,20,14,11,0,0,,,kac,independent coastal,10,6
+Kachemak Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,3,kach3wq;kachdwq;kacsdwq,1,3,3,118,33915,46,20,20,20,18,17,0,0,,,kac,independent coastal,10,6
+Kachemak Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,kac,independent coastal,10,6
+Kachemak Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,kac,independent coastal,10,6
+Kachemak Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,kac,independent coastal,10,6
+Kachemak Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,kac,independent coastal,10,6
+Lake Superior,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,3,lksbawq;lksblwq;lkspowq,1,4,4,89,25631,0,20,20,0,0,0,0,0,,,lks,freshwater,4,4
+Lake Superior,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,3,lksbawq;lksblwq;lkspowq,1,4,4,89,25631,0,20,20,0,0,0,0,0,,,lks,freshwater,4,4
+Lake Superior,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,lksbawq;lksblwq;lksolwq;lkspowq,1,4,4,85,32637,0,20,20,0,0,0,0,0,,,lks,freshwater,4,4
+Lake Superior,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,lksbawq;lksblwq;lksolwq;lkspowq,1,4,4,85,32637,0,20,20,0,0,0,0,0,,,lks,freshwater,4,4
+Lake Superior,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,3,lksbawq;lksolwq;lkspowq,1,4,3,118,33984,0,20,20,0,0,0,0,0,,,lks,freshwater,4,4
+Lake Superior,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,3,lksbawq;lksolwq;lkspowq,1,4,3,118,33984,7,20,20,20,4,4,0,0,,,lks,freshwater,4,4
+Lake Superior,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,lks,freshwater,4,4
+Lake Superior,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,lks,freshwater,4,4
+Mission Aransas,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,0,,0,4,1,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Mission Aransas,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,0,,0,4,1,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Mission Aransas,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Mission Aransas,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Mission Aransas,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Mission Aransas,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Mission Aransas,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Mission Aransas,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,mar,independent coastal,5,5
+Narragansett Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,narpcwq;nartbwq,1,3,2,87,16700,4,20,20,20,4,0,0,0,,,nar,discovery geography,5,4
+Narragansett Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,narpcwq;nartbwq,1,3,2,87,16700,25,20,20,20,12,5,2,2,0.5,0.3351857296873469,nar,discovery geography,5,4
+Narragansett Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,2,narpcwq;nartbwq,1,3,3,104,19888,0,20,19,19,0,0,0,0,,,nar,discovery geography,5,4
+Narragansett Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,2,narpcwq;nartbwq,1,3,3,104,19888,9,20,19,19,6,1,0,0,,,nar,discovery geography,5,4
+Narragansett Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,2,narpcwq;nartbwq,1,3,3,103,19762,17,20,20,20,10,6,1,1,0.5,0.23184399848542217,nar,discovery geography,5,4
+Narragansett Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,2,narpcwq;nartbwq,1,3,3,103,19762,49,20,20,20,19,15,4,4,0.5,0.11618086311669583,nar,discovery geography,5,4
+Narragansett Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,nar,discovery geography,5,4
+Narragansett Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,nar,discovery geography,5,4
+North Inlet-Winyah Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,niwcbwq;niwdcwq;niwolwq;niwtawq,1,4,4,103,39539,88,20,20,20,20,11,5,5,0.5,0.34035920130176245,niw,independent coastal,5,5
+North Inlet-Winyah Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,niwcbwq;niwdcwq;niwolwq;niwtawq,1,4,4,103,39539,327,20,20,20,20,20,6,6,0.5833333333333334,0.2528490351872873,niw,independent coastal,5,5
+North Inlet-Winyah Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,niwcbwq;niwdcwq;niwolwq;niwtawq,1,4,4,119,45689,106,20,20,20,20,14,3,3,0.25,0.08983429528951781,niw,independent coastal,5,5
+North Inlet-Winyah Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,niwcbwq;niwdcwq;niwolwq;niwtawq,1,4,4,119,45689,401,20,20,20,20,20,7,7,0.6666666666666667,0.26662979045090396,niw,independent coastal,5,5
+North Inlet-Winyah Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,niwcbwq;niwdcwq;niwolwq;niwtawq,1,4,4,84,32250,96,20,20,20,20,9,0,0,,,niw,independent coastal,5,5
+North Inlet-Winyah Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,niwcbwq;niwdcwq;niwolwq;niwtawq,1,4,4,84,32250,268,20,20,20,20,20,8,8,0.5,0.15210210022092205,niw,independent coastal,5,5
+North Inlet-Winyah Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,niw,independent coastal,5,5
+North Inlet-Winyah Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,niw,independent coastal,5,5
+North Carolina,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,nocecwq;nocrcwq,1,4,3,89,17074,2,20,20,20,1,0,0,0,,,noc,independent coastal,4,4
+North Carolina,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,nocecwq;nocrcwq,1,4,3,89,17074,14,20,20,20,8,1,0,0,,,noc,independent coastal,4,4
+North Carolina,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,2,noclcwq;noczbwq,1,3,2,76,14592,13,20,13,13,7,2,0,0,,,noc,independent coastal,4,4
+North Carolina,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,2,noclcwq;noczbwq,1,3,2,76,14592,45,20,13,13,12,5,0,0,,,noc,independent coastal,4,4
+North Carolina,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,noc,independent coastal,4,4
+North Carolina,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,noc,independent coastal,4,4
+North Carolina,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,noc,independent coastal,4,4
+North Carolina,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,noc,independent coastal,4,4
+Old Woman Creek,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,3,owcdrwq;owcolwq;owcwmwq,1,4,3,121,34839,112,20,20,20,20,20,10,9,0.5,0.0652478309241891,owc,freshwater,5,5
+Old Woman Creek,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,3,owcdrwq;owcolwq;owcwmwq,1,4,3,121,34839,189,20,20,20,20,20,8,9,0.5,0.16949131185342933,owc,freshwater,5,5
+Old Woman Creek,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,3,owcdrwq;owcolwq;owcwmwq,1,4,3,109,31366,137,20,20,20,20,20,11,11,0.6666666666666667,0.36435429302345623,owc,freshwater,5,5
+Old Woman Creek,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,3,owcdrwq;owcolwq;owcwmwq,1,4,3,109,31366,218,20,20,20,20,20,10,11,0.8333333333333334,0.24215113962482937,owc,freshwater,5,5
+Old Woman Creek,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,2,owcdrwq;owcwmwq,1,4,3,90,17280,34,20,19,19,13,12,3,3,0.5,0.3377760853008378,owc,freshwater,5,5
+Old Woman Creek,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,2,owcdrwq;owcwmwq,1,4,3,90,17280,80,20,19,19,18,18,5,5,0.5,0.2636048526863085,owc,freshwater,5,5
+Old Woman Creek,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,owc,freshwater,5,5
+Old Woman Creek,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,owc,freshwater,5,5
+Padilla Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,3,pdbbywq;pdbgswq;pdbjewq,1,3,3,107,30799,11,20,20,20,5,0,0,0,,,pdb,independent coastal,7,7
+Padilla Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,3,pdbbywq;pdbgswq;pdbjewq,1,3,3,107,30799,23,20,20,20,10,3,0,0,,,pdb,independent coastal,7,7
+Padilla Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,2,pdbbywq;pdbgswq,1,3,2,121,23207,0,20,20,0,0,0,0,0,,,pdb,independent coastal,7,7
+Padilla Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,2,pdbbywq;pdbgswq,1,3,2,121,23207,0,20,20,20,0,0,0,0,,,pdb,independent coastal,7,7
+Padilla Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,3,pdbbpwq;pdbbywq;pdbjtwq,1,4,3,101,29021,12,20,18,18,6,1,0,0,,,pdb,independent coastal,7,7
+Padilla Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,3,pdbbpwq;pdbbywq;pdbjtwq,1,4,3,101,29021,39,20,18,18,13,5,0,0,,,pdb,independent coastal,7,7
+Padilla Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,pdb,independent coastal,7,7
+Padilla Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,pdb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,3,rkbfbwq;rkbfuwq;rkbmbwq,1,4,3,120,34550,142,20,20,20,20,19,1,1,1.0,0.8145651562060231,rkb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,3,rkbfbwq;rkbfuwq;rkbmbwq,1,4,3,120,34550,281,20,20,20,20,20,1,1,0.5,0.31416696810755407,rkb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,rkbfbwq;rkbfuwq;rkblhwq;rkbmbwq,1,4,4,97,37222,119,20,20,20,20,20,0,0,,,rkb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,rkbfbwq;rkbfuwq;rkblhwq;rkbmbwq,1,4,4,97,37222,289,20,20,20,20,20,8,8,0.5,0.3285366981014438,rkb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,rkbfbwq;rkbfuwq;rkblhwq;rkbmbwq,1,4,4,77,29558,89,20,16,16,15,11,0,0,,,rkb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,rkbfbwq;rkbfuwq;rkblhwq;rkbmbwq,1,4,4,77,29558,221,20,16,16,16,15,9,9,0.5,0.2678759755325882,rkb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,4,rkbfbwq;rkbfuwq;rkblhwq;rkbmbwq,1,4,4,103,39549,143,20,20,20,20,20,0,0,,,rkb,independent coastal,7,7
+Rookery Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,4,rkbfbwq;rkbfuwq;rkblhwq;rkbmbwq,1,4,4,103,39549,333,20,20,20,20,20,12,12,0.5,0.19449580429526378,rkb,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,2,saphdwq;sapldwq,1,4,2,85,16317,1,20,20,20,0,0,0,0,,,sap,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,2,saphdwq;sapldwq,1,4,2,85,16317,67,20,20,20,20,19,0,0,,,sap,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,0,,0,4,4,0,0,0,20,0,0,0,0,0,0,,,sap,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,0,,0,4,4,0,0,0,20,0,0,0,0,0,0,,,sap,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,sap,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,sap,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,sap,independent coastal,7,7
+Sapelo Island,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,sap,independent coastal,7,7
+San Francisco Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,3,sfbccwq;sfbfmwq;sfbsmwq,1,4,4,98,28145,2,20,20,20,2,2,0,0,,,sfb,independent coastal,4,4
+San Francisco Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,3,sfbccwq;sfbfmwq;sfbsmwq,1,4,4,98,28145,2,20,20,20,2,2,0,0,,,sfb,independent coastal,4,4
+San Francisco Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,3,sfbfmwq;sfbgcwq;sfbsmwq,1,4,3,119,34268,68,20,20,20,19,17,0,0,,,sfb,independent coastal,4,4
+San Francisco Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,3,sfbfmwq;sfbgcwq;sfbsmwq,1,4,3,119,34268,111,20,20,20,20,20,0,0,,,sfb,independent coastal,4,4
+San Francisco Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,3,sfbfmwq;sfbgcwq;sfbsmwq,1,4,3,116,33405,17,20,20,20,10,6,0,0,,,sfb,independent coastal,4,4
+San Francisco Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,3,sfbfmwq;sfbgcwq;sfbsmwq,1,4,3,116,33405,87,20,20,20,20,18,0,0,,,sfb,independent coastal,4,4
+San Francisco Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,4,sfbccwq;sfbfmwq;sfbgcwq;sfbsmwq,1,4,4,84,32137,9,20,16,16,5,2,0,0,,,sfb,independent coastal,4,4
+San Francisco Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,4,sfbccwq;sfbfmwq;sfbgcwq;sfbsmwq,1,4,4,84,32137,44,20,16,16,14,5,1,1,0.5,0.364753522408199,sfb,independent coastal,4,4
+South Slough,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,soschwq;sosecwq;sosvawq;soswiwq,1,4,4,102,39102,18,20,20,20,13,11,0,0,,,sos,independent coastal,5,5
+South Slough,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,soschwq;sosecwq;sosvawq;soswiwq,1,4,4,102,39102,37,20,20,20,18,15,1,1,0.25,0.0843488877414037,sos,independent coastal,5,5
+South Slough,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,3,soschwq;sosecwq;soswiwq,1,4,4,76,21883,0,20,20,20,0,0,0,0,,,sos,independent coastal,5,5
+South Slough,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,3,soschwq;sosecwq;soswiwq,1,4,4,76,21883,6,20,20,20,2,2,1,1,0.5,0.25000000000000006,sos,independent coastal,5,5
+South Slough,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,4,1,0,0,0,20,0,0,0,0,0,0,,,sos,independent coastal,5,5
+South Slough,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,4,1,0,0,0,20,0,0,0,0,0,0,,,sos,independent coastal,5,5
+South Slough,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,sos,independent coastal,5,5
+South Slough,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,sos,independent coastal,5,5
+Tijuana River,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,tjrbrwq;tjroswq;tjrprwq;tjrsbwq,1,4,4,81,31099,156,20,20,20,20,20,16,15,0.5,0.06299251805185294,tjr,independent coastal,8,8
+Tijuana River,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,tjrbrwq;tjroswq;tjrprwq;tjrsbwq,1,4,4,81,31099,198,20,20,20,20,20,19,18,1.0,0.05094891006277927,tjr,independent coastal,8,8
+Tijuana River,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,3,tjroswq;tjrprwq;tjrsbwq,1,4,3,93,26780,107,20,20,20,20,20,0,0,,,tjr,independent coastal,8,8
+Tijuana River,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,3,tjroswq;tjrprwq;tjrsbwq,1,4,3,93,26780,162,20,20,20,20,20,1,1,0.5,0.4574737210164919,tjr,independent coastal,8,8
+Tijuana River,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,tjr,independent coastal,8,8
+Tijuana River,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,tjr,independent coastal,8,8
+Tijuana River,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,tjr,independent coastal,8,8
+Tijuana River,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,tjr,independent coastal,8,8
+Wells,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,welhtwq;welinwq;wellmwq;welsmwq,1,4,4,88,33761,0,20,20,0,0,0,0,0,,,wel,independent coastal,7,7
+Wells,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,welhtwq;welinwq;wellmwq;welsmwq,1,4,4,88,33761,3,20,20,20,1,1,0,0,,,wel,independent coastal,7,7
+Wells,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,4,welhtwq;welinwq;wellmwq;welsmwq,1,4,4,84,32251,2,20,17,17,0,0,0,0,,,wel,independent coastal,7,7
+Wells,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,4,welhtwq;welinwq;wellmwq;welsmwq,1,4,4,84,32251,31,20,17,17,14,11,1,1,0.25,0.19356187290969895,wel,independent coastal,7,7
+Wells,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,welhtwq;welinwq;wellmwq;welsmwq,1,4,4,81,31102,0,20,20,0,0,0,0,0,,,wel,independent coastal,7,7
+Wells,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,welhtwq;welinwq;wellmwq;welsmwq,1,4,4,81,31102,5,20,20,20,4,0,0,0,,,wel,independent coastal,7,7
+Wells,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,3,welhtwq;welinwq;welsmwq,1,4,3,79,22683,5,20,16,16,3,3,0,0,,,wel,independent coastal,7,7
+Wells,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,3,welhtwq;welinwq;welsmwq,1,4,3,79,22683,15,20,16,16,7,6,0,0,,,wel,independent coastal,7,7
+Weeks Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,wkbfrwq;wkbmbwq;wkbmrwq;wkbwbwq,1,4,4,116,44543,22,20,20,20,10,4,1,1,0.25,0.2219387755102042,wkb,independent coastal,4,4
+Weeks Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,wkbfrwq;wkbmbwq;wkbmrwq;wkbwbwq,1,4,4,116,44543,64,20,20,20,17,14,5,4,0.25,0.1464254952627046,wkb,independent coastal,4,4
+Weeks Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,3,wkbmbwq;wkbmrwq;wkbwbwq,1,4,4,98,28222,63,20,20,20,19,14,5,2,0.3333333333333333,0.1039003759398496,wkb,independent coastal,4,4
+Weeks Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,3,wkbmbwq;wkbmrwq;wkbwbwq,1,4,4,98,28222,145,20,20,20,20,19,9,8,0.3333333333333333,0.20388288835485616,wkb,independent coastal,4,4
+Weeks Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,4,wkbfrwq;wkbmbwq;wkbmrwq;wkbwbwq,1,4,4,88,33782,36,20,20,20,17,10,5,4,0.25,0.3254995458673932,wkb,independent coastal,4,4
+Weeks Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,4,wkbfrwq;wkbmbwq;wkbmrwq;wkbwbwq,1,4,4,88,33782,110,20,20,20,20,19,11,9,0.25,0.28126586562870215,wkb,independent coastal,4,4
+Weeks Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,2,wkbfrwq;wkbmrwq,1,4,2,85,16320,24,20,20,20,16,8,4,4,0.5,0.21341463414634143,wkb,independent coastal,4,4
+Weeks Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,2,wkbfrwq;wkbmrwq,1,4,2,85,16320,74,20,20,20,20,18,3,3,0.5,0.19299023957409045,wkb,independent coastal,4,4
+Waquoit Bay,provider monitoring depth,2021,2.0,15,2021-06-01,2021-10-01,4,wqbcrwq;wqbmhwq;wqbmpwq;wqbslwq,1,4,4,110,42221,48,20,20,20,19,18,1,1,0.25,0.17362645096985307,wqb,independent coastal,8,6
+Waquoit Bay,provider monitoring depth,2021,3.2,15,2021-06-01,2021-10-01,4,wqbcrwq;wqbmhwq;wqbmpwq;wqbslwq,1,4,4,110,42221,98,20,20,20,20,20,0,0,,,wqb,independent coastal,8,6
+Waquoit Bay,provider monitoring depth,2022,2.0,15,2022-06-01,2022-10-01,2,wqbmhwq;wqbslwq,1,3,3,100,19193,2,20,20,20,2,0,0,0,,,wqb,independent coastal,8,6
+Waquoit Bay,provider monitoring depth,2022,3.2,15,2022-06-01,2022-10-01,2,wqbmhwq;wqbslwq,1,3,3,100,19193,16,20,20,20,10,7,0,0,,,wqb,independent coastal,8,6
+Waquoit Bay,provider monitoring depth,2023,2.0,15,2023-06-01,2023-10-01,2,wqbcrwq;wqbmhwq,1,4,4,89,17081,46,20,20,20,19,17,0,0,,,wqb,independent coastal,8,6
+Waquoit Bay,provider monitoring depth,2023,3.2,15,2023-06-01,2023-10-01,2,wqbcrwq;wqbmhwq,1,4,4,89,17081,68,20,20,20,20,20,0,0,,,wqb,independent coastal,8,6
+Waquoit Bay,provider monitoring depth,2024,2.0,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,wqb,independent coastal,8,6
+Waquoit Bay,provider monitoring depth,2024,3.2,15,2024-06-01,2024-10-01,0,,0,0,0,0,0,0,20,0,0,0,0,0,0,,,wqb,independent coastal,8,6

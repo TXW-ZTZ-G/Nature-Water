@@ -1,0 +1,41 @@
+fold,hour,training_site_days,x_min,x_max,grab_readings_outside_range,grab_readings
+Apalachicola Bay,12,36882,0.0,22.0,0,855
+Apalachicola Bay,7,36882,0.0,14.0,0,855
+Ashepoo Combahee Edisto Basin,12,36093,0.0,22.0,0,1317
+Ashepoo Combahee Edisto Basin,7,36093,0.0,14.0,0,1317
+Delaware,12,36314,0.0,22.0,0,1295
+Delaware,7,36314,0.0,14.0,0,1295
+Elkhorn Slough,12,36369,0.0,22.0,0,995
+Elkhorn Slough,7,36369,0.0,14.0,0,995
+Grand Bay,12,36320,0.0,22.0,0,1118
+Grand Bay,7,36320,0.0,14.0,0,1118
+Great Bay,12,36111,0.0,22.0,0,697
+Great Bay,7,36111,0.0,14.0,0,697
+Guana Tolomato Matanzas,12,36082,0.0,22.0,0,1296
+Guana Tolomato Matanzas,7,36082,0.0,14.0,0,1296
+Heʻeia,12,37715,0.0,22.0,0,708
+Heʻeia,7,37715,0.0,14.0,0,708
+Hudson River,12,36060,0.0,22.0,0,713
+Hudson River,7,36060,0.0,14.0,0,713
+Jacques Cousteau,12,36259,0.0,22.0,0,1316
+Jacques Cousteau,7,36259,0.0,14.0,0,1316
+Kachemak Bay,12,36515,0.0,22.0,0,520
+Kachemak Bay,7,36515,0.0,14.0,0,520
+North Inlet-Winyah Bay,12,36122,0.0,22.0,0,1001
+North Inlet-Winyah Bay,7,36122,0.0,14.0,0,1001
+Padilla Bay,12,36300,0.0,17.899999618530273,0,595
+Padilla Bay,7,36300,0.0,13.199999809265137,1,595
+Rookery Bay,12,36132,0.0,22.0,0,1274
+Rookery Bay,7,36132,0.0,14.0,0,1274
+San Francisco Bay,12,36446,0.0,22.0,0,1213
+San Francisco Bay,7,36446,0.0,14.0,0,1213
+South Slough,12,36309,0.0,22.0,0,799
+South Slough,7,36309,0.0,14.0,0,799
+Tijuana River,12,36091,0.0,22.0,0,583
+Tijuana River,7,36091,0.0,14.0,0,583
+Waquoit Bay,12,36142,0.0,22.0,0,822
+Waquoit Bay,7,36142,0.0,14.0,0,822
+Weeks Bay,12,36178,0.0,22.0,0,1146
+Weeks Bay,7,36178,0.0,14.0,0,1146
+Wells,12,36195,0.0,22.0,0,1233
+Wells,7,36195,0.0,14.0,0,1233

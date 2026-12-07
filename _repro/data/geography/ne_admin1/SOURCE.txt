@@ -1,0 +1,11 @@
+ne_50m_admin_1_states_provinces_lines.zip
+Natural Earth 1:50m cultural vectors, admin-1 states and provinces (boundary lines). Public domain.
+Retrieved 2026-11-30 21:09 UTC from https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_1_states_provinces_lines.zip
+SHA-256 464e762020d198257a07f5f62eb7cbfc287fccbc0a6db788d8068b49844d951e (261,730 bytes)
+Used only for the thin state outlines on the Fig. 1a map.
+
+ne_50m_admin_1_states_provinces.zip
+Natural Earth 1:50m cultural vectors, admin-1 states and provinces (polygons). Public domain.
+Retrieved 2026-11-30 from https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_1_states_provinces.zip
+SHA-256 61f79e6705e62a55d6bcf698394295a589af5e24a4b2684c6519dd35c1300bf6
+Used only for the state choropleth in Fig. 4b.

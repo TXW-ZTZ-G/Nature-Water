@@ -1,0 +1,78 @@
+network,station,parameter,days,status
+Apalachicola Bay,apacpwq,cDepth,412,no stage series
+Apalachicola Bay,apadbwq,cDepth,417,no stage series
+Apalachicola Bay,apaebwq,cDepth,369,no stage series
+Ashepoo Combahee Edisto Basin,aceeiwq,cDepth,466,no stage series
+Ashepoo Combahee Edisto Basin,acefcwq,cDepth,480,no stage series
+Ashepoo Combahee Edisto Basin,acemcwq,cDepth,446,no stage series
+Ashepoo Combahee Edisto Basin,acespwq,cDepth,453,no stage series
+Delaware,delblwq,cDepth,422,no stage series
+Delaware,deldswq,cLevel,419,no stage series
+Delaware,delllwq,cLevel,488,no stage series
+Delaware,delslwq,cLevel,477,no stage series
+Elkhorn Slough,elkapwq,cLevel,227,no stage series
+Elkhorn Slough,elknmwq,cLevel,361,no stage series
+Elkhorn Slough,elksmwq,cLevel,368,no stage series
+Elkhorn Slough,elkvmwq,cLevel,432,no stage series
+Grand Bay,gndbcwq,cDepth,417,no stage series
+Grand Bay,gndbhwq,cDepth,407,no stage series
+Grand Bay,gndblwq,cDepth,448,no stage series
+Grand Bay,gndpcwq,cDepth,307,no stage series
+Great Bay,grbgbwq,,237,no stage series
+Great Bay,grblrwq,cDepth,243,no stage series
+Great Bay,grborwq,,243,no stage series
+Great Bay,grbsqwq,cDepth,244,no stage series
+Guana Tolomato Matanzas,gtmfmwq,cDepth,467,no stage series
+Guana Tolomato Matanzas,gtmpcwq,cLevel,406,no stage series
+Guana Tolomato Matanzas,gtmpiwq,cDepth,463,no stage series
+Guana Tolomato Matanzas,gtmsswq,cDepth,476,no stage series
+Heʻeia,heekkwq,cDepth,345,no stage series
+Heʻeia,heephwq,cDepth,216,no stage series
+Heʻeia,heer9wq,cDepth,326,no stage series
+Heʻeia,heew2wq,cDepth,319,no stage series
+Hudson River,hudbmwq,cDepth,333,no stage series
+Hudson River,hudflwq,cDepth,226,no stage series
+Hudson River,hudtnwq,cDepth,297,no stage series
+Hudson River,hudtswq,cDepth,365,no stage series
+Jacques Cousteau,jacb6wq,cDepth,458,no stage series
+Jacques Cousteau,jacb9wq,cDepth,457,no stage series
+Jacques Cousteau,jacbawq,cDepth,465,no stage series
+Jacques Cousteau,jacnewq,cDepth,463,no stage series
+Kachemak Bay,kach3wq,cDepth,241,no stage series
+Kachemak Bay,kachdwq,cDepth,238,no stage series
+Kachemak Bay,kacsdwq,cDepth,244,no stage series
+North Inlet-Winyah Bay,niwcbwq,cDepth,326,no stage series
+North Inlet-Winyah Bay,niwdcwq,cDepth,363,no stage series
+North Inlet-Winyah Bay,niwolwq,cDepth,341,no stage series
+North Inlet-Winyah Bay,niwtawq,cDepth,365,no stage series
+Padilla Bay,pdbbpwq,cDepth,168,no stage series
+Padilla Bay,pdbbywq,cDepth,363,no stage series
+Padilla Bay,pdbgswq,cDepth,296,no stage series
+Rookery Bay,rkbfbwq,cDepth,452,no stage series
+Rookery Bay,rkbfuwq,cDepth,473,no stage series
+Rookery Bay,rkblhwq,cDepth,378,no stage series
+Rookery Bay,rkbmbwq,cDepth,483,no stage series
+San Francisco Bay,sfbccwq,cDepth,285,no stage series
+San Francisco Bay,sfbfmwq,cDepth,473,no stage series
+San Francisco Bay,sfbgcwq,cDepth,448,no stage series
+San Francisco Bay,sfbsmwq,cDepth,488,no stage series
+South Slough,soschwq,cDepth,248,no stage series
+South Slough,sosecwq,cDepth,254,no stage series
+South Slough,sosvawq,cDepth,314,no stage series
+South Slough,soswiwq,cDepth,295,no stage series
+Tijuana River,tjrbrwq,cLevel,147,no stage series
+Tijuana River,tjroswq,cLevel,189,no stage series
+Tijuana River,tjrprwq,cLevel,238,no stage series
+Tijuana River,tjrsbwq,cLevel,237,no stage series
+Waquoit Bay,wqbcrwq,cDepth,230,no stage series
+Waquoit Bay,wqbmhwq,cDepth,311,no stage series
+Waquoit Bay,wqbmpwq,cDepth,285,no stage series
+Waquoit Bay,wqbslwq,cDepth,324,no stage series
+Weeks Bay,wkbfrwq,cDepth,412,no stage series
+Weeks Bay,wkbmbwq,cDepth,390,no stage series
+Weeks Bay,wkbmrwq,cDepth,450,no stage series
+Weeks Bay,wkbwbwq,cDepth,353,no stage series
+Wells,welhtwq,cLevel,471,no stage series
+Wells,welinwq,cLevel,415,no stage series
+Wells,wellmwq,cDepth,397,no stage series
+Wells,welsmwq,cDepth,436,no stage series

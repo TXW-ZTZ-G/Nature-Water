@@ -1,0 +1,214 @@
+site,reason
+USGS-011008745,site type ES
+USGS-01104425,site type LK
+USGS-01127768,site type ES
+USGS-01193050,site type ST-TS
+USGS-01194750,site type ES
+USGS-01194796,site type ES
+USGS-01208837,site type ES
+USGS-01303152,site type ES
+USGS-01304057,site type ES
+USGS-01304200,site type ES
+USGS-01304562,site type ES
+USGS-01304650,site type ES
+USGS-01310740,site type ES
+USGS-01311143,site type ES
+USGS-01342732,suppression threshold >= 4.0 mg/l
+USGS-01354330,suppression threshold >= 4.0 mg/l
+USGS-01355475,suppression threshold >= 4.0 mg/l
+USGS-0135749950,suppression threshold >= 4.0 mg/l
+USGS-01359165,site type ST-TS
+USGS-0135980207,suppression threshold >= 4.0 mg/l
+USGS-01372043,site type ES
+USGS-01374019,site type ES
+USGS-01480065,site type ST-TS
+USGS-01482100,site type ST-TS
+USGS-01482800,site type ES
+USGS-01483177,site type ES
+USGS-01484080,site type ST-TS
+USGS-01484085,site type ST-TS
+USGS-01484680,site type ES
+USGS-01573208,suppression threshold >= 4.0 mg/l
+USGS-01573660,suppression threshold >= 4.0 mg/l
+USGS-01575598,suppression threshold >= 4.0 mg/l
+USGS-01575900,suppression threshold >= 4.0 mg/l
+USGS-01576045,suppression threshold >= 4.0 mg/l
+USGS-01577500,suppression threshold >= 4.0 mg/l
+USGS-01594418,site type LK
+USGS-01651007,site type ES
+USGS-01668000,suppression threshold >= 4.0 mg/l
+USGS-01670144,site type LK
+USGS-01670209,site type LK
+USGS-016702576,site type LK
+USGS-0208458892,site type LK
+USGS-0208458893,site type LK
+USGS-02110550,site type ST-TS
+USGS-02110725,site type ST-TS
+USGS-02110777,site type ST-TS
+USGS-02110802,site type ST-TS
+USGS-02110815,site type ST-TS
+USGS-02168500,site type LK
+USGS-02171000,site type LK
+USGS-02171637,site type FA-DV
+USGS-02171920,site type ST-TS
+USGS-02172050,site type ST-TS
+USGS-021720677,site type ST-TS
+USGS-0217206935,site type ST-TS
+USGS-0217206962,site type ST-TS
+USGS-021720698,site type ST-TS
+USGS-021720709,site type ST-TS
+USGS-021720825,site type ST-TS
+USGS-021720869,site type ST-TS
+USGS-02198840,site type ST-TS
+USGS-02198920,site type ST-TS
+USGS-02198950,site type ST-TS
+USGS-02198955,site type ST-TS
+USGS-021989715,site type ST-TS
+USGS-021989773,site type ST-TS
+USGS-021989792,site type ST-TS
+USGS-021989793,site type ST-TS
+USGS-0219897945,site type ST-TS
+USGS-0219897993,site type ST-TS
+USGS-022035975,site type ST-TS
+USGS-02207385,suppression threshold >= 4.0 mg/l
+USGS-02207400,suppression threshold >= 4.0 mg/l
+USGS-02207435,suppression threshold >= 4.0 mg/l
+USGS-02234600,site type SP
+USGS-02234610,site type SP
+USGS-02235500,site type SP
+USGS-02313700,site type ST-TS
+USGS-02319302,site type SP
+USGS-02319520,site type SP
+USGS-02319950,site type SP
+USGS-02320250,site type SP
+USGS-02322400,site type SP
+USGS-02323502,site type SP
+USGS-02323566,site type SP
+USGS-02327000,site type SP
+USGS-02336360,suppression threshold >= 4.0 mg/l
+USGS-02358795,site type SP
+USGS-02388985,suppression threshold >= 4.0 mg/l
+USGS-02413205,suppression threshold >= 4.0 mg/l
+USGS-02413215,suppression threshold >= 4.0 mg/l
+USGS-03007800,suppression threshold >= 4.0 mg/l
+USGS-03034000,suppression threshold >= 4.0 mg/l
+USGS-03036000,suppression threshold >= 4.0 mg/l
+USGS-03049640,suppression threshold >= 4.0 mg/l
+USGS-03058000,suppression threshold >= 4.0 mg/l
+USGS-03067510,suppression threshold >= 4.0 mg/l
+USGS-03075070,suppression threshold >= 4.0 mg/l
+USGS-03081000,suppression threshold >= 4.0 mg/l
+USGS-03106000,suppression threshold >= 4.0 mg/l
+USGS-03108490,suppression threshold >= 4.0 mg/l
+USGS-04027000,suppression threshold >= 4.0 mg/l
+USGS-04032150,suppression threshold >= 4.0 mg/l
+USGS-04067500,suppression threshold >= 4.0 mg/l
+USGS-04121650,suppression threshold >= 4.0 mg/l
+USGS-04121944,suppression threshold >= 4.0 mg/l
+USGS-04124000,suppression threshold >= 4.0 mg/l
+USGS-04124200,suppression threshold >= 4.0 mg/l
+USGS-04125460,suppression threshold >= 4.0 mg/l
+USGS-04125550,suppression threshold >= 4.0 mg/l
+USGS-04136000,suppression threshold >= 4.0 mg/l
+USGS-04136500,suppression threshold >= 4.0 mg/l
+USGS-04136900,suppression threshold >= 4.0 mg/l
+USGS-04137005,suppression threshold >= 4.0 mg/l
+USGS-04137500,suppression threshold >= 4.0 mg/l
+USGS-04213152,suppression threshold >= 4.0 mg/l
+USGS-04236000,site type LK
+USGS-06192980,suppression threshold >= 4.0 mg/l
+USGS-06465500,suppression threshold >= 4.0 mg/l
+USGS-06819550,suppression threshold >= 4.0 mg/l
+USGS-07053600,site type LK
+USGS-07144790,site type LK
+USGS-072632995,site type LK
+USGS-072632996,site type LK
+USGS-073625897,site type LK
+USGS-07362591,site type LK
+USGS-07380249,site type ES
+USGS-073802512,site type ES
+USGS-07380260,site type ES
+USGS-07380330,site type ES
+USGS-08155500,site type SP
+USGS-08317400,suppression threshold >= 4.0 mg/l
+USGS-08380500,suppression threshold >= 4.0 mg/l
+USGS-09261000,suppression threshold >= 4.0 mg/l
+USGS-10387150,site type LK
+USGS-11162765,site type ES
+USGS-11312676,suppression threshold >= 4.0 mg/l
+USGS-11336790,suppression threshold >= 4.0 mg/l
+USGS-11337190,suppression threshold >= 4.0 mg/l
+USGS-11455136,suppression threshold >= 4.0 mg/l
+USGS-11455140,suppression threshold >= 4.0 mg/l
+USGS-11455338,suppression threshold >= 4.0 mg/l
+USGS-11455385,suppression threshold >= 4.0 mg/l
+USGS-11455508,site type ES
+USGS-12098700,suppression threshold >= 4.0 mg/l
+USGS-12300110,site type LK
+USGS-13013650,suppression threshold >= 4.0 mg/l
+USGS-13018750,suppression threshold >= 4.0 mg/l
+USGS-13095175,site type SP
+USGS-13095500,site type SP
+USGS-14158100,suppression threshold >= 4.0 mg/l
+USGS-14209710,suppression threshold >= 4.0 mg/l
+USGS-14211720,site type ST-TS
+USGS-15008000,suppression threshold >= 4.0 mg/l
+USGS-15015595,suppression threshold >= 4.0 mg/l
+USGS-15024800,suppression threshold >= 4.0 mg/l
+USGS-15041200,suppression threshold >= 4.0 mg/l
+USGS-15236900,suppression threshold >= 4.0 mg/l
+USGS-292800090060000,site type LK
+USGS-292939089544400,site type ES
+USGS-293252098380801,site type GW
+USGS-293405098394201,site type GW
+USGS-293516098325501,site type GW
+USGS-293559098284801,site type GW
+USGS-294300098080001,site type SP
+USGS-294643095035200,site type LK
+USGS-295554095093402,site type LK
+USGS-295826095082200,site type LK
+USGS-300032095080501,site type LK
+USGS-300138090064700,site type LK
+USGS-301527088521500,site type OC-CO
+USGS-301912088583300,site type OC-CO
+USGS-374938122251801,site type ES
+USGS-375327097285401,site type GW
+USGS-380631122032201,site type ES
+USGS-380924121301901,site type LK
+USGS-381142122015801,site type ES
+USGS-391259097001800,site type LK
+USGS-400853105563701,site type LK
+USGS-401350073594801,site type ES
+USGS-401913089534501,site type GW
+USGS-401934089541704,site type GW
+USGS-403859074555201,site type LK
+USGS-404028073384601,site type LK
+USGS-404241074072202,site type ES
+USGS-410502073236000,site type ES
+USGS-410606073245700,site type ES
+USGS-410613073215801,site type ES
+USGS-410724073221001,site type ES
+USGS-410729073171701,site type ES
+USGS-410757073165601,site type ES
+USGS-411513072512301,site type ES
+USGS-411626072514501,site type ES
+USGS-411940071590300,site type ES
+USGS-412141071580200,site type ST-TS
+USGS-412354086421001,site type GW
+USGS-412354086421002,site type GW
+USGS-413704087153501,site type LK
+USGS-415941111175401,site type LK
+USGS-421935121551200,site type LK
+USGS-422042121513100,site type LK
+USGS-422305121553800,site type LK
+USGS-422305121553803,site type LK
+USGS-422444121580400,site type LK
+USGS-422622122004000,site type LK
+USGS-422622122004003,site type LK
+USGS-422719121571400,site type LK
+USGS-423784088133401,site type LK
+USGS-441022122193200,site type LK
+USGS-442453122394900,site type LK
+USGS-444306122144600,site type LK
+USGS-452041119321500,site type AT
+USGS-50048570,site type LK

@@ -1,0 +1,25 @@
+cohort,threshold,scoring,schedules,all_zero,share_weighted
+SWMP reserves,2.0,base,946,684,0.7610595652734778
+SWMP reserves,2.0,drop,946,720,0.791330982685472
+SWMP reserves,3.2,base,1054,516,0.5213163448859076
+SWMP reserves,3.2,drop,1054,556,0.5541493593051257
+SWMP reserves,4.0,base,1054,341,0.3594121051198257
+SWMP reserves,4.0,drop,1054,379,0.3967173883442266
+SWMP reserves,5.0,base,1074,180,0.1849840005446623
+SWMP reserves,5.0,drop,1074,214,0.21960784313725487
+Maryland 2020-24,2.0,base,100,18,0.18000000000000002
+Maryland 2020-24,2.0,drop,100,22,0.22000000000000003
+Maryland 2020-24,3.2,base,100,1,0.01
+Maryland 2020-24,3.2,drop,100,4,0.04
+Maryland 2020-24,4.0,base,100,0,0.0
+Maryland 2020-24,4.0,drop,100,0,0.0
+Maryland 2020-24,5.0,base,100,0,0.0
+Maryland 2020-24,5.0,drop,100,0,0.0
+Narragansett 2008-11,2.0,base,75,23,0.3128482972136223
+Narragansett 2008-11,2.0,drop,75,26,0.3525541795665635
+Narragansett 2008-11,3.2,base,75,3,0.04191176470588236
+Narragansett 2008-11,3.2,drop,75,5,0.06911764705882353
+Narragansett 2008-11,4.0,base,75,1,0.0125
+Narragansett 2008-11,4.0,drop,75,1,0.0125
+Narragansett 2008-11,5.0,base,75,0,0.0
+Narragansett 2008-11,5.0,drop,75,0,0.0

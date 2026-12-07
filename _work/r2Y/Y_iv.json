@@ -1,0 +1,187 @@
+{
+ "part": "iv",
+ "label": "planned, run after the main results were known",
+ "spec": "_review/roundB_spec.md",
+ "reserves": {
+  "owc": "Old Woman Creek",
+  "lks": "Lake Superior"
+ },
+ "years": [
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "screening_stations": {
+  "inventory_stations": 10,
+  "requested_2021_2024": 9,
+  "primary_swmp": 8,
+  "retained_location": 8,
+  "with_accepted_values": 8,
+  "with_day_ge87": 8,
+  "with_day_all_seven_hours": 8,
+  "eligible": 7
+ },
+ "station_years_by_year": [
+  {
+   "year": 2021,
+   "station_years_requested": 8,
+   "with_authenticated_records": 8,
+   "primary_retained_with_accepted_values": 8
+  },
+  {
+   "year": 2022,
+   "station_years_requested": 8,
+   "with_authenticated_records": 8,
+   "primary_retained_with_accepted_values": 8
+  },
+  {
+   "year": 2023,
+   "station_years_requested": 9,
+   "with_authenticated_records": 8,
+   "primary_retained_with_accepted_values": 8
+  },
+  {
+   "year": 2024,
+   "station_years_requested": 9,
+   "with_authenticated_records": 0,
+   "primary_retained_with_accepted_values": 0
+  }
+ ],
+ "site_days": {
+  "site_days_ge87": 2404,
+  "site_days_all_seven_hours": 2397,
+  "window_site_days": 2269
+ },
+ "sites": [
+  {
+   "reserve": "Lake Superior",
+   "site": "lksbawq",
+   "days": 313,
+   "summers": 3,
+   "summers_ge45": 3,
+   "years": "2021;2022;2023",
+   "T_time_4": 0.0,
+   "T_time_5": 0.0014312341898548794,
+   "truly_exceeding_4": false,
+   "P_listed_7": 0.0,
+   "P_declared_attaining_7": 0.7,
+   "P_not_assessable_7": 0.3,
+   "P_listed_12": 0.0,
+   "P_declared_attaining_12": 0.7,
+   "P_not_assessable_12": 0.3
+  },
+  {
+   "reserve": "Lake Superior",
+   "site": "lksblwq",
+   "days": 243,
+   "summers": 3,
+   "summers_ge45": 2,
+   "years": "2021;2022;2023",
+   "T_time_4": 0.0,
+   "T_time_5": 0.0,
+   "truly_exceeding_4": false,
+   "P_listed_7": 0.0,
+   "P_declared_attaining_7": 0.2,
+   "P_not_assessable_7": 0.8,
+   "P_listed_12": 0.0,
+   "P_declared_attaining_12": 0.2,
+   "P_not_assessable_12": 0.8
+  },
+  {
+   "reserve": "Lake Superior",
+   "site": "lksolwq",
+   "days": 329,
+   "summers": 3,
+   "summers_ge45": 3,
+   "years": "2021;2022;2023",
+   "T_time_4": 0.0,
+   "T_time_5": 0.0,
+   "truly_exceeding_4": false,
+   "P_listed_7": 0.0,
+   "P_declared_attaining_7": 1.0,
+   "P_not_assessable_7": 0.0,
+   "P_listed_12": 0.0,
+   "P_declared_attaining_12": 1.0,
+   "P_not_assessable_12": 0.0
+  },
+  {
+   "reserve": "Lake Superior",
+   "site": "lkspowq",
+   "days": 366,
+   "summers": 3,
+   "summers_ge45": 3,
+   "years": "2021;2022;2023",
+   "T_time_4": 0.04977942222854703,
+   "T_time_5": 0.271922584317632,
+   "truly_exceeding_4": false,
+   "P_listed_7": 0.0,
+   "P_declared_attaining_7": 1.0,
+   "P_not_assessable_7": 0.0,
+   "P_listed_12": 0.0,
+   "P_declared_attaining_12": 1.0,
+   "P_not_assessable_12": 0.0
+  },
+  {
+   "reserve": "Old Woman Creek",
+   "site": "owcdrwq",
+   "days": 347,
+   "summers": 3,
+   "summers_ge45": 3,
+   "years": "2021;2022;2023",
+   "T_time_4": 0.5593332332182009,
+   "T_time_5": 0.7221504730440006,
+   "truly_exceeding_4": true,
+   "P_listed_7": 1.0,
+   "P_declared_attaining_7": 0.0,
+   "P_not_assessable_7": 0.0,
+   "P_listed_12": 1.0,
+   "P_declared_attaining_12": 0.0,
+   "P_not_assessable_12": 0.0
+  },
+  {
+   "reserve": "Old Woman Creek",
+   "site": "owcolwq",
+   "days": 330,
+   "summers": 3,
+   "summers_ge45": 3,
+   "years": "2021;2022;2023",
+   "T_time_4": 0.3978195607520935,
+   "T_time_5": 0.5401485226734081,
+   "truly_exceeding_4": true,
+   "P_listed_7": 1.0,
+   "P_declared_attaining_7": 0.0,
+   "P_not_assessable_7": 0.0,
+   "P_listed_12": 0.9,
+   "P_declared_attaining_12": 0.1,
+   "P_not_assessable_12": 0.0
+  },
+  {
+   "reserve": "Old Woman Creek",
+   "site": "owcwmwq",
+   "days": 341,
+   "summers": 3,
+   "summers_ge45": 3,
+   "years": "2021;2022;2023",
+   "T_time_4": 0.3640362936486115,
+   "T_time_5": 0.4975101579445819,
+   "truly_exceeding_4": true,
+   "P_listed_7": 0.9,
+   "P_declared_attaining_7": 0.1,
+   "P_not_assessable_7": 0.0,
+   "P_listed_12": 0.8,
+   "P_declared_attaining_12": 0.2,
+   "P_not_assessable_12": 0.0
+  }
+ ],
+ "section5_helpers": {
+  "n": 7,
+  "k": 3,
+  "F12": 0.30000000000000004,
+  "F07": 0.1,
+  "I07_pct": 0.0,
+  "I12_pct": 0.0,
+  "variant": "n>=1, k>=1"
+ },
+ "rule": "BINOM90 (n >= 10), 4.0 mg/l, four-weekly (20 weekday x phase starts), truth T_time > 0.10; rivers_run.listing"
+}

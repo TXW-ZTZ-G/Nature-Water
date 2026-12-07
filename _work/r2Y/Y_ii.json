@@ -1,0 +1,189 @@
+{
+ "part": "(ii) agency-hour scenario, one quarter-hour per site and start (post hoc)",
+ "seeds": {
+  "replay": 20261212,
+  "bootstrap": 20261212
+ },
+ "draws_per_start": 200,
+ "rows": {
+  "reserves": {
+   "row": "reserves (66 sites, state clocks)",
+   "sites": 66,
+   "clusters": 17,
+   "exceeding_sites": 31,
+   "exceeding_clusters": 13,
+   "bootstrap": {
+    "B": 2000,
+    "seed": 20261212,
+    "undefined": {
+     "FA": 0,
+     "FI": 0
+    }
+   },
+   "FA_onehour": 0.17577884615384615,
+   "FA_onehour_ci": [
+    0.09128846153846153,
+    0.28065931581439374
+   ],
+   "FA_independent": 0.14263141025641024,
+   "FA_independent_ci_same_draws": [
+    0.06611534455128204,
+    0.2435595192307692
+   ],
+   "dFA_onehour_minus_independent": 0.033147435897435906,
+   "dFA_ci": [
+    0.009689062500000001,
+    0.06259106534090907
+   ],
+   "FI_onehour": 0.0229823717948718,
+   "FI_onehour_ci": [
+    0.008884947916666667,
+    0.041481093749999996
+   ],
+   "FI_independent": 0.018091346153846156,
+   "FI_independent_ci_same_draws": [
+    0.005092903645833334,
+    0.03554926609848483
+   ],
+   "dFI_onehour_minus_independent": 0.0048910256410256425,
+   "dFI_ci": [
+    0.0015960858585858616,
+    0.008874181547619044
+   ],
+   "mean_Pins_onehour": 0.23047348484848484
+  },
+  "rivers": {
+   "row": "rivers (427 gauges, state clocks)",
+   "sites": 427,
+   "clusters": 32,
+   "exceeding_sites": 40,
+   "exceeding_clusters": 16,
+   "bootstrap": {
+    "B": 2000,
+    "seed": 20261212,
+    "undefined": {
+     "FA": 0,
+     "FI": 0
+    }
+   },
+   "FA_onehour": 0.26785918898809524,
+   "FA_onehour_ci": [
+    0.1593701480263158,
+    0.39948301315718576
+   ],
+   "FA_independent": 0.26852864583333336,
+   "FA_independent_ci_same_draws": [
+    0.15384937686011904,
+    0.41494572368421034
+   ],
+   "dFA_onehour_minus_independent": -0.0006694568452381144,
+   "dFA_ci": [
+    -0.017582850765306034,
+    0.01190639880952378
+   ],
+   "FI_onehour": 0.0007656839037698413,
+   "FI_onehour_ci": [
+    0.00012804796006944444,
+    0.0015202938988095227
+   ],
+   "FI_independent": 0.00041517547123015873,
+   "FI_independent_ci_same_draws": [
+    6.858072916666667e-05,
+    0.0009290372333829365
+   ],
+   "dFI_onehour_minus_independent": 0.00035050843253968254,
+   "dFI_ci": [
+    -2.8211805555555525e-06,
+    0.00084426540798611
+   ],
+   "mean_Pins_onehour": 0.1463963700234192
+  },
+  "all50": {
+   "row": "all 50 (517 gauges; 90 with the national mixture)",
+   "sites": 517,
+   "clusters": 43,
+   "exceeding_sites": 50,
+   "exceeding_clusters": 21,
+   "bootstrap": {
+    "B": 2000,
+    "seed": 20261212,
+    "undefined": {
+     "FA": 0,
+     "FI": 0
+    }
+   },
+   "FA_onehour": 0.32762128684807257,
+   "FA_onehour_ci": [
+    0.21419588458237984,
+    0.4485664307133836
+   ],
+   "FA_independent": 0.33182658730158726,
+   "FA_independent_ci_same_draws": [
+    0.2090645369397759,
+    0.46475394050802116
+   ],
+   "dFA_onehour_minus_independent": -0.004205300453514693,
+   "dFA_ci": [
+    -0.022015665228047737,
+    0.01228322810374155
+   ],
+   "FI_onehour": 0.0006105089516426726,
+   "FI_onehour_ci": [
+    0.00013776162790697676,
+    0.0011942734288482835
+   ],
+   "FI_independent": 0.0003165043989171896,
+   "FI_independent_ci_same_draws": [
+    5.6038705857019814e-05,
+    0.0007294662083179522
+   ],
+   "dFI_onehour_minus_independent": 0.000294004552725483,
+   "dFI_ci": [
+    1.0870208871662351e-05,
+    0.0006604158976251999
+   ],
+   "mean_Pins_onehour": 0.15631237911025145
+  }
+ },
+ "integrity": {
+  "estuaries": {
+   "sites": 66,
+   "clusters": 17,
+   "exceeding": 31,
+   "FA": 0.14263141025641024,
+   "FA_ci": [
+    0.06657421401515153,
+    0.24257934422348482
+   ],
+   "FI": 0.018091346153846156,
+   "FI_ci": [
+    0.005458096590909091,
+    0.03512096726190475
+   ]
+  },
+  "rivers": {
+   "sites": 427,
+   "clusters": 32,
+   "exceeding": 40,
+   "FA": 0.26852864583333336,
+   "FA_ci": [
+    0.1524922916666667,
+    0.40729509803921565
+   ],
+   "FI": 0.00041517547123015873,
+   "FI_ci": [
+    7.16064453125e-05,
+    0.0009319063895089284
+   ]
+  },
+  "all50_U_b_combined": {
+   "FA": 0.33182658730158726,
+   "lo": 0.2090645369397759,
+   "hi": 0.46475394050802116,
+   "gauges": 50,
+   "states": 21
+  },
+  "U_b_sites_byte_identical": true,
+  "synthetic_one_hour_test": true
+ }
+}

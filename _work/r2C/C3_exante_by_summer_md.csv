@@ -1,0 +1,13 @@
+network,threshold,year,gain_pp,hour_cov,hour_det,same_hour
+Maryland,2.0,2022,0.0,8,8,True
+Maryland,2.0,2023,0.0,8,8,True
+Maryland,2.0,2024,0.0,8,8,True
+Maryland,3.2,2022,0.0,8,8,True
+Maryland,3.2,2023,0.0,8,8,True
+Maryland,3.2,2024,0.0,8,8,True
+Maryland,4.0,2022,2.783585428800019,10,8,False
+Maryland,4.0,2023,-0.38233829283271625,10,8,False
+Maryland,4.0,2024,-0.342039472400682,10,8,False
+Maryland,5.0,2022,1.2136143301356281,10,8,False
+Maryland,5.0,2023,0.5910990485663026,10,8,False
+Maryland,5.0,2024,-0.427920585052125,10,8,False

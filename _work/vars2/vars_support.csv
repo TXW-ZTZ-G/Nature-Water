@@ -1,0 +1,232 @@
+variable,network,station,frame_days,days_with_variable,eligible
+Temp,Apalachicola Bay,apacpwq,412,412,True
+Temp,Apalachicola Bay,apadbwq,417,417,True
+Temp,Apalachicola Bay,apaebwq,369,369,True
+Temp,Ashepoo Combahee Edisto Basin,aceeiwq,466,466,True
+Temp,Ashepoo Combahee Edisto Basin,acefcwq,480,480,True
+Temp,Ashepoo Combahee Edisto Basin,acemcwq,446,446,True
+Temp,Ashepoo Combahee Edisto Basin,acespwq,453,453,True
+Temp,Delaware,delblwq,422,422,True
+Temp,Delaware,deldswq,419,419,True
+Temp,Delaware,delllwq,488,488,True
+Temp,Delaware,delslwq,477,477,True
+Temp,Elkhorn Slough,elkapwq,227,209,True
+Temp,Elkhorn Slough,elknmwq,361,361,True
+Temp,Elkhorn Slough,elksmwq,368,368,True
+Temp,Elkhorn Slough,elkvmwq,432,390,True
+Temp,Grand Bay,gndbcwq,417,417,True
+Temp,Grand Bay,gndbhwq,407,407,True
+Temp,Grand Bay,gndblwq,448,448,True
+Temp,Grand Bay,gndpcwq,307,307,True
+Temp,Great Bay,grbgbwq,237,237,True
+Temp,Great Bay,grblrwq,243,243,True
+Temp,Great Bay,grborwq,243,243,True
+Temp,Great Bay,grbsqwq,244,244,True
+Temp,Guana Tolomato Matanzas,gtmfmwq,467,467,True
+Temp,Guana Tolomato Matanzas,gtmpcwq,406,406,True
+Temp,Guana Tolomato Matanzas,gtmpiwq,463,463,True
+Temp,Guana Tolomato Matanzas,gtmsswq,476,476,True
+Temp,Heʻeia,heekkwq,345,345,True
+Temp,Heʻeia,heephwq,216,216,True
+Temp,Heʻeia,heer9wq,326,326,True
+Temp,Heʻeia,heew2wq,319,319,True
+Temp,Hudson River,hudbmwq,333,333,True
+Temp,Hudson River,hudflwq,226,226,True
+Temp,Hudson River,hudtnwq,297,297,True
+Temp,Hudson River,hudtswq,365,365,True
+Temp,Jacques Cousteau,jacb6wq,458,458,True
+Temp,Jacques Cousteau,jacb9wq,457,457,True
+Temp,Jacques Cousteau,jacbawq,465,465,True
+Temp,Jacques Cousteau,jacnewq,463,463,True
+Temp,Kachemak Bay,kach3wq,241,241,True
+Temp,Kachemak Bay,kachdwq,238,238,True
+Temp,Kachemak Bay,kacsdwq,244,244,True
+Temp,North Inlet-Winyah Bay,niwcbwq,326,326,True
+Temp,North Inlet-Winyah Bay,niwdcwq,363,363,True
+Temp,North Inlet-Winyah Bay,niwolwq,341,322,True
+Temp,North Inlet-Winyah Bay,niwtawq,365,365,True
+Temp,Padilla Bay,pdbbpwq,168,168,True
+Temp,Padilla Bay,pdbbywq,363,363,True
+Temp,Padilla Bay,pdbgswq,296,296,True
+Temp,Rookery Bay,rkbfbwq,452,452,True
+Temp,Rookery Bay,rkbfuwq,473,473,True
+Temp,Rookery Bay,rkblhwq,378,378,True
+Temp,Rookery Bay,rkbmbwq,483,483,True
+Temp,San Francisco Bay,sfbccwq,285,285,True
+Temp,San Francisco Bay,sfbfmwq,473,473,True
+Temp,San Francisco Bay,sfbgcwq,448,448,True
+Temp,San Francisco Bay,sfbsmwq,488,488,True
+Temp,South Slough,soschwq,248,248,True
+Temp,South Slough,sosecwq,254,254,True
+Temp,South Slough,sosvawq,314,314,True
+Temp,South Slough,soswiwq,295,295,True
+Temp,Tijuana River,tjrbrwq,147,147,True
+Temp,Tijuana River,tjroswq,189,189,True
+Temp,Tijuana River,tjrprwq,238,238,True
+Temp,Tijuana River,tjrsbwq,237,237,True
+Temp,Waquoit Bay,wqbcrwq,230,230,True
+Temp,Waquoit Bay,wqbmhwq,311,311,True
+Temp,Waquoit Bay,wqbmpwq,285,285,True
+Temp,Waquoit Bay,wqbslwq,324,324,True
+Temp,Weeks Bay,wkbfrwq,412,392,True
+Temp,Weeks Bay,wkbmbwq,390,390,True
+Temp,Weeks Bay,wkbmrwq,450,450,True
+Temp,Weeks Bay,wkbwbwq,353,353,True
+Temp,Wells,welhtwq,471,471,True
+Temp,Wells,welinwq,415,415,True
+Temp,Wells,wellmwq,397,397,True
+Temp,Wells,welsmwq,436,436,True
+pH,Apalachicola Bay,apacpwq,412,362,True
+pH,Apalachicola Bay,apadbwq,417,404,True
+pH,Apalachicola Bay,apaebwq,369,357,True
+pH,Ashepoo Combahee Edisto Basin,aceeiwq,466,466,True
+pH,Ashepoo Combahee Edisto Basin,acefcwq,480,411,True
+pH,Ashepoo Combahee Edisto Basin,acemcwq,446,423,True
+pH,Ashepoo Combahee Edisto Basin,acespwq,453,421,True
+pH,Delaware,delblwq,422,422,True
+pH,Delaware,deldswq,419,363,True
+pH,Delaware,delllwq,488,487,True
+pH,Delaware,delslwq,477,477,True
+pH,Elkhorn Slough,elkapwq,227,148,False
+pH,Elkhorn Slough,elknmwq,361,328,True
+pH,Elkhorn Slough,elksmwq,368,345,True
+pH,Elkhorn Slough,elkvmwq,432,432,True
+pH,Grand Bay,gndbcwq,417,333,True
+pH,Grand Bay,gndbhwq,407,404,True
+pH,Grand Bay,gndblwq,448,340,True
+pH,Grand Bay,gndpcwq,307,175,True
+pH,Great Bay,grbgbwq,237,237,True
+pH,Great Bay,grblrwq,243,243,True
+pH,Great Bay,grborwq,243,218,True
+pH,Great Bay,grbsqwq,244,212,True
+pH,Guana Tolomato Matanzas,gtmfmwq,467,454,True
+pH,Guana Tolomato Matanzas,gtmpcwq,406,406,True
+pH,Guana Tolomato Matanzas,gtmpiwq,463,448,True
+pH,Guana Tolomato Matanzas,gtmsswq,476,398,True
+pH,Heʻeia,heekkwq,345,345,True
+pH,Heʻeia,heephwq,216,216,True
+pH,Heʻeia,heer9wq,326,297,True
+pH,Heʻeia,heew2wq,319,303,True
+pH,Hudson River,hudbmwq,333,333,True
+pH,Hudson River,hudflwq,226,196,True
+pH,Hudson River,hudtnwq,297,297,True
+pH,Hudson River,hudtswq,365,365,True
+pH,Jacques Cousteau,jacb6wq,458,458,True
+pH,Jacques Cousteau,jacb9wq,457,457,True
+pH,Jacques Cousteau,jacbawq,465,465,True
+pH,Jacques Cousteau,jacnewq,463,463,True
+pH,Kachemak Bay,kach3wq,241,236,True
+pH,Kachemak Bay,kachdwq,238,211,True
+pH,Kachemak Bay,kacsdwq,244,244,True
+pH,North Inlet-Winyah Bay,niwcbwq,326,326,True
+pH,North Inlet-Winyah Bay,niwdcwq,363,346,True
+pH,North Inlet-Winyah Bay,niwolwq,341,341,True
+pH,North Inlet-Winyah Bay,niwtawq,365,364,True
+pH,Padilla Bay,pdbbpwq,168,156,True
+pH,Padilla Bay,pdbbywq,363,363,True
+pH,Padilla Bay,pdbgswq,296,296,True
+pH,Rookery Bay,rkbfbwq,452,410,True
+pH,Rookery Bay,rkbfuwq,473,473,True
+pH,Rookery Bay,rkblhwq,378,361,True
+pH,Rookery Bay,rkbmbwq,483,483,True
+pH,San Francisco Bay,sfbccwq,285,283,True
+pH,San Francisco Bay,sfbfmwq,473,413,True
+pH,San Francisco Bay,sfbgcwq,448,407,True
+pH,San Francisco Bay,sfbsmwq,488,466,True
+pH,South Slough,soschwq,248,248,True
+pH,South Slough,sosecwq,254,200,True
+pH,South Slough,sosvawq,314,314,True
+pH,South Slough,soswiwq,295,295,True
+pH,Tijuana River,tjrbrwq,147,147,True
+pH,Tijuana River,tjroswq,189,188,True
+pH,Tijuana River,tjrprwq,238,238,True
+pH,Tijuana River,tjrsbwq,237,215,True
+pH,Waquoit Bay,wqbcrwq,230,213,True
+pH,Waquoit Bay,wqbmhwq,311,278,True
+pH,Waquoit Bay,wqbmpwq,285,271,True
+pH,Waquoit Bay,wqbslwq,324,288,True
+pH,Weeks Bay,wkbfrwq,412,369,True
+pH,Weeks Bay,wkbmbwq,390,361,True
+pH,Weeks Bay,wkbmrwq,450,449,True
+pH,Weeks Bay,wkbwbwq,353,266,True
+pH,Wells,welhtwq,471,460,True
+pH,Wells,welinwq,415,415,True
+pH,Wells,wellmwq,397,397,True
+pH,Wells,welsmwq,436,435,True
+Temp+pH,Apalachicola Bay,apacpwq,412,362,True
+Temp+pH,Apalachicola Bay,apadbwq,417,404,True
+Temp+pH,Apalachicola Bay,apaebwq,369,357,True
+Temp+pH,Ashepoo Combahee Edisto Basin,aceeiwq,466,466,True
+Temp+pH,Ashepoo Combahee Edisto Basin,acefcwq,480,411,True
+Temp+pH,Ashepoo Combahee Edisto Basin,acemcwq,446,423,True
+Temp+pH,Ashepoo Combahee Edisto Basin,acespwq,453,421,True
+Temp+pH,Delaware,delblwq,422,422,True
+Temp+pH,Delaware,deldswq,419,363,True
+Temp+pH,Delaware,delllwq,488,487,True
+Temp+pH,Delaware,delslwq,477,477,True
+Temp+pH,Elkhorn Slough,elkapwq,227,130,False
+Temp+pH,Elkhorn Slough,elknmwq,361,328,True
+Temp+pH,Elkhorn Slough,elksmwq,368,345,True
+Temp+pH,Elkhorn Slough,elkvmwq,432,390,True
+Temp+pH,Grand Bay,gndbcwq,417,333,True
+Temp+pH,Grand Bay,gndbhwq,407,404,True
+Temp+pH,Grand Bay,gndblwq,448,340,True
+Temp+pH,Grand Bay,gndpcwq,307,175,True
+Temp+pH,Great Bay,grbgbwq,237,237,True
+Temp+pH,Great Bay,grblrwq,243,243,True
+Temp+pH,Great Bay,grborwq,243,218,True
+Temp+pH,Great Bay,grbsqwq,244,212,True
+Temp+pH,Guana Tolomato Matanzas,gtmfmwq,467,454,True
+Temp+pH,Guana Tolomato Matanzas,gtmpcwq,406,406,True
+Temp+pH,Guana Tolomato Matanzas,gtmpiwq,463,448,True
+Temp+pH,Guana Tolomato Matanzas,gtmsswq,476,398,True
+Temp+pH,Heʻeia,heekkwq,345,345,True
+Temp+pH,Heʻeia,heephwq,216,216,True
+Temp+pH,Heʻeia,heer9wq,326,297,True
+Temp+pH,Heʻeia,heew2wq,319,303,True
+Temp+pH,Hudson River,hudbmwq,333,333,True
+Temp+pH,Hudson River,hudflwq,226,196,True
+Temp+pH,Hudson River,hudtnwq,297,297,True
+Temp+pH,Hudson River,hudtswq,365,365,True
+Temp+pH,Jacques Cousteau,jacb6wq,458,458,True
+Temp+pH,Jacques Cousteau,jacb9wq,457,457,True
+Temp+pH,Jacques Cousteau,jacbawq,465,465,True
+Temp+pH,Jacques Cousteau,jacnewq,463,463,True
+Temp+pH,Kachemak Bay,kach3wq,241,236,True
+Temp+pH,Kachemak Bay,kachdwq,238,211,True
+Temp+pH,Kachemak Bay,kacsdwq,244,244,True
+Temp+pH,North Inlet-Winyah Bay,niwcbwq,326,326,True
+Temp+pH,North Inlet-Winyah Bay,niwdcwq,363,346,True
+Temp+pH,North Inlet-Winyah Bay,niwolwq,341,322,True
+Temp+pH,North Inlet-Winyah Bay,niwtawq,365,364,True
+Temp+pH,Padilla Bay,pdbbpwq,168,156,True
+Temp+pH,Padilla Bay,pdbbywq,363,363,True
+Temp+pH,Padilla Bay,pdbgswq,296,296,True
+Temp+pH,Rookery Bay,rkbfbwq,452,410,True
+Temp+pH,Rookery Bay,rkbfuwq,473,473,True
+Temp+pH,Rookery Bay,rkblhwq,378,361,True
+Temp+pH,Rookery Bay,rkbmbwq,483,483,True
+Temp+pH,San Francisco Bay,sfbccwq,285,283,True
+Temp+pH,San Francisco Bay,sfbfmwq,473,413,True
+Temp+pH,San Francisco Bay,sfbgcwq,448,407,True
+Temp+pH,San Francisco Bay,sfbsmwq,488,466,True
+Temp+pH,South Slough,soschwq,248,248,True
+Temp+pH,South Slough,sosecwq,254,200,True
+Temp+pH,South Slough,sosvawq,314,314,True
+Temp+pH,South Slough,soswiwq,295,295,True
+Temp+pH,Tijuana River,tjrbrwq,147,147,True
+Temp+pH,Tijuana River,tjroswq,189,188,True
+Temp+pH,Tijuana River,tjrprwq,238,238,True
+Temp+pH,Tijuana River,tjrsbwq,237,215,True
+Temp+pH,Waquoit Bay,wqbcrwq,230,213,True
+Temp+pH,Waquoit Bay,wqbmhwq,311,278,True
+Temp+pH,Waquoit Bay,wqbmpwq,285,271,True
+Temp+pH,Waquoit Bay,wqbslwq,324,288,True
+Temp+pH,Weeks Bay,wkbfrwq,412,369,True
+Temp+pH,Weeks Bay,wkbmbwq,390,361,True
+Temp+pH,Weeks Bay,wkbmrwq,450,449,True
+Temp+pH,Weeks Bay,wkbwbwq,353,266,True
+Temp+pH,Wells,welhtwq,471,460,True
+Temp+pH,Wells,welinwq,415,415,True
+Temp+pH,Wells,wellmwq,397,397,True
+Temp+pH,Wells,welsmwq,436,435,True

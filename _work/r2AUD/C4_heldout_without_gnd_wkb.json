@@ -1,0 +1,29 @@
+{
+ "analysis": "held-out replication without Grand Bay and Weeks Bay",
+ "dBER": 0.12888786764705878,
+ "dBER_lo": 0.06433814994747898,
+ "dBER_hi": 0.193618106617647,
+ "verdict": "REPLICATED",
+ "BER_12": 0.254250919117647,
+ "BER_07": 0.12536305147058824,
+ "FA_12": 0.5039705882352941,
+ "FA_07": 0.17338235294117646,
+ "FI_12": 0.0045312500000000006,
+ "FI_07": 0.07734375,
+ "flip": 0.17142857142857143,
+ "flip_lo": 0.10119047619047619,
+ "flip_hi": 0.24880952380952379,
+ "sites": 84,
+ "reserves": 21,
+ "site_windows": 166,
+ "exceeding_sites": 41,
+ "exceeding_reserves": 17,
+ "non_exceeding_sites": 49,
+ "added_sites": 21,
+ "added_reserves": 7,
+ "status": "post hoc (audit round, 2026-12-03)",
+ "reserves_removed": [
+  "Grand Bay",
+  "Weeks Bay"
+ ]
+}

@@ -1,0 +1,130 @@
+station_code,nerr_site_id,network,station_name,status,active_dates_from,active_dates_to,changetofifteen,inventory_summers_2013_2020,inventory_summers_partial_2013_2020,in_2021_24_frame
+acebbwq,ace,Ashepoo Combahee Edisto Basin,big bay,inactive,1995-03-01,2014-12-31,2007-01-01 00:00:00.0,2,2,False
+aceeiwq,ace,Ashepoo Combahee Edisto Basin,edisto island,active,2015-01-01,,1900-01-01 00:00:00.0,6,6,True
+acefcwq,ace,Ashepoo Combahee Edisto Basin,fishing creek,active,2002-10-01,,2007-01-01 00:15:00.0,8,8,True
+acemcwq,ace,Ashepoo Combahee Edisto Basin,mosquito creek,active,2002-10-01,,2007-01-01 00:15:00.0,8,8,True
+acercwq,ace,Ashepoo Combahee Edisto Basin,rock creek,inactive,1996-03-01,1996-05-01,2007-01-01 00:00:00.0,0,0,False
+acespwq,ace,Ashepoo Combahee Edisto Basin,st. pierre,active,1995-03-01,,1995-03-03 18:15:00.0,8,8,True
+apacpwq,apa,Apalachicola Bay,cat point,active,2002-01-01,,2006-12-12 15:45:00.0,8,8,True
+apadbwq,apa,Apalachicola Bay,dry bar,active,2002-01-01,,2006-12-12 08:45:00.0,8,8,True
+apaebwq,apa,Apalachicola Bay,east bay bottom,active,1995-05-01,,2006-08-01 11:15:00.0,8,8,True
+ctrapwq,ctr,Connecticut,avery point,active,2026-10-28,,1900-01-01 00:00:00.0,0,0,False
+ctrtrwq,ctr,Connecticut,thames river,active,2026-10-28,,1900-01-01 00:00:00.0,0,0,False
+delblwq,del,Delaware,blackbird landing,active,1995-08-01,,2007-01-01 00:15:00.0,8,8,True
+deldswq,del,Delaware,division street,active,2002-01-01,,2007-01-01 00:15:00.0,8,8,True
+delllwq,del,Delaware,lebanon landing,active,2002-01-01,,2007-01-01 00:15:00.0,8,8,True
+delpbwq,del,Delaware,penrose branch,inactive,1996-06-01,2001-12-01,2007-01-01 00:00:00.0,0,0,False
+delslwq,del,Delaware,scotton landing,active,1995-07-01,,2007-01-01 00:15:00.0,8,8,True
+elkapwq,elk,Elkhorn Slough,azevedo pond,active,1995-06-01,,1995-08-09 18:45:00.0,8,8,True
+elknmwq,elk,Elkhorn Slough,north marsh,active,1999-04-01,,2007-01-01 00:15:00.0,8,8,True
+elksmwq,elk,Elkhorn Slough,south marsh,active,1995-06-01,,2006-10-16 11:15:00.0,8,8,True
+elkvmwq,elk,Elkhorn Slough,vierra mouth,active,2001-03-01,,2007-01-01 00:15:00.0,8,8,True
+gndbcwq,gnd,Grand Bay,bayou cumbest,active,2004-03-01,,2006-06-21 19:15:00.0,8,8,True
+gndbhwq,gnd,Grand Bay,bayou heron,active,2004-01-01,,2006-06-21 16:15:00.0,8,8,True
+gndblwq,gnd,Grand Bay,bangs lake,active,2004-03-01,,2006-06-21 15:15:00.0,8,8,True
+gndcrwq,gnd,Grand Bay,crooked bayou,inactive,2004-08-01,2005-08-01,2007-01-01 00:00:00.0,0,0,False
+gndpcwq,gnd,Grand Bay,point aux chenes bay,active,2005-08-01,,2006-06-21 18:15:00.0,8,8,True
+grbgbwq,grb,Great Bay,great bay,active,1995-07-01,,2007-01-01 00:15:00.0,8,8,True
+grblrwq,grb,Great Bay,lamprey river,active,1998-10-01,,2007-01-01 00:15:00.0,8,8,True
+grborwq,grb,Great Bay,oyster river,active,2002-04-01,,2006-06-23 12:15:00.0,8,8,True
+grbsqwq,grb,Great Bay,squamscott river,active,1997-07-01,,2007-01-01 00:15:00.0,8,8,True
+gtmfmwq,gtm,Guana Tolomato Matanzas,fort matanzas,active,2001-01-01,,2007-01-01 00:15:00.0,8,8,True
+gtmpcwq,gtm,Guana Tolomato Matanzas,pellicer creek,active,2002-02-01,,2006-06-29 08:45:00.0,8,8,True
+gtmpiwq,gtm,Guana Tolomato Matanzas,pine island,active,2001-01-01,,2007-01-01 00:15:00.0,8,8,True
+gtmsswq,gtm,Guana Tolomato Matanzas,san sebastian,active,2002-02-01,,2007-01-01 00:15:00.0,8,8,True
+heekkwq,hee,Heʻeia,kahookele,active,2020-09-29,,,0,1,True
+heephwq,hee,Heʻeia,papahana,active,2022-06-27,,1900-01-01 00:00:00.0,0,0,True
+heer9wq,hee,Heʻeia,reef 9,active,2020-02-13,,1900-01-01 00:00:00.0,1,1,True
+heew2wq,hee,Heʻeia,wai 2,active,2019-10-01,,1900-01-01 00:00:00.0,1,1,True
+hudbmwq,hud,Hudson River,bear mountain,active,2020-01-01,,1900-01-01 00:00:00.0,1,1,True
+hudflwq,hud,Hudson River,ferry landing,active,2022-04-05,,1900-01-01 00:00:00.0,0,0,True
+hudscwq,hud,Hudson River,stony creek,inactive,2002-04-01,2021-12-31,2006-08-09 08:45:00.0,8,8,False
+hudskwq,hud,Hudson River,saw kill,inactive,1995-05-01,2019-12-03,2006-08-09 08:45:00.0,7,7,False
+hudtnwq,hud,Hudson River,tivoli north bay,active,1999-07-01,,2006-08-09 08:15:00.0,8,8,True
+hudtswq,hud,Hudson River,tivoli south bay,active,1995-05-01,,2006-07-28 13:45:00.0,8,8,True
+jacb6wq,jac,Jacques Cousteau,buoy 126,active,1996-08-01,,2006-06-26 12:15:00.0,8,8,True
+jacb9wq,jac,Jacques Cousteau,buoy 139,active,2002-05-01,,2007-01-01 00:15:00.0,8,8,True
+jacbawq,jac,Jacques Cousteau,lower bank,active,1996-10-01,,2007-01-01 00:15:00.0,8,8,True
+jacnewq,jac,Jacques Cousteau,chestnut neck,active,1996-08-01,,2006-09-19 12:15:00.0,8,8,True
+job06wq,job,Jobos Bay,station 6,inactive,1996-12-01,1998-12-01,2007-01-01 00:00:00.0,0,0,False
+job09wq,job,Jobos Bay,station 9,active,1995-12-01,,2006-08-02 09:15:00.0,8,8,False
+job10wq,job,Jobos Bay,station 10,active,1996-02-01,,2006-08-02 09:45:00.0,8,8,False
+job11wq,job,Jobos Bay,station 11,inactive,1996-03-01,1998-12-01,2007-01-01 00:00:00.0,0,0,False
+job18wq,job,Jobos Bay,station 18,inactive,1998-10-01,1998-11-01,2007-01-01 00:00:00.0,0,0,False
+job19wq,job,Jobos Bay,station 19,active,2002-04-01,,2006-08-02 09:15:00.0,8,8,False
+job20wq,job,Jobos Bay,station 20,active,2002-05-01,,2006-09-06 10:15:00.0,8,8,False
+kacbcwq,kac,Kachemak Bay,bear cove,inactive,2002-01-01,2003-12-01,2007-01-01 00:00:00.0,0,0,False
+kacdlwq,kac,Kachemak Bay,homer dolphin,inactive,2002-12-01,2002-12-01,2007-01-01 00:00:00.0,0,0,False
+kach3wq,kac,Kachemak Bay,homer surface 3,active,2012-07-06,,2012-05-31 12:15:00.0,8,8,True
+kachdwq,kac,Kachemak Bay,homer dolphin deep,active,2003-01-01,,2004-01-01 00:15:00.0,8,8,True
+kacpgwq,kac,Kachemak Bay,port graham,inactive,2002-06-01,2003-09-01,2007-01-01 00:00:00.0,0,0,False
+kacsdwq,kac,Kachemak Bay,seldovia deep,active,2004-01-01,,2004-01-01 00:15:00.0,8,8,True
+marabwq,mar,Mission Aransas,aransas bay,active,2007-04-01,,2006-11-16 19:15:00.0,8,8,False
+marcewq,mar,Mission Aransas,copano bay east,active,2007-04-01,,2007-04-24 09:45:00.0,8,8,False
+marcwwq,mar,Mission Aransas,copano bay west,active,2007-07-01,,2007-07-11 09:45:00.0,8,8,False
+marmbwq,mar,Mission Aransas,mesquite bay,active,2008-01-01,,2008-01-10 10:15:00.0,8,8,False
+marscwq,mar,Mission Aransas,ship channel,active,2007-08-01,,2007-08-24 08:15:00.0,8,8,False
+niwcawq,niw,North Inlet-Winyah Bay,caledonia,inactive,1995-06-01,1995-12-01,2007-01-01 00:00:00.0,0,0,False
+niwcbwq,niw,North Inlet-Winyah Bay,clambank,active,2001-08-01,,2006-05-29 09:45:00.0,8,8,True
+niwdcwq,niw,North Inlet-Winyah Bay,debidue creek,active,1998-03-01,,2006-05-29 09:15:00.0,8,8,True
+niwolwq,niw,North Inlet-Winyah Bay,oyster landing,active,1996-01-01,,2006-05-29 10:45:00.0,8,8,True
+niwtawq,niw,North Inlet-Winyah Bay,thousand acre,active,1995-01-01,,2006-05-29 10:00:00.0,8,8,True
+nocecwq,noc,North Carolina,east cribbing,active,1994-05-19,,2006-08-21 09:15:00.0,8,8,False
+noclcwq,noc,North Carolina,loosin creek,active,2002-02-01,,2006-08-21 11:45:00.0,8,8,False
+nocrcwq,noc,North Carolina,research creek,active,1994-01-01,,2006-08-04 09:45:00.0,8,8,False
+noczbwq,noc,North Carolina,zeke's basin,active,2002-03-01,,2006-09-11 13:45:00.0,8,8,False
+pdbbpwq,pdb,Padilla Bay,ploeg channel,active,2001-07-01,,2007-01-01 00:15:00.0,8,8,True
+pdbbywq,pdb,Padilla Bay,bayview channel,active,1995-09-01,,2007-01-01 00:15:00.0,8,8,True
+pdbgswq,pdb,Padilla Bay,gong surface,active,2003-03-01,,2009-01-30 10:15:00.0,8,8,True
+pdbjewq,pdb,Padilla Bay,joe leary estuary,inactive,2009-07-01,2022-10-14,2009-03-25 12:15:00.0,8,8,False
+pdbjlwq,pdb,Padilla Bay,joe leary slough,inactive,1995-06-01,2009-07-01,1995-11-09 10:45:00.0,0,0,False
+pdbjtwq,pdb,Padilla Bay,joe leary tidegate,active,2022-10-06,,1900-01-01 00:00:00.0,0,0,False
+pdbnnwq,pdb,Padilla Bay,no name slough,inactive,1996-08-01,1997-12-01,2007-01-01 00:00:00.0,0,0,False
+rkbbmwq,rkb,Rookery Bay,big marco pass,inactive,1997-01-01,1998-02-01,2007-01-01 00:00:00.0,0,0,False
+rkbbrwq,rkb,Rookery Bay,blackwater river,inactive,1998-02-01,1999-12-01,2007-01-01 00:00:00.0,0,0,False
+rkbfbwq,rkb,Rookery Bay,fakahatchee bay,active,2002-01-01,,2007-01-01 00:15:00.0,8,8,True
+rkbfuwq,rkb,Rookery Bay,faka union bay,active,2002-01-01,,2007-01-01 00:15:00.0,8,8,True
+rkblhwq,rkb,Rookery Bay,lower henderson creek,active,2001-01-01,,2006-12-06 15:45:00.0,8,8,True
+rkbmbwq,rkb,Rookery Bay,middle blackwater river,active,2000-01-01,,2007-01-01 00:15:00.0,8,8,True
+rkbuhwq,rkb,Rookery Bay,upper henderson creek,inactive,1996-11-01,2000-12-01,2007-01-01 00:00:00.0,0,0,False
+sapbcwq,sap,Sapelo Island,barn creek,inactive,1995-05-01,1997-12-01,2007-01-01 00:00:00.0,0,0,False
+sapcawq,sap,Sapelo Island,cabretta creek,active,2004-08-01,,2007-01-01 00:15:00.0,8,8,False
+sapdcwq,sap,Sapelo Island,dean creek,active,2004-05-01,,2007-01-01 00:15:00.0,8,8,False
+sapfdwq,sap,Sapelo Island,flume dock,inactive,2002-06-01,2004-08-01,2007-01-01 00:00:00.0,0,0,False
+saphdwq,sap,Sapelo Island,hunt dock,active,1999-07-01,,2007-01-01 00:15:00.0,8,8,False
+sapldwq,sap,Sapelo Island,lower duplin,active,1999-01-01,,2006-08-09 11:45:00.0,8,8,False
+sapmlwq,sap,Sapelo Island,marsh landing,inactive,2002-06-01,2004-05-01,2007-01-01 00:00:00.0,0,0,False
+sfbccwq,sfb,San Francisco Bay,china camp,active,2005-03-09,,2005-03-09 17:15:00.0,8,8,True
+sfbfmwq,sfb,San Francisco Bay,first mallard,active,2008-05-01,,2008-05-20 08:45:00.0,8,8,True
+sfbgcwq,sfb,San Francisco Bay,gallinas creek,active,2005-12-01,,2006-01-01 00:15:00.0,8,8,True
+sfbsmwq,sfb,San Francisco Bay,second mallard,active,2008-05-01,,2008-05-07 15:45:00.0,8,8,True
+soschwq,sos,South Slough,charleston bridge,active,2002-04-01,,2007-01-01 00:15:00.0,8,8,True
+sosecwq,sos,South Slough,elliot creek,active,2012-05-23,,2012-07-23 14:45:00.0,8,8,True
+sossewq,sos,South Slough,sengstacken arm,inactive,1995-04-01,2012-06-21,2007-01-01 00:15:00.0,0,0,False
+sosvawq,sos,South Slough,valino island,active,1999-06-01,,2007-01-01 00:15:00.0,8,8,True
+soswiwq,sos,South Slough,winchester arm,active,1995-04-01,,2007-01-01 00:15:00.0,8,8,True
+tjrbrwq,tjr,Tijuana River,boca rio,active,2004-12-01,,2007-01-01 00:15:00.0,8,8,True
+tjrmmwq,tjr,Tijuana River,model marsh,inactive,2000-10-01,2008-01-17,2007-01-01 00:15:00.0,0,0,False
+tjroswq,tjr,Tijuana River,oneonta slough,active,1996-01-04,,2006-12-20 16:45:00.0,8,8,True
+tjrpewq,tjr,Tijuana River,pond eleven,inactive,2008-07-25,2010-09-30,2008-07-25 11:15:00.0,0,0,False
+tjrprwq,tjr,Tijuana River,pond eleven restored,active,2012-01-01,,1900-01-01 00:00:00.0,8,8,True
+tjrrcwq,tjr,Tijuana River,river channel,inactive,2002-08-01,2004-11-01,2007-01-01 00:00:00.0,0,0,False
+tjrsbwq,tjr,Tijuana River,south bay,active,2008-01-02,,2008-01-02 13:15:00.0,8,8,True
+tjrtlwq,tjr,Tijuana River,tidal linkage,inactive,1997-05-01,2007-10-08,2007-01-01 00:15:00.0,0,0,False
+weldnwq,wel,Wells,drake island downstream,inactive,1996-04-01,1997-12-01,2007-01-01 00:00:00.0,0,0,False
+welhtwq,wel,Wells,head of tide,active,1995-04-01,,1995-04-04 10:45:00.0,8,8,True
+welinwq,wel,Wells,inlet,active,1995-05-01,,2007-01-01 00:15:00.0,8,8,True
+wellmwq,wel,Wells,little river mouth,active,2002-04-01,,2007-01-01 00:15:00.0,8,8,True
+welmlwq,wel,Wells,mile road,inactive,2002-03-01,2003-12-01,2007-01-01 00:00:00.0,0,0,False
+welsmwq,wel,Wells,skinner mill,active,2004-04-01,,2006-07-27 12:45:00.0,8,8,True
+welupwq,wel,Wells,drake island upstream,inactive,1996-04-01,1997-12-01,2007-01-01 00:00:00.0,0,0,False
+wkbfrwq,wkb,Weeks Bay,fish river,active,1995-10-01,,2007-01-01 00:00:00.0,8,8,True
+wkbmbwq,wkb,Weeks Bay,middle bay,active,2003-05-01,,2007-01-01 00:15:00.0,8,8,True
+wkbmrwq,wkb,Weeks Bay,magnolia river,active,2003-05-01,,2007-01-01 00:15:00.0,8,8,True
+wkbwbwq,wkb,Weeks Bay,weeks bay,active,1995-10-01,,2007-01-01 00:00:00.0,8,8,True
+wqbcbwq,wqb,Waquoit Bay,central basin,inactive,1995-10-01,1998-12-01,1997-08-16 18:45:00.0,0,0,False
+wqbcrwq,wqb,Waquoit Bay,childs river,active,2002-05-01,,2007-01-01 00:15:00.0,8,8,True
+wqbmhwq,wqb,Waquoit Bay,menauhant,active,2001-03-01,,2006-07-03 10:15:00.0,8,8,True
+wqbmpwq,wqb,Waquoit Bay,metoxit point,active,1998-11-01,,1998-11-03 20:15:00.0,8,8,True
+wqbnbwq,wqb,Waquoit Bay,north basin,inactive,1995-10-01,1997-12-01,2007-01-01 00:00:00.0,0,0,False
+wqbslwq,wqb,Waquoit Bay,sage lot,active,2002-05-01,,2007-01-01 00:15:00.0,8,8,True

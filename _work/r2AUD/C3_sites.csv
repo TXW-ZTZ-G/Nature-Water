@@ -1,0 +1,171 @@
+cohort,network,station,threshold,cadence,design,T_time,days,summers,mean_n,Plist_BINOM90,Pnot_BINOM90,Pins_BINOM90
+SWMP reserves,Apalachicola Bay,apacpwq,4.0,4,7,0.01723657900731479,412,4,14.6,0.0,1.0,0.0
+SWMP reserves,Apalachicola Bay,apacpwq,4.0,4,12,0.01723657900731479,412,4,14.6,0.0,1.0,0.0
+SWMP reserves,Apalachicola Bay,apadbwq,4.0,4,7,0.08572786155500538,417,4,14.85,0.3,0.7,0.0
+SWMP reserves,Apalachicola Bay,apadbwq,4.0,4,12,0.08572786155500538,417,4,14.85,0.05,0.95,0.0
+SWMP reserves,Apalachicola Bay,apaebwq,4.0,4,7,0.5195319124879869,369,4,13.3,1.0,0.0,0.0
+SWMP reserves,Apalachicola Bay,apaebwq,4.0,4,12,0.5195319124879869,369,4,13.3,0.95,0.05,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,aceeiwq,4.0,4,7,0.211254695045609,466,4,16.65,0.9,0.1,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,aceeiwq,4.0,4,12,0.211254695045609,466,4,16.65,0.5,0.5,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,acefcwq,4.0,4,7,0.6764412007472088,480,4,17.2,1.0,0.0,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,acefcwq,4.0,4,12,0.6764412007472088,480,4,17.2,1.0,0.0,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,acemcwq,4.0,4,7,0.43403718583574696,446,4,15.9,1.0,0.0,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,acemcwq,4.0,4,12,0.43403718583574696,446,4,15.9,1.0,0.0,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,acespwq,4.0,4,7,0.3699112194673168,453,4,16.1,0.95,0.05,0.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,acespwq,4.0,4,12,0.3699112194673168,453,4,16.1,0.75,0.25,0.0
+SWMP reserves,Delaware,delblwq,4.0,4,7,0.11307289608850257,422,4,15.05,1.0,0.0,0.0
+SWMP reserves,Delaware,delblwq,4.0,4,12,0.11307289608850257,422,4,15.05,0.0,1.0,0.0
+SWMP reserves,Delaware,deldswq,4.0,4,7,0.3731127969158065,419,4,15.2,1.0,0.0,0.0
+SWMP reserves,Delaware,deldswq,4.0,4,12,0.3731127969158065,419,4,15.2,0.3,0.7,0.0
+SWMP reserves,Delaware,delllwq,4.0,4,7,0.6237991546048418,488,4,17.45,1.0,0.0,0.0
+SWMP reserves,Delaware,delllwq,4.0,4,12,0.6237991546048418,488,4,17.45,1.0,0.0,0.0
+SWMP reserves,Delaware,delslwq,4.0,4,7,0.6918608460177764,477,4,17.05,1.0,0.0,0.0
+SWMP reserves,Delaware,delslwq,4.0,4,12,0.6918608460177764,477,4,17.05,1.0,0.0,0.0
+SWMP reserves,Elkhorn Slough,elkapwq,4.0,4,7,0.5859616716693604,227,4,8.2,0.3,0.0,0.7
+SWMP reserves,Elkhorn Slough,elkapwq,4.0,4,12,0.5859616716693604,227,4,8.2,0.3,0.0,0.7
+SWMP reserves,Elkhorn Slough,elknmwq,4.0,4,7,0.4151248843663275,361,4,13.0,0.95,0.0,0.05
+SWMP reserves,Elkhorn Slough,elknmwq,4.0,4,12,0.4151248843663275,361,4,13.0,0.0,0.95,0.05
+SWMP reserves,Elkhorn Slough,elksmwq,4.0,4,7,0.09009060022650056,368,4,13.1,0.35,0.6,0.05
+SWMP reserves,Elkhorn Slough,elksmwq,4.0,4,12,0.09009060022650056,368,4,13.1,0.15,0.8,0.05
+SWMP reserves,Elkhorn Slough,elkvmwq,4.0,4,7,0.007790453679361328,432,4,15.45,0.0,1.0,0.0
+SWMP reserves,Elkhorn Slough,elkvmwq,4.0,4,12,0.007790453679361328,432,4,15.45,0.0,1.0,0.0
+SWMP reserves,Grand Bay,gndbcwq,4.0,4,7,0.2191684989006596,417,4,14.8,0.9,0.1,0.0
+SWMP reserves,Grand Bay,gndbcwq,4.0,4,12,0.2191684989006596,417,4,14.8,0.4,0.6,0.0
+SWMP reserves,Grand Bay,gndbhwq,4.0,4,7,0.8193107333060221,407,4,14.45,1.0,0.0,0.0
+SWMP reserves,Grand Bay,gndbhwq,4.0,4,12,0.8193107333060221,407,4,14.45,1.0,0.0,0.0
+SWMP reserves,Grand Bay,gndblwq,4.0,4,7,0.04049054057198706,448,4,15.85,0.1,0.9,0.0
+SWMP reserves,Grand Bay,gndblwq,4.0,4,12,0.04049054057198706,448,4,15.85,0.0,1.0,0.0
+SWMP reserves,Grand Bay,gndpcwq,4.0,4,7,0.0068225790027493976,307,3,10.8,0.0,0.75,0.25
+SWMP reserves,Grand Bay,gndpcwq,4.0,4,12,0.0068225790027493976,307,3,10.8,0.0,0.75,0.25
+SWMP reserves,Great Bay,grbgbwq,4.0,4,7,0.0,237,2,8.55,0.0,0.2,0.8
+SWMP reserves,Great Bay,grbgbwq,4.0,4,12,0.0,237,2,8.55,0.0,0.2,0.8
+SWMP reserves,Great Bay,grblrwq,4.0,4,7,0.09164200866246408,243,2,8.75,0.0,0.35,0.65
+SWMP reserves,Great Bay,grblrwq,4.0,4,12,0.09164200866246408,243,2,8.75,0.0,0.35,0.65
+SWMP reserves,Great Bay,grborwq,4.0,4,7,0.004374490714929021,243,2,8.75,0.0,0.35,0.65
+SWMP reserves,Great Bay,grborwq,4.0,4,12,0.004374490714929021,243,2,8.75,0.0,0.35,0.65
+SWMP reserves,Great Bay,grbsqwq,4.0,4,7,0.006575576430401366,244,2,8.8,0.0,0.35,0.65
+SWMP reserves,Great Bay,grbsqwq,4.0,4,12,0.006575576430401366,244,2,8.8,0.0,0.35,0.65
+SWMP reserves,Guana Tolomato Matanzas,gtmfmwq,4.0,4,7,0.004015347550637994,467,4,16.7,0.0,1.0,0.0
+SWMP reserves,Guana Tolomato Matanzas,gtmfmwq,4.0,4,12,0.004015347550637994,467,4,16.7,0.0,1.0,0.0
+SWMP reserves,Guana Tolomato Matanzas,gtmpcwq,4.0,4,7,0.2719644873242328,406,4,14.45,1.0,0.0,0.0
+SWMP reserves,Guana Tolomato Matanzas,gtmpcwq,4.0,4,12,0.2719644873242328,406,4,14.45,0.9,0.1,0.0
+SWMP reserves,Guana Tolomato Matanzas,gtmpiwq,4.0,4,7,0.297619583314584,463,4,16.6,1.0,0.0,0.0
+SWMP reserves,Guana Tolomato Matanzas,gtmpiwq,4.0,4,12,0.297619583314584,463,4,16.6,0.9,0.1,0.0
+SWMP reserves,Guana Tolomato Matanzas,gtmsswq,4.0,4,7,0.05030427739591086,476,4,17.05,0.1,0.9,0.0
+SWMP reserves,Guana Tolomato Matanzas,gtmsswq,4.0,4,12,0.05030427739591086,476,4,17.05,0.0,1.0,0.0
+SWMP reserves,Heʻeia,heekkwq,4.0,4,7,0.08594033095784515,345,3,12.35,0.8,0.2,0.0
+SWMP reserves,Heʻeia,heekkwq,4.0,4,12,0.08594033095784515,345,3,12.35,0.0,1.0,0.0
+SWMP reserves,Heʻeia,heephwq,4.0,4,7,0.0,216,2,7.75,0.0,0.0,1.0
+SWMP reserves,Heʻeia,heephwq,4.0,4,12,0.0,216,2,7.75,0.0,0.0,1.0
+SWMP reserves,Heʻeia,heer9wq,4.0,4,7,0.008052404537466048,326,3,11.65,0.0,1.0,0.0
+SWMP reserves,Heʻeia,heer9wq,4.0,4,12,0.008052404537466048,326,3,11.65,0.0,1.0,0.0
+SWMP reserves,Heʻeia,heew2wq,4.0,4,7,0.8799921627534859,319,3,11.4,0.8,0.0,0.2
+SWMP reserves,Heʻeia,heew2wq,4.0,4,12,0.8799921627534859,319,3,11.4,0.8,0.0,0.2
+SWMP reserves,Hudson River,hudbmwq,4.0,4,7,0.0,333,3,11.95,0.0,1.0,0.0
+SWMP reserves,Hudson River,hudbmwq,4.0,4,12,0.0,333,3,11.95,0.0,1.0,0.0
+SWMP reserves,Hudson River,hudflwq,4.0,4,7,0.0,226,2,8.15,0.0,0.15,0.85
+SWMP reserves,Hudson River,hudflwq,4.0,4,12,0.0,226,2,8.15,0.0,0.15,0.85
+SWMP reserves,Hudson River,hudtnwq,4.0,4,7,0.09137785884663954,297,3,10.6,0.1,0.6,0.3
+SWMP reserves,Hudson River,hudtnwq,4.0,4,12,0.09137785884663954,297,3,10.6,0.0,0.7,0.3
+SWMP reserves,Hudson River,hudtswq,4.0,4,7,0.17192361487740132,365,3,13.1,0.45,0.55,0.0
+SWMP reserves,Hudson River,hudtswq,4.0,4,12,0.17192361487740132,365,3,13.1,0.3,0.7,0.0
+SWMP reserves,Jacques Cousteau,jacb6wq,4.0,4,7,0.004618044497019883,458,4,16.35,0.0,1.0,0.0
+SWMP reserves,Jacques Cousteau,jacb6wq,4.0,4,12,0.004618044497019883,458,4,16.35,0.0,1.0,0.0
+SWMP reserves,Jacques Cousteau,jacb9wq,4.0,4,7,0.00025093530431608723,457,4,16.35,0.0,1.0,0.0
+SWMP reserves,Jacques Cousteau,jacb9wq,4.0,4,12,0.00025093530431608723,457,4,16.35,0.0,1.0,0.0
+SWMP reserves,Jacques Cousteau,jacbawq,4.0,4,7,6.720430107526882e-05,465,4,16.6,0.0,1.0,0.0
+SWMP reserves,Jacques Cousteau,jacbawq,4.0,4,12,6.720430107526882e-05,465,4,16.6,0.0,1.0,0.0
+SWMP reserves,Jacques Cousteau,jacnewq,4.0,4,7,0.007649388048956083,463,4,16.5,0.0,1.0,0.0
+SWMP reserves,Jacques Cousteau,jacnewq,4.0,4,12,0.007649388048956083,463,4,16.5,0.0,1.0,0.0
+SWMP reserves,Jobos Bay,job09wq,4.0,4,7,0.5070489534682581,241,3,7.85,0.3,0.0,0.7
+SWMP reserves,Jobos Bay,job09wq,4.0,4,12,0.5070489534682581,241,3,7.85,0.3,0.0,0.7
+SWMP reserves,Jobos Bay,job10wq,4.0,4,7,0.46326264880952384,112,2,3.7,0.0,0.0,1.0
+SWMP reserves,Jobos Bay,job10wq,4.0,4,12,0.46326264880952384,112,2,3.7,0.0,0.0,1.0
+SWMP reserves,Jobos Bay,job20wq,4.0,4,7,0.031647652479157524,190,3,6.3,0.0,0.05,0.95
+SWMP reserves,Jobos Bay,job20wq,4.0,4,12,0.031647652479157524,190,3,6.3,0.0,0.05,0.95
+SWMP reserves,Kachemak Bay,kach3wq,4.0,4,7,0.0,241,2,8.65,0.0,0.3,0.7
+SWMP reserves,Kachemak Bay,kach3wq,4.0,4,12,0.0,241,2,8.65,0.0,0.3,0.7
+SWMP reserves,Kachemak Bay,kachdwq,4.0,4,7,0.0,238,2,8.55,0.0,0.25,0.75
+SWMP reserves,Kachemak Bay,kachdwq,4.0,4,12,0.0,238,2,8.55,0.0,0.25,0.75
+SWMP reserves,Kachemak Bay,kacsdwq,4.0,4,7,0.08579237306230517,244,2,8.8,0.0,0.35,0.65
+SWMP reserves,Kachemak Bay,kacsdwq,4.0,4,12,0.08579237306230517,244,2,8.8,0.1,0.25,0.65
+SWMP reserves,North Carolina,nocrcwq,4.0,4,7,0.09468462083628632,147,2,5.25,0.0,0.0,1.0
+SWMP reserves,North Carolina,nocrcwq,4.0,4,12,0.09468462083628632,147,2,5.25,0.0,0.0,1.0
+SWMP reserves,North Carolina,noczbwq,4.0,4,7,0.2482002617801047,191,2,6.85,0.0,0.0,1.0
+SWMP reserves,North Carolina,noczbwq,4.0,4,12,0.2482002617801047,191,2,6.85,0.0,0.0,1.0
+SWMP reserves,North Inlet-Winyah Bay,niwcbwq,4.0,4,7,0.3790116353407493,326,3,11.7,1.0,0.0,0.0
+SWMP reserves,North Inlet-Winyah Bay,niwcbwq,4.0,4,12,0.3790116353407493,326,3,11.7,0.65,0.35,0.0
+SWMP reserves,North Inlet-Winyah Bay,niwdcwq,4.0,4,7,0.3152049133279761,363,3,13.0,1.0,0.0,0.0
+SWMP reserves,North Inlet-Winyah Bay,niwdcwq,4.0,4,12,0.3152049133279761,363,3,13.0,0.2,0.8,0.0
+SWMP reserves,North Inlet-Winyah Bay,niwolwq,4.0,4,7,0.47925197090997984,341,3,12.25,1.0,0.0,0.0
+SWMP reserves,North Inlet-Winyah Bay,niwolwq,4.0,4,12,0.47925197090997984,341,3,12.25,0.9,0.1,0.0
+SWMP reserves,North Inlet-Winyah Bay,niwtawq,4.0,4,7,0.28031167941545837,365,3,13.1,1.0,0.0,0.0
+SWMP reserves,North Inlet-Winyah Bay,niwtawq,4.0,4,12,0.28031167941545837,365,3,13.1,0.6,0.4,0.0
+SWMP reserves,Padilla Bay,pdbbpwq,4.0,4,7,0.0006254299831133904,168,2,6.05,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,pdbbpwq,4.0,4,12,0.0006254299831133904,168,2,6.05,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,pdbbywq,4.0,4,7,0.0006321657423637251,363,3,13.05,0.0,1.0,0.0
+SWMP reserves,Padilla Bay,pdbbywq,4.0,4,12,0.0006321657423637251,363,3,13.05,0.0,1.0,0.0
+SWMP reserves,Padilla Bay,pdbgswq,4.0,4,7,0.0,296,3,10.65,0.0,0.95,0.05
+SWMP reserves,Padilla Bay,pdbgswq,4.0,4,12,0.0,296,3,10.65,0.0,0.95,0.05
+SWMP reserves,Rookery Bay,rkbfbwq,4.0,4,7,0.45563930571882993,452,4,16.1,1.0,0.0,0.0
+SWMP reserves,Rookery Bay,rkbfbwq,4.0,4,12,0.45563930571882993,452,4,16.1,0.9,0.1,0.0
+SWMP reserves,Rookery Bay,rkbfuwq,4.0,4,7,0.5989293031658258,473,4,16.95,1.0,0.0,0.0
+SWMP reserves,Rookery Bay,rkbfuwq,4.0,4,12,0.5989293031658258,473,4,16.95,1.0,0.0,0.0
+SWMP reserves,Rookery Bay,rkblhwq,4.0,4,7,0.269200011030527,378,4,13.45,1.0,0.0,0.0
+SWMP reserves,Rookery Bay,rkblhwq,4.0,4,12,0.269200011030527,378,4,13.45,0.4,0.6,0.0
+SWMP reserves,Rookery Bay,rkbmbwq,4.0,4,7,0.8170308219916744,483,4,17.2,1.0,0.0,0.0
+SWMP reserves,Rookery Bay,rkbmbwq,4.0,4,12,0.8170308219916744,483,4,17.2,1.0,0.0,0.0
+SWMP reserves,San Francisco Bay,sfbccwq,4.0,4,7,0.009739782416936195,285,4,10.3,0.0,0.55,0.45
+SWMP reserves,San Francisco Bay,sfbccwq,4.0,4,12,0.009739782416936195,285,4,10.3,0.0,0.55,0.45
+SWMP reserves,San Francisco Bay,sfbfmwq,4.0,4,7,0.017366008462623414,473,4,16.95,0.05,0.95,0.0
+SWMP reserves,San Francisco Bay,sfbfmwq,4.0,4,12,0.017366008462623414,473,4,16.95,0.0,1.0,0.0
+SWMP reserves,San Francisco Bay,sfbgcwq,4.0,4,7,0.22642606329790946,448,4,15.95,1.0,0.0,0.0
+SWMP reserves,San Francisco Bay,sfbgcwq,4.0,4,12,0.22642606329790946,448,4,15.95,0.25,0.75,0.0
+SWMP reserves,San Francisco Bay,sfbsmwq,4.0,4,7,0.018186475409836065,488,4,17.45,0.0,1.0,0.0
+SWMP reserves,San Francisco Bay,sfbsmwq,4.0,4,12,0.018186475409836065,488,4,17.45,0.0,1.0,0.0
+SWMP reserves,Sapelo Island,sapcawq,4.0,4,7,0.1981165983753864,145,2,5.1,0.0,0.0,1.0
+SWMP reserves,Sapelo Island,sapcawq,4.0,4,12,0.1981165983753864,145,2,5.1,0.0,0.0,1.0
+SWMP reserves,Sapelo Island,saphdwq,4.0,4,7,0.5465691025392518,215,2,7.75,0.1,0.0,0.9
+SWMP reserves,Sapelo Island,saphdwq,4.0,4,12,0.5465691025392518,215,2,7.75,0.1,0.0,0.9
+SWMP reserves,Sapelo Island,sapldwq,4.0,4,7,0.1255387931034483,174,2,6.2,0.0,0.0,1.0
+SWMP reserves,Sapelo Island,sapldwq,4.0,4,12,0.1255387931034483,174,2,6.2,0.0,0.0,1.0
+SWMP reserves,South Slough,soschwq,4.0,4,7,0.0004210349037935245,248,3,8.85,0.0,0.35,0.65
+SWMP reserves,South Slough,soschwq,4.0,4,12,0.0004210349037935245,248,3,8.85,0.0,0.35,0.65
+SWMP reserves,South Slough,sosecwq,4.0,4,7,0.0343682073575852,254,3,9.1,0.0,0.35,0.65
+SWMP reserves,South Slough,sosecwq,4.0,4,12,0.0343682073575852,254,3,9.1,0.0,0.35,0.65
+SWMP reserves,South Slough,sosvawq,4.0,4,7,0.03555392955732198,314,3,11.4,0.0,0.85,0.15
+SWMP reserves,South Slough,sosvawq,4.0,4,12,0.03555392955732198,314,3,11.4,0.0,0.85,0.15
+SWMP reserves,South Slough,soswiwq,4.0,4,7,0.05792596778751059,295,3,10.6,0.05,0.8,0.15
+SWMP reserves,South Slough,soswiwq,4.0,4,12,0.05792596778751059,295,3,10.6,0.05,0.8,0.15
+SWMP reserves,Tijuana River,tjrbrwq,4.0,4,7,0.5299345847554039,147,2,5.3,0.0,0.0,1.0
+SWMP reserves,Tijuana River,tjrbrwq,4.0,4,12,0.5299345847554039,147,2,5.3,0.0,0.0,1.0
+SWMP reserves,Tijuana River,tjroswq,4.0,4,7,0.6015215833287392,189,2,6.75,0.0,0.0,1.0
+SWMP reserves,Tijuana River,tjroswq,4.0,4,12,0.6015215833287392,189,2,6.75,0.0,0.0,1.0
+SWMP reserves,Tijuana River,tjrprwq,4.0,4,7,0.1326155462184874,238,2,8.55,0.15,0.0,0.85
+SWMP reserves,Tijuana River,tjrprwq,4.0,4,12,0.1326155462184874,238,2,8.55,0.0,0.15,0.85
+SWMP reserves,Tijuana River,tjrsbwq,4.0,4,7,0.09336263736263736,237,2,8.55,0.15,0.15,0.7
+SWMP reserves,Tijuana River,tjrsbwq,4.0,4,12,0.09336263736263736,237,2,8.55,0.0,0.3,0.7
+SWMP reserves,Waquoit Bay,wqbcrwq,4.0,4,7,0.4559249864105816,230,2,8.25,0.2,0.0,0.8
+SWMP reserves,Waquoit Bay,wqbcrwq,4.0,4,12,0.4559249864105816,230,2,8.25,0.2,0.0,0.8
+SWMP reserves,Waquoit Bay,wqbmhwq,4.0,4,7,0.0,311,3,11.1,0.0,0.95,0.05
+SWMP reserves,Waquoit Bay,wqbmhwq,4.0,4,12,0.0,311,3,11.1,0.0,0.95,0.05
+SWMP reserves,Waquoit Bay,wqbmpwq,4.0,4,7,0.13400629068831835,285,3,10.3,0.35,0.15,0.5
+SWMP reserves,Waquoit Bay,wqbmpwq,4.0,4,12,0.13400629068831835,285,3,10.3,0.0,0.5,0.5
+SWMP reserves,Waquoit Bay,wqbslwq,4.0,4,7,0.07988679488004116,324,3,11.45,0.25,0.75,0.0
+SWMP reserves,Waquoit Bay,wqbslwq,4.0,4,12,0.07988679488004116,324,3,11.45,0.0,1.0,0.0
+SWMP reserves,Weeks Bay,wkbfrwq,4.0,4,7,0.1351795649974709,412,4,14.7,0.3,0.7,0.0
+SWMP reserves,Weeks Bay,wkbfrwq,4.0,4,12,0.1351795649974709,412,4,14.7,0.25,0.75,0.0
+SWMP reserves,Weeks Bay,wkbmbwq,4.0,4,7,0.2172809829059829,390,4,13.9,1.0,0.0,0.0
+SWMP reserves,Weeks Bay,wkbmbwq,4.0,4,12,0.2172809829059829,390,4,13.9,0.2,0.8,0.0
+SWMP reserves,Weeks Bay,wkbmrwq,4.0,4,7,0.20013427169182332,450,4,16.1,0.9,0.1,0.0
+SWMP reserves,Weeks Bay,wkbmrwq,4.0,4,12,0.20013427169182332,450,4,16.1,0.45,0.55,0.0
+SWMP reserves,Weeks Bay,wkbwbwq,4.0,4,7,0.09653238896266784,353,4,12.6,0.4,0.6,0.0
+SWMP reserves,Weeks Bay,wkbwbwq,4.0,4,12,0.09653238896266784,353,4,12.6,0.05,0.95,0.0
+SWMP reserves,Wells,welhtwq,4.0,4,7,0.07044901570449015,471,4,16.9,0.35,0.65,0.0
+SWMP reserves,Wells,welhtwq,4.0,4,12,0.07044901570449015,471,4,16.9,0.05,0.95,0.0
+SWMP reserves,Wells,welinwq,4.0,4,7,0.011700017575133696,415,4,14.85,0.0,1.0,0.0
+SWMP reserves,Wells,welinwq,4.0,4,12,0.011700017575133696,415,4,14.85,0.0,1.0,0.0
+SWMP reserves,Wells,wellmwq,4.0,4,7,0.0018376079594676186,397,4,14.3,0.0,1.0,0.0
+SWMP reserves,Wells,wellmwq,4.0,4,12,0.0018376079594676186,397,4,14.3,0.0,1.0,0.0
+SWMP reserves,Wells,welsmwq,4.0,4,7,0.0005506607929515419,436,4,15.6,0.0,1.0,0.0
+SWMP reserves,Wells,welsmwq,4.0,4,12,0.0005506607929515419,436,4,15.6,0.0,1.0,0.0

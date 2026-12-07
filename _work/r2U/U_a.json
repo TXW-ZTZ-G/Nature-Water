@@ -1,0 +1,167 @@
+{
+ "pre_window_build": {
+  "values": 8590183,
+  "approved": 8590183,
+  "no_qualifier": 8572135,
+  "in_range": 8571813,
+  "quarter_hour_in_season": 7650051,
+  "missing_responses": 269
+ },
+ "gauges": 517,
+ "exceeding": 50,
+ "no_pre_window_record": {
+  "exceeding": 10,
+  "non_exceeding": 133
+ },
+ "no_drainage_area": {
+  "exceeding": 7,
+  "non_exceeding": 48
+ },
+ "R_primary": {
+  "units": 40,
+  "states": 19,
+  "terciles": {
+   "1": {
+    "units": 14,
+    "states": 6,
+    "value_range": [
+     0.3,
+     1.4
+    ],
+    "d": 0.20312499999999997,
+    "lo": 0.0,
+    "hi": 0.5343749999999999,
+    "undefined": 6
+   },
+   "2": {
+    "units": 14,
+    "states": 11,
+    "value_range": [
+     1.7,
+     3.1
+    ],
+    "d": 0.39545454545454545,
+    "lo": 0.27291666666666664,
+    "hi": 0.5499999999999999,
+    "undefined": 0
+   },
+   "3": {
+    "units": 12,
+    "states": 8,
+    "value_range": [
+     3.5,
+     15.0
+    ],
+    "d": 0.34843750000000007,
+    "lo": 0.042857142857142864,
+    "hi": 0.6267931547619047,
+    "undefined": 0
+   }
+  },
+  "contrast": 0.1453125000000001,
+  "lo": -0.32999999999999996,
+  "hi": 0.506953125,
+  "undefined": 6,
+  "floor": true,
+  "cls": "INCONCLUSIVE",
+  "spearman_rho_descriptive": 0.39922689337392914
+ },
+ "drainage_secondary": {
+  "units": 43,
+  "states": 18,
+  "terciles": {
+   "1": {
+    "units": 15,
+    "states": 7,
+    "value_range": [
+     0.4,
+     51.0
+    ],
+    "d": 0.3692857142857143,
+    "lo": 0.13999999999999999,
+    "hi": 0.6083333333333333,
+    "undefined": 2
+   },
+   "2": {
+    "units": 14,
+    "states": 8,
+    "value_range": [
+     60.1,
+     630.0
+    ],
+    "d": 0.244375,
+    "lo": 0.05099583333333334,
+    "hi": 0.48999999999999994,
+    "undefined": 0
+   },
+   "3": {
+    "units": 14,
+    "states": 10,
+    "value_range": [
+     1040.0,
+     37300.0
+    ],
+    "d": 0.24874999999999997,
+    "lo": 0.019980769230769246,
+    "hi": 0.4875,
+    "undefined": 0
+   }
+  },
+  "contrast": -0.1205357142857143,
+  "lo": -0.4473265625,
+  "hi": 0.22117207792207777,
+  "undefined": 2,
+  "floor": true,
+  "cls": "INCONCLUSIVE",
+  "spearman_rho_descriptive": 0.04133417410659235
+ },
+ "R_FI_non_exceeding_descriptive": {
+  "units": 334,
+  "states": 39,
+  "terciles": {
+   "1": {
+    "units": 115,
+    "states": 31,
+    "value_range": [
+     0.1,
+     1.0
+    ],
+    "d": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "undefined": 0
+   },
+   "2": {
+    "units": 108,
+    "states": 31,
+    "value_range": [
+     1.1,
+     1.95
+    ],
+    "d": 0.0016617790811339198,
+    "lo": 0.0,
+    "hi": 0.0044444444444444444,
+    "undefined": 0
+   },
+   "3": {
+    "units": 111,
+    "states": 29,
+    "value_range": [
+     2.0,
+     7.9
+    ],
+    "d": 0.019360632183908044,
+    "lo": 0.0005208333333333333,
+    "hi": 0.05219165319683908,
+    "undefined": 0
+   }
+  },
+  "contrast": 0.019360632183908044,
+  "lo": 0.0005208333333333333,
+  "hi": 0.05219165319683908,
+  "undefined": 0,
+  "floor": true,
+  "cls": "INCONCLUSIVE",
+  "spearman_rho_descriptive": 0.19560962014512548
+ }
+}

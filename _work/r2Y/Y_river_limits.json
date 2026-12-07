@@ -1,0 +1,70 @@
+{
+ "label": "descriptive, computed after the river results were known",
+ "criterion": 4.0,
+ "tolerance": 0.1,
+ "reserve_check": {
+  "7": {
+   "FA": 0.0,
+   "FI": 0.33854166666666663,
+   "FA_count": 0,
+   "exceeding": 34,
+   "FI_count": 11,
+   "others": 43,
+   "clusters_FA": 14,
+   "clusters_FI": 16
+  },
+  "10": {
+   "FA": 0.023809523809523808,
+   "FI": 0.2708333333333333,
+   "FA_count": 1,
+   "exceeding": 34,
+   "FI_count": 8,
+   "others": 43,
+   "clusters_FA": 14,
+   "clusters_FI": 16
+  },
+  "12": {
+   "FA": 0.1130952380952381,
+   "FI": 0.046875,
+   "FA_count": 4,
+   "exceeding": 34,
+   "FI_count": 2,
+   "others": 43,
+   "clusters_FA": 14,
+   "clusters_FI": 16
+  },
+  "16": {
+   "FA": 0.375,
+   "FI": 0.0,
+   "FA_count": 14,
+   "exceeding": 34,
+   "FI_count": 0,
+   "others": 43,
+   "clusters_FA": 14,
+   "clusters_FI": 16
+  }
+ },
+ "rivers": {
+  "7": {
+   "FA": 0.0,
+   "FI": 0.03260148550846225,
+   "FA_count": 0,
+   "exceeding": 50,
+   "FI_count": 15,
+   "others": 467,
+   "clusters_FA": 21,
+   "clusters_FI": 43
+  },
+  "12": {
+   "FA": 0.2893424036281179,
+   "FI": 0.023255813953488372,
+   "FA_count": 13,
+   "exceeding": 50,
+   "FI_count": 1,
+   "others": 467,
+   "clusters_FA": 21,
+   "clusters_FI": 43
+  }
+ },
+ "weighting": "site indicator, mean within jurisdiction, then equal jurisdiction weights"
+}

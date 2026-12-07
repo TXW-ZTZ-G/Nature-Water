@@ -1,0 +1,8 @@
+{
+ "train_sites": 92,
+ "train_reserves": 23,
+ "train_site_windows": 182,
+ "test_sites": 77,
+ "test_reserves": 20,
+ "universe": 24
+}

@@ -1,0 +1,8 @@
+reserve,site,days,summers,summers_ge45,years,T_time_4,T_time_5,truly_exceeding_4,P_listed_7,P_declared_attaining_7,P_not_assessable_7,P_listed_12,P_declared_attaining_12,P_not_assessable_12
+Lake Superior,lksbawq,313,3,3,2021;2022;2023,0.0,0.0014312341898548794,False,0.0,0.7,0.3,0.0,0.7,0.3
+Lake Superior,lksblwq,243,3,2,2021;2022;2023,0.0,0.0,False,0.0,0.2,0.8,0.0,0.2,0.8
+Lake Superior,lksolwq,329,3,3,2021;2022;2023,0.0,0.0,False,0.0,1.0,0.0,0.0,1.0,0.0
+Lake Superior,lkspowq,366,3,3,2021;2022;2023,0.04977942222854703,0.271922584317632,False,0.0,1.0,0.0,0.0,1.0,0.0
+Old Woman Creek,owcdrwq,347,3,3,2021;2022;2023,0.5593332332182009,0.7221504730440006,True,1.0,0.0,0.0,1.0,0.0,0.0
+Old Woman Creek,owcolwq,330,3,3,2021;2022;2023,0.3978195607520935,0.5401485226734081,True,1.0,0.0,0.0,0.9,0.1,0.0
+Old Woman Creek,owcwmwq,341,3,3,2021;2022;2023,0.3640362936486115,0.4975101579445819,True,0.9,0.1,0.0,0.8,0.2,0.0

@@ -1,0 +1,9 @@
+network,threshold,year,gain_pp,hour_cov,hour_det,same_hour
+Narragansett Bay,2.0,2010,0.0,8,8,True
+Narragansett Bay,2.0,2011,0.0,8,8,True
+Narragansett Bay,3.2,2010,2.496647793861581,12,10,False
+Narragansett Bay,3.2,2011,-0.5046615625199069,12,10,False
+Narragansett Bay,4.0,2010,1.5354115585336554,10,8,False
+Narragansett Bay,4.0,2011,-0.002292946495761967,10,8,False
+Narragansett Bay,5.0,2010,0.699422664646979,14,8,False
+Narragansett Bay,5.0,2011,0.15255998666447737,14,8,False

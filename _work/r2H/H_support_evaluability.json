@@ -1,0 +1,23 @@
+{
+ "support": {
+  "stations_in_set": 129,
+  "stations_with_accepted_data": 96,
+  "site_windows": 182,
+  "sites": 92,
+  "reserves": 23,
+  "added_sites": 21,
+  "added_reserves": 7,
+  "windows_by_block": {
+   "2013-2016": 92,
+   "2017-2020": 90
+  },
+  "station_summers_off_grid": 0,
+  "station_windows_excluded_off_grid": 0
+ },
+ "evaluability": {
+  "exceeding_sites": 46,
+  "exceeding_reserves": 19,
+  "non_exceeding_sites": 54,
+  "evaluable": true
+ }
+}

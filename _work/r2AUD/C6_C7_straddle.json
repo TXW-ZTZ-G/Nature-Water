@@ -1,0 +1,120 @@
+{
+ "status": "post hoc (audit round, 2026-12-03)",
+ "C6_forward_tests": [
+  {
+   "file": "A_straddle_heldout.csv",
+   "analysis": "primary frame: class 2017-2020 -> errors 2021-2024",
+   "quantity": "D_FA12",
+   "straddling_sites": 3,
+   "straddling_clusters": 3,
+   "non_straddling_sites": 25,
+   "non_straddling_clusters": 11,
+   "evaluable": false
+  },
+  {
+   "file": "A_straddle_heldout.csv",
+   "analysis": "primary frame: class 2017-2020 -> errors 2021-2024",
+   "quantity": "D_FI07",
+   "straddling_sites": 6,
+   "straddling_clusters": 6,
+   "non_straddling_sites": 21,
+   "non_straddling_clusters": 10,
+   "evaluable": true
+  },
+  {
+   "file": "A_straddle_heldout.csv",
+   "analysis": "reverse frame: class 2021-2024 -> errors 2017-2020",
+   "quantity": "D_FA12",
+   "straddling_sites": 3,
+   "straddling_clusters": 3,
+   "non_straddling_sites": 29,
+   "non_straddling_clusters": 13,
+   "evaluable": false
+  },
+  {
+   "file": "A_straddle_heldout.csv",
+   "analysis": "reverse frame: class 2021-2024 -> errors 2017-2020",
+   "quantity": "D_FI07",
+   "straddling_sites": 10,
+   "straddling_clusters": 10,
+   "non_straddling_sites": 29,
+   "non_straddling_clusters": 12,
+   "evaluable": true
+  },
+  {
+   "file": "A_straddle_rivers.csv",
+   "analysis": "rivers: class earliest summer -> errors later summers",
+   "quantity": "D_FA12",
+   "straddling_sites": 4,
+   "straddling_clusters": 4,
+   "non_straddling_sites": 26,
+   "non_straddling_clusters": 11,
+   "evaluable": false
+  },
+  {
+   "file": "A_straddle_rivers.csv",
+   "analysis": "rivers: class earliest summer -> errors later summers",
+   "quantity": "D_FI07",
+   "straddling_sites": 1,
+   "straddling_clusters": 1,
+   "non_straddling_sites": 325,
+   "non_straddling_clusters": 36,
+   "evaluable": false
+  }
+ ],
+ "C6_floor": "at least 5 straddling and 5 non-straddling sites, each group in at least 3 clusters (amplification_run.py:190-191; spec _review/amplification_addendum.md s3)",
+ "C6_not_evaluable": [
+  {
+   "file": "A_straddle_heldout.csv",
+   "analysis": "primary frame: class 2017-2020 -> errors 2021-2024",
+   "quantity": "D_FA12",
+   "straddling_sites": 3,
+   "straddling_clusters": 3,
+   "non_straddling_sites": 25,
+   "non_straddling_clusters": 11,
+   "evaluable": false
+  },
+  {
+   "file": "A_straddle_heldout.csv",
+   "analysis": "reverse frame: class 2021-2024 -> errors 2017-2020",
+   "quantity": "D_FA12",
+   "straddling_sites": 3,
+   "straddling_clusters": 3,
+   "non_straddling_sites": 29,
+   "non_straddling_clusters": 13,
+   "evaluable": false
+  },
+  {
+   "file": "A_straddle_rivers.csv",
+   "analysis": "rivers: class earliest summer -> errors later summers",
+   "quantity": "D_FA12",
+   "straddling_sites": 4,
+   "straddling_clusters": 4,
+   "non_straddling_sites": 26,
+   "non_straddling_clusters": 11,
+   "evaluable": false
+  },
+  {
+   "file": "A_straddle_rivers.csv",
+   "analysis": "rivers: class earliest summer -> errors later summers",
+   "quantity": "D_FI07",
+   "straddling_sites": 1,
+   "straddling_clusters": 1,
+   "non_straddling_sites": 325,
+   "non_straddling_clusters": 36,
+   "evaluable": false
+  }
+ ],
+ "C7": {
+  "unimpaired_gauges": 467,
+  "jurisdictions": 43,
+  "straddling_07": 15,
+  "straddling_jurisdictions": 9,
+  "share_pooled": 0.032119914346895075,
+  "share_jurisdiction_weighted": 0.03260148550846225,
+  "share_of_summed_Plist07_at_straddling": 0.9285714285714286,
+  "summed_Plist07": 2.1,
+  "summed_Plist07_straddling": 1.9500000000000002,
+  "note": "base: all 467 unimpaired gauges, including those whose four-weekly schedules average fewer than ten samples; the registry row STR_rivers_same_D_FI07_share_errors_at_straddling (0.9268) used the 391 gauges with at least ten"
+ }
+}

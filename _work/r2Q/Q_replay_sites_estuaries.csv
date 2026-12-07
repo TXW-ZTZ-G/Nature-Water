@@ -1,0 +1,67 @@
+cluster,site,state,T_time,Plist_agency,Pnot_agency,Pins_agency,Plist_7,Pnot_7,Plist_12,Pnot_12,Plist_random_08_16,Pnot_random_08_16
+Ashepoo Combahee Edisto Basin,aceeiwq,South Carolina,0.211254695045609,0.509,0.491,0.0,0.9,0.1,0.5,0.5,0.4005,0.5995
+Ashepoo Combahee Edisto Basin,acefcwq,South Carolina,0.6764412007472088,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+Ashepoo Combahee Edisto Basin,acemcwq,South Carolina,0.43403718583574696,0.9985,0.0015,0.0,1.0,0.0,1.0,0.0,0.986,0.014
+Ashepoo Combahee Edisto Basin,acespwq,South Carolina,0.3699112194673168,0.92825,0.07175,0.0,0.95,0.05,0.75,0.25,0.73425,0.26575
+Apalachicola Bay,apacpwq,Florida,0.01723657900731479,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Apalachicola Bay,apadbwq,Florida,0.08572786155500538,0.1245,0.8755,0.0,0.3,0.7,0.05,0.95,0.05775,0.94225
+Apalachicola Bay,apaebwq,Florida,0.5195319124879869,0.988,0.012,0.0,1.0,0.0,0.95,0.05,0.98075,0.01925
+Delaware,delblwq,Delaware,0.11307289608850257,0.782,0.218,0.0,1.0,0.0,0.0,1.0,0.06375,0.93625
+Delaware,deldswq,Delaware,0.3731127969158065,1.0,0.0,0.0,1.0,0.0,0.3,0.7,0.626,0.374
+Delaware,delllwq,Delaware,0.6237991546048418,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+Delaware,delslwq,Delaware,0.6918608460177764,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+Elkhorn Slough,elkapwq,California,0.5859616716693604,0.294,0.0,0.706,0.3,0.0,0.3,0.0,0.29875,0.00125
+Elkhorn Slough,elknmwq,California,0.4151248843663275,0.7665,0.1835,0.05,0.95,0.0,0.0,0.95,0.51825,0.43175
+Elkhorn Slough,elksmwq,California,0.09009060022650056,0.193,0.757,0.05,0.35,0.6,0.15,0.8,0.13925,0.81075
+Elkhorn Slough,elkvmwq,California,0.007790453679361328,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Grand Bay,gndbcwq,Mississippi,0.2191684989006596,0.62875,0.37125,0.0,0.9,0.1,0.4,0.6,0.37875,0.62125
+Grand Bay,gndbhwq,Mississippi,0.8193107333060221,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+Grand Bay,gndblwq,Mississippi,0.04049054057198706,0.001,0.999,0.0,0.1,0.9,0.0,1.0,0.0,1.0
+Grand Bay,gndpcwq,Mississippi,0.0068225790027493976,0.0,0.75,0.25,0.0,0.75,0.0,0.75,0.0,0.75
+Great Bay,grbgbwq,New Hampshire,0.0,0.0,0.2,0.8,0.0,0.2,0.0,0.2,0.0,0.2
+Great Bay,grblrwq,New Hampshire,0.09164200866246408,0.0765,0.2735,0.65,0.0,0.35,0.0,0.35,0.0195,0.3305
+Great Bay,grborwq,New Hampshire,0.004374490714929021,0.0,0.35,0.65,0.0,0.35,0.0,0.35,0.0,0.35
+Great Bay,grbsqwq,New Hampshire,0.006575576430401366,0.0,0.35,0.65,0.0,0.35,0.0,0.35,0.0,0.35
+Guana Tolomato Matanzas,gtmfmwq,Florida,0.004015347550637994,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Guana Tolomato Matanzas,gtmpcwq,Florida,0.2719644873242328,0.9555,0.0445,0.0,1.0,0.0,0.9,0.1,0.879,0.121
+Guana Tolomato Matanzas,gtmpiwq,Florida,0.297619583314584,0.96925,0.03075,0.0,1.0,0.0,0.9,0.1,0.90325,0.09675
+Guana Tolomato Matanzas,gtmsswq,Florida,0.05030427739591086,0.028,0.972,0.0,0.1,0.9,0.0,1.0,0.00925,0.99075
+Heʻeia,heekkwq,Hawaii,0.08594033095784515,0.00275,0.99725,0.0,0.8,0.2,0.0,1.0,0.0,1.0
+Heʻeia,heephwq,Hawaii,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+Heʻeia,heer9wq,Hawaii,0.008052404537466048,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Heʻeia,heew2wq,Hawaii,0.8799921627534859,0.8,0.0,0.2,0.8,0.0,0.8,0.0,0.7995,0.0005
+Hudson River,hudbmwq,New York,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Hudson River,hudflwq,New York,0.0,0.0,0.15,0.85,0.0,0.15,0.0,0.15,0.0,0.15
+Hudson River,hudtnwq,New York,0.09137785884663954,0.03675,0.66325,0.3,0.1,0.6,0.0,0.7,0.02325,0.67675
+Hudson River,hudtswq,New York,0.17192361487740132,0.37675,0.62325,0.0,0.45,0.55,0.3,0.7,0.264,0.736
+Jacques Cousteau,jacb6wq,New Jersey,0.004618044497019883,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Jacques Cousteau,jacb9wq,New Jersey,0.00025093530431608723,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Jacques Cousteau,jacbawq,New Jersey,6.720430107526882e-05,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Jacques Cousteau,jacnewq,New Jersey,0.007649388048956083,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0
+Kachemak Bay,kach3wq,Alaska,0.0,0.0,0.3,0.7,0.0,0.3,0.0,0.3,0.0,0.3
+Kachemak Bay,kachdwq,Alaska,0.0,0.0,0.25,0.75,0.0,0.25,0.0,0.25,0.0,0.25
+Kachemak Bay,kacsdwq,Alaska,0.08579237306230517,0.00675,0.34325,0.65,0.0,0.35,0.1,0.25,0.01425,0.33575
+North Inlet-Winyah Bay,niwcbwq,South Carolina,0.3790116353407493,0.939,0.061,0.0,1.0,0.0,0.65,0.35,0.70025,0.29975
+North Inlet-Winyah Bay,niwdcwq,South Carolina,0.3152049133279761,0.84975,0.15025,0.0,1.0,0.0,0.2,0.8,0.48775,0.51225
+North Inlet-Winyah Bay,niwolwq,South Carolina,0.47925197090997984,0.99775,0.00225,0.0,1.0,0.0,0.9,0.1,0.91175,0.08825
+North Inlet-Winyah Bay,niwtawq,South Carolina,0.28031167941545837,0.809,0.191,0.0,1.0,0.0,0.6,0.4,0.57375,0.42625
+Rookery Bay,rkbfbwq,Florida,0.45563930571882993,0.997,0.003,0.0,1.0,0.0,0.9,0.1,0.96975,0.03025
+Rookery Bay,rkbfuwq,Florida,0.5989293031658258,1.0,0.0,0.0,1.0,0.0,1.0,0.0,0.99975,0.00025
+Rookery Bay,rkblhwq,Florida,0.269200011030527,0.84075,0.15925,0.0,1.0,0.0,0.4,0.6,0.57275,0.42725
+Rookery Bay,rkbmbwq,Florida,0.8170308219916744,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,California,0.009739782416936195,0.0,0.544,0.456,0.0,0.55,0.0,0.55,0.0,0.55
+San Francisco Bay,sfbfmwq,California,0.017366008462623414,0.006,0.994,0.0,0.05,0.95,0.0,1.0,0.002,0.998
+San Francisco Bay,sfbgcwq,California,0.22642606329790946,0.709,0.291,0.0,1.0,0.0,0.25,0.75,0.4915,0.5085
+San Francisco Bay,sfbsmwq,California,0.018186475409836065,0.0025,0.9975,0.0,0.0,1.0,0.0,1.0,0.0005,0.9995
+South Slough,soschwq,Oregon,0.0004210349037935245,0.0,0.35,0.65,0.0,0.35,0.0,0.35,0.0,0.35
+South Slough,sosecwq,Oregon,0.0343682073575852,0.0,0.35,0.65,0.0,0.35,0.0,0.35,0.0,0.35
+South Slough,sosvawq,Oregon,0.03555392955732198,0.0,0.85,0.15,0.0,0.85,0.0,0.85,0.0,0.85
+South Slough,soswiwq,Oregon,0.05792596778751059,0.03475,0.81525,0.15,0.05,0.8,0.05,0.8,0.02725,0.82275
+Tijuana River,tjrbrwq,California,0.5299345847554039,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tijuana River,tjroswq,California,0.6015215833287392,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+Tijuana River,tjrprwq,California,0.1326155462184874,0.002,0.148,0.85,0.15,0.0,0.0,0.15,0.0,0.15
+Tijuana River,tjrsbwq,California,0.09336263736263736,0.004,0.296,0.7,0.15,0.15,0.0,0.3,0.001,0.299
+Waquoit Bay,wqbcrwq,Massachusetts,0.4559249864105816,0.19825,0.00175,0.8,0.2,0.0,0.2,0.0,0.17925,0.02075
+Waquoit Bay,wqbmhwq,Massachusetts,0.0,0.0,0.95,0.05,0.0,0.95,0.0,0.95,0.0,0.95
+Waquoit Bay,wqbmpwq,Massachusetts,0.13400629068831835,0.049,0.451,0.5,0.35,0.15,0.0,0.5,0.019,0.481
+Waquoit Bay,wqbslwq,Massachusetts,0.07988679488004116,0.02375,0.97625,0.0,0.25,0.75,0.0,1.0,0.007,0.993

@@ -1,0 +1,352 @@
+{
+ "frame": "reverse",
+ "excluded_n4_below_10": {
+  "sites": 0,
+  "exceeding": 0,
+  "non_exceeding": 0
+ },
+ "sites_total": 73,
+ "no_deployment_by_D": {
+  "3": 0,
+  "7": 0,
+  "14": 0,
+  "28": 0,
+  "whole": 0
+ },
+ "sites_by_D": {
+  "3": 73,
+  "7": 73,
+  "14": 73,
+  "28": 73,
+  "whole": 73
+ },
+ "evaluability": {
+  "exceeding_sites": 34,
+  "exceeding_clusters": 14,
+  "non_exceeding_sites": 39,
+  "non_exceeding_clusters": 15,
+  "evaluable": true
+ },
+ "verdict": "A3",
+ "primary": {
+  "contrast": "primary: 12 + site-TR90 (D = 14) vs 12 + BINOM90",
+  "a": "site12_14",
+  "b": "12+BINOM90",
+  "sites": 73,
+  "clusters": 19,
+  "dBER": -0.044070932539682556,
+  "dBER_lo": -0.09712909007352938,
+  "dBER_hi": 0.0038376813616071283,
+  "dBER_class": "INCONCLUSIVE",
+  "dBER_undefined_draws": 0,
+  "dFA": -0.1119196428571429,
+  "dFA_lo": -0.21354270833333336,
+  "dFA_hi": -0.01973200334821424,
+  "dFA_class": "MATERIAL FALL",
+  "dFA_undefined_draws": 0,
+  "dFI": 0.02377777777777778,
+  "dFI_lo": 0.013999877450980393,
+  "dFI_hi": 0.034583984374999995,
+  "dFI_class": "INCONCLUSIVE",
+  "dFI_undefined_draws": 0
+ },
+ "key_a": {
+  "reduced_both": false,
+  "reduced_one_without_raising_other": false,
+  "contrast": "key (a): 12 + site-TR90 (D = 14) vs 12 + RAW",
+  "a": "site12_14",
+  "b": "12+RAW",
+  "sites": 73,
+  "clusters": 19,
+  "dBER": 0.03831994047619047,
+  "dBER_lo": -0.010992287660256384,
+  "dBER_hi": 0.08362660900297615,
+  "dBER_class": "INCONCLUSIVE",
+  "dBER_undefined_draws": 0,
+  "dFA": 0.13063988095238097,
+  "dFA_lo": 0.015248586309523795,
+  "dFA_hi": 0.24599128605769222,
+  "dFA_class": "MATERIAL RISE",
+  "dFA_undefined_draws": 0,
+  "dFI": -0.054,
+  "dFI_lo": -0.112335546875,
+  "dFI_hi": -0.013083333333333336,
+  "dFI_class": "MATERIAL FALL",
+  "dFI_undefined_draws": 0
+ },
+ "key_b": {
+  "beyond_frontier": false,
+  "frontier": [
+   "12+BINOM80",
+   "alt+RAW",
+   "alt+BINOM80",
+   "alt+BINOM90",
+   "alt+TR90",
+   "07+RAW",
+   "07+BINOM80",
+   "07+BINOM90"
+  ],
+  "dominated_by": [],
+  "nearest_FI_frontier_design": "alt+BINOM90",
+  "points": {
+   "12+RAW": {
+    "FA": 0.23511904761904764,
+    "FI": 0.08194444444444444,
+    "BER": 0.15853174603174605
+   },
+   "12+BINOM80": {
+    "FA": 0.4026785714285714,
+    "FI": 0.004166666666666667,
+    "BER": 0.20342261904761902
+   },
+   "12+BINOM90": {
+    "FA": 0.4776785714285715,
+    "FI": 0.004166666666666667,
+    "BER": 0.24092261904761908
+   },
+   "12+TR90": {
+    "FA": 0.41964285714285715,
+    "FI": 0.005833333333333334,
+    "BER": 0.21273809523809525
+   },
+   "alt+RAW": {
+    "FA": 0.0525297619047619,
+    "FI": 0.21777777777777776,
+    "BER": 0.13515376984126984
+   },
+   "alt+BINOM80": {
+    "FA": 0.209375,
+    "FI": 0.051666666666666666,
+    "BER": 0.13052083333333334
+   },
+   "alt+BINOM90": {
+    "FA": 0.27738095238095234,
+    "FI": 0.03222222222222223,
+    "BER": 0.15480158730158727
+   },
+   "alt+TR90": {
+    "FA": 0.4072916666666667,
+    "FI": 0.0030555555555555553,
+    "BER": 0.20517361111111113
+   },
+   "07+RAW": {
+    "FA": 0.028571428571428574,
+    "FI": 0.31055555555555553,
+    "BER": 0.16956349206349206
+   },
+   "07+BINOM80": {
+    "FA": 0.1324404761904762,
+    "FI": 0.15305555555555556,
+    "BER": 0.1427480158730159
+   },
+   "07+BINOM90": {
+    "FA": 0.18125,
+    "FI": 0.10805555555555557,
+    "BER": 0.1446527777777778
+   },
+   "07+TR90": {
+    "FA": 0.47708333333333336,
+    "FI": 0.013333333333333332,
+    "BER": 0.24520833333333333
+   }
+  },
+  "site_point": {
+   "FA": 0.3657589285714286,
+   "FI": 0.027944444444444445,
+   "BER": 0.19685168650793652
+  },
+  "contrast": "key (b): vs nearest-FI frontier design alt+BINOM90",
+  "a": "site12_14",
+  "b": "alt+BINOM90",
+  "sites": 73,
+  "clusters": 19,
+  "dBER": 0.04205009920634925,
+  "dBER_lo": -0.015361359126984083,
+  "dBER_hi": 0.08922410057773106,
+  "dBER_class": "INCONCLUSIVE",
+  "dBER_undefined_draws": 0,
+  "dFA": 0.08837797619047627,
+  "dFA_lo": -0.029269642857142886,
+  "dFA_hi": 0.1868585464015151,
+  "dFA_class": "INCONCLUSIVE",
+  "dFA_undefined_draws": 0,
+  "dFI": -0.004277777777777783,
+  "dFI_lo": -0.034779044117647054,
+  "dFI_hi": 0.018155219780219767,
+  "dFI_class": "NULL",
+  "dFI_undefined_draws": 0
+ },
+ "diagnostic": {
+  "short_works": false,
+  "whole_works": false,
+  "reading": "the hour-to-day relation was not stable between periods",
+  "contrast": "diagnostic: 12 + site-TR90 (whole calibration period) vs 12 + BINOM90",
+  "a": "site12_whole",
+  "b": "12+BINOM90",
+  "sites": 73,
+  "clusters": 19,
+  "dBER": -0.04226190476190478,
+  "dBER_lo": -0.08482142857142852,
+  "dBER_hi": -0.00012695312500004085,
+  "dBER_class": "INCONCLUSIVE",
+  "dBER_undefined_draws": 0,
+  "dFA": -0.08452380952380956,
+  "dFA_lo": -0.16964285714285704,
+  "dFA_hi": -0.0002539062500000817,
+  "dFA_class": "MATERIAL FALL",
+  "dFA_undefined_draws": 0,
+  "dFI": 0.0,
+  "dFI_lo": 0.0,
+  "dFI_hi": 0.0,
+  "dFI_class": "NULL",
+  "dFI_undefined_draws": 0
+ },
+ "stability": {
+  "median_drift_12_D14": 0.04083936501333298,
+  "median_drift_12_whole": 0.0053297462200025125,
+  "median_untranslated_drift_12": 0.015635984945756735,
+  "median_drift_07_D14": 0.045230597911774105,
+  "median_untranslated_drift_07": 0.06562580537764126,
+  "held": "partly held",
+  "reading": "partly stable (no causal reading)"
+ },
+ "fallback_share": {
+  "3": 0.40684931506849314,
+  "7": 0.3445205479452055,
+  "14": 0.289041095890411,
+  "28": 0.22876712328767124,
+  "whole": 0.0821917808219178
+ },
+ "L_spread": {
+  "L07_3": {
+   "p25": 3.409545705541563,
+   "median": 3.921597231758965,
+   "p75": 4.0
+  },
+  "L07_7": {
+   "p25": 3.3003911777586326,
+   "median": 3.692822552144847,
+   "p75": 4.0
+  },
+  "L07_14": {
+   "p25": 3.2199181384096542,
+   "median": 3.6352977390422567,
+   "p75": 3.968821300611245
+  },
+  "L07_28": {
+   "p25": 3.1316532002741213,
+   "median": 3.54830212367116,
+   "p75": 3.82972686343388
+  },
+  "L07_whole": {
+   "p25": 3.0,
+   "median": 3.415797613389149,
+   "p75": 3.700000047683716
+  },
+  "L12_3": {
+   "p25": 4.0,
+   "median": 4.260573513780395,
+   "p75": 4.662743020388815
+  },
+  "L12_7": {
+   "p25": 4.0,
+   "median": 4.221145833673932,
+   "p75": 4.411647169290228
+  },
+  "L12_14": {
+   "p25": 4.0,
+   "median": 4.154609973395397,
+   "p75": 4.510165523870045
+  },
+  "L12_28": {
+   "p25": 3.9917751224498508,
+   "median": 4.193397512471125,
+   "p75": 4.554842262945465
+  },
+  "L12_whole": {
+   "p25": 3.9000000953674316,
+   "median": 4.099999904632568,
+   "p75": 4.400000095367432
+  }
+ },
+ "sites_in_grab_frame": 90,
+ "sites_with_calibration_days": 73,
+ "network_L": {
+  "Apalachicola Bay": {
+   "7": 3.05,
+   "12": 4.1
+  },
+  "Ashepoo Combahee Edisto Basin": {
+   "7": 3.0,
+   "12": 4.1
+  },
+  "Delaware": {
+   "7": 3.2,
+   "12": 4.05
+  },
+  "Elkhorn Slough": {
+   "7": 3.2,
+   "12": 4.05
+  },
+  "Grand Bay": {
+   "7": 3.05,
+   "12": 4.1
+  },
+  "Great Bay": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "Guana Tolomato Matanzas": {
+   "7": 3.05,
+   "12": 4.1
+  },
+  "Hudson River": {
+   "7": 3.05,
+   "12": 4.1
+  },
+  "Jacques Cousteau": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "Kachemak Bay": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "North Inlet-Winyah Bay": {
+   "7": 3.2,
+   "12": 4.05
+  },
+  "Padilla Bay": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "Rookery Bay": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "San Francisco Bay": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "South Slough": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "Tijuana River": {
+   "7": 3.2,
+   "12": 4.05
+  },
+  "Waquoit Bay": {
+   "7": 3.05,
+   "12": 4.05
+  },
+  "Weeks Bay": {
+   "7": 3.05,
+   "12": 4.1
+  },
+  "Wells": {
+   "7": 3.05,
+   "12": 4.05
+  }
+ }
+}

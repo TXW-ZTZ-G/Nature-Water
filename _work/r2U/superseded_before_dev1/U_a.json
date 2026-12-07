@@ -1,0 +1,143 @@
+{
+ "pre_window_build": {
+  "values": 8590183,
+  "approved": 8590183,
+  "no_qualifier": 8572135,
+  "in_range": 8571813,
+  "quarter_hour_in_season": 7650051,
+  "missing_responses": 269
+ },
+ "gauges": 517,
+ "exceeding": 50,
+ "no_pre_window_record": {
+  "exceeding": 10,
+  "non_exceeding": 133
+ },
+ "no_drainage_area": {
+  "exceeding": 7,
+  "non_exceeding": 48
+ },
+ "R_primary": {
+  "units": 40,
+  "states": 19,
+  "terciles": {
+   "1": {
+    "units": 14,
+    "states": 6,
+    "value_range": [
+     0.2999999523162842,
+     1.4000000953674316
+    ],
+    "d": 0.20312499999999997
+   },
+   "2": {
+    "units": 13,
+    "states": 10,
+    "value_range": [
+     1.6999998092651367,
+     3.0999996662139893
+    ],
+    "d": 0.41
+   },
+   "3": {
+    "units": 13,
+    "states": 9,
+    "value_range": [
+     3.0999999046325684,
+     15.0
+    ],
+    "d": 0.33749999999999997
+   }
+  },
+  "contrast": 0.134375,
+  "lo": -0.31113541666666666,
+  "hi": 0.46985243055555537,
+  "undefined": 6,
+  "floor": true,
+  "cls": "INCONCLUSIVE",
+  "spearman_rho": 0.39101379975326955,
+  "spearman_p": 0.01260332329460676
+ },
+ "drainage_secondary": {
+  "units": 43,
+  "states": 18,
+  "terciles": {
+   "1": {
+    "units": 15,
+    "states": 7,
+    "value_range": [
+     0.4,
+     51.0
+    ],
+    "d": 0.3692857142857143
+   },
+   "2": {
+    "units": 14,
+    "states": 8,
+    "value_range": [
+     60.1,
+     630.0
+    ],
+    "d": 0.244375
+   },
+   "3": {
+    "units": 14,
+    "states": 10,
+    "value_range": [
+     1040.0,
+     37300.0
+    ],
+    "d": 0.24874999999999997
+   }
+  },
+  "contrast": -0.1205357142857143,
+  "lo": -0.4473265625,
+  "hi": 0.22117207792207777,
+  "undefined": 2,
+  "floor": true,
+  "cls": "INCONCLUSIVE",
+  "spearman_rho": 0.04133417410659235,
+  "spearman_p": 0.7924181741795335
+ },
+ "R_FI_non_exceeding_descriptive": {
+  "units": 334,
+  "states": 39,
+  "terciles": {
+   "1": {
+    "units": 114,
+    "states": 31,
+    "value_range": [
+     0.10000038146972656,
+     1.0
+    ],
+    "d": 0.0
+   },
+   "2": {
+    "units": 109,
+    "states": 31,
+    "value_range": [
+     1.0000004768371582,
+     1.9500000476837158
+    ],
+    "d": 0.0016129032258064516
+   },
+   "3": {
+    "units": 111,
+    "states": 29,
+    "value_range": [
+     1.9999995231628418,
+     7.90000057220459
+    ],
+    "d": 0.019360632183908044
+   }
+  },
+  "contrast": 0.019360632183908044,
+  "lo": 0.0005208333333333333,
+  "hi": 0.05219165319683908,
+  "undefined": 0,
+  "floor": true,
+  "cls": "INCONCLUSIVE",
+  "spearman_rho": 0.19513308717832015,
+  "spearman_p": 0.00033403974922411553
+ }
+}

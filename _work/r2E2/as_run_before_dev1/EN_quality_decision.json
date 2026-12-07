@@ -1,0 +1,25 @@
+{
+ "primary": "good_unchecked",
+ "sensitivity": [
+  "good"
+ ],
+ "floors": {
+  "good": {
+   "exceeding_sites": 0,
+   "exceeding_clusters": 0,
+   "non_exceeding_sites": 0,
+   "sites": 0,
+   "clusters": 0,
+   "evaluable": false
+  },
+  "good_unchecked": {
+   "exceeding_sites": 0,
+   "exceeding_clusters": 0,
+   "non_exceeding_sites": 0,
+   "sites": 0,
+   "clusters": 0,
+   "evaluable": false
+  }
+ },
+ "rule": "Good is primary unless it fails the full floor (>= 10 truly exceeding in >= 5 clusters and >= 10 others)"
+}

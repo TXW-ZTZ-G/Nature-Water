@@ -1,0 +1,5 @@
+dataset,version,analysis,quantity,units_excluded_n4_below_10,sites,straddling_sites,straddling_clusters,non_straddling_sites,non_straddling_clusters,evaluable,share_of_errors_at_straddling,share_of_units_straddling,mean_straddling,mean_non_straddling,value,lo,hi,undefined_draws,cls
+rivers,same-window,descriptive,D_FA12,10,40,10,7,30,13,True,0.45145631067961156,0.25,0.9214285714285716,0.4157051282051282,0.5057234432234434,0.353125,0.6457356004901957,2,REPLICATED
+rivers,same-window,descriptive,D_FI07,76,391,11,7,380,39,True,0.926829268292683,0.028132992327365727,0.17619047619047623,0.00035221571906354516,0.17583826047141268,0.07655448717948718,0.28329326923076925,3,REPLICATED
+rivers: class earliest summer -> errors later summers,forward,pre-specified test,D_FA12,12,30,4,4,26,11,False,0.2787456445993031,0.13333333333333333,1.0,0.5494490358126721,0.4505509641873279,0.2774107142857143,0.6245330578512395,156,NOT EVALUABLE
+rivers: class earliest summer -> errors later summers,forward,pre-specified test,D_FI07,73,326,1,1,325,36,False,0.0,0.003067484662576687,0.0,0.004005456349206349,-0.004005456349206349,-0.011396329365079364,-0.00044642857142857147,3602,NOT EVALUABLE

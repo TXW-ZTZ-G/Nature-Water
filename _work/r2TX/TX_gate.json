@@ -1,0 +1,81 @@
+{
+ "USGS-08437710": {
+  "role": "primary (co-located with TCEQ 13260)",
+  "screening_steps": {
+   "values": 275887,
+   "approved": 275887,
+   "no_qualifier": 275881,
+   "in_range": 275881,
+   "quarter_hour": 275881
+  },
+  "eligible_days_2016_09_21_to_2024_11_30": 2379,
+  "eligible_days_2017_12_01_to_2024_11_30": 1975,
+  "calendar_years_grab_window": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "eligible_days_by_year_grab_window": {
+   "2017": 26,
+   "2018": 330,
+   "2019": 258,
+   "2020": 304,
+   "2021": 151,
+   "2022": 305,
+   "2023": 291,
+   "2024": 310
+  },
+  "reference_set_drawable": true,
+  "near_complete_failing_days": 224,
+  "near_complete_failing_days_in_suppression_period": 157,
+  "days_with_any_reading_in_suppression_period": 1810,
+  "suppression_period": [
+   "2016-06-29",
+   "2022-06-17"
+  ],
+  "passes": true
+ },
+ "USGS-08446500": {
+  "role": "secondary (TCEQ 13257 by metadata; 6.6 km; US 67 boundary)",
+  "screening_steps": {
+   "values": 248882,
+   "approved": 248882,
+   "no_qualifier": 248869,
+   "in_range": 248869,
+   "quarter_hour": 248869
+  },
+  "eligible_days_2016_09_21_to_2024_11_30": 2370,
+  "eligible_days_2017_12_01_to_2024_11_30": 2287,
+  "calendar_years_grab_window": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "eligible_days_by_year_grab_window": {
+   "2017": 31,
+   "2018": 361,
+   "2019": 365,
+   "2020": 326,
+   "2021": 238,
+   "2022": 316,
+   "2023": 365,
+   "2024": 285
+  },
+  "reference_set_drawable": true,
+  "near_complete_failing_days": 130,
+  "near_complete_failing_days_in_suppression_period": 0,
+  "days_with_any_reading_in_suppression_period": 0,
+  "suppression_period": null,
+  "passes": true
+ }
+}

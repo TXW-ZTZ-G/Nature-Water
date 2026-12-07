@@ -1,0 +1,249 @@
+cohort,network,threshold,year,schedules,observed,null_mean,null_hi,p_one_sided
+SWMP reserves,Apalachicola Bay,2.0,2021,20,3,3.0,3.0,1.0
+SWMP reserves,Apalachicola Bay,2.0,2023,19,0,0.0,0.0,1.0
+SWMP reserves,Apalachicola Bay,2.0,2024,18,0,0.0,0.0,1.0
+SWMP reserves,Apalachicola Bay,3.2,2021,20,4,4.0,4.0,1.0
+SWMP reserves,Apalachicola Bay,3.2,2023,19,2,0.994,2.0,0.22777222777222778
+SWMP reserves,Apalachicola Bay,3.2,2024,18,1,2.333,4.0,1.0
+SWMP reserves,Apalachicola Bay,4.0,2021,20,4,3.497,5.0,0.4865134865134865
+SWMP reserves,Apalachicola Bay,4.0,2023,19,2,3.036,5.0,0.945054945054945
+SWMP reserves,Apalachicola Bay,4.0,2024,18,2,1.19,3.0,0.2907092907092907
+SWMP reserves,Apalachicola Bay,5.0,2021,20,10,6.013,9.0,0.008991008991008992
+SWMP reserves,Apalachicola Bay,5.0,2023,19,7,6.077,9.0,0.3946053946053946
+SWMP reserves,Apalachicola Bay,5.0,2024,18,4,3.444,6.0,0.4775224775224775
+SWMP reserves,Ashepoo Combahee Edisto Basin,2.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,2.0,2022,19,0,0.0,0.0,1.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,2.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Ashepoo Combahee Edisto Basin,2.0,2024,20,2,2.788,5.0,0.9240759240759241
+SWMP reserves,Ashepoo Combahee Edisto Basin,3.2,2021,20,6,9.389,13.0,0.974025974025974
+SWMP reserves,Ashepoo Combahee Edisto Basin,3.2,2022,19,9,9.025,13.0,0.5914085914085914
+SWMP reserves,Ashepoo Combahee Edisto Basin,3.2,2023,20,11,6.333,10.0,0.013986013986013986
+SWMP reserves,Ashepoo Combahee Edisto Basin,3.2,2024,20,7,7.907,12.0,0.7602397602397603
+SWMP reserves,Ashepoo Combahee Edisto Basin,4.0,2021,20,13,9.214,13.0,0.04595404595404595
+SWMP reserves,Ashepoo Combahee Edisto Basin,4.0,2022,19,15,10.13,13.0,0.005994005994005994
+SWMP reserves,Ashepoo Combahee Edisto Basin,4.0,2023,20,13,7.394,12.0,0.005994005994005994
+SWMP reserves,Ashepoo Combahee Edisto Basin,4.0,2024,20,11,7.988,12.0,0.11388611388611389
+SWMP reserves,Ashepoo Combahee Edisto Basin,5.0,2021,20,19,15.106,18.0,0.012987012987012988
+SWMP reserves,Ashepoo Combahee Edisto Basin,5.0,2022,19,19,15.124,18.0,0.008991008991008992
+SWMP reserves,Ashepoo Combahee Edisto Basin,5.0,2023,20,16,13.539,17.0,0.13386613386613386
+SWMP reserves,Ashepoo Combahee Edisto Basin,5.0,2024,20,18,14.596,18.0,0.06293706293706294
+SWMP reserves,Delaware,2.0,2021,20,12,9.019,13.0,0.07792207792207792
+SWMP reserves,Delaware,2.0,2022,20,3,5.26,8.0,0.965034965034965
+SWMP reserves,Delaware,2.0,2023,20,7,6.09,9.0,0.36863136863136864
+SWMP reserves,Delaware,2.0,2024,20,2,7.675,12.0,1.0
+SWMP reserves,Delaware,3.2,2021,20,12,8.975,13.0,0.11988011988011989
+SWMP reserves,Delaware,3.2,2022,20,13,10.646,15.0,0.1968031968031968
+SWMP reserves,Delaware,3.2,2023,20,13,9.148,13.0,0.054945054945054944
+SWMP reserves,Delaware,3.2,2024,20,10,9.669,14.0,0.5364635364635365
+SWMP reserves,Delaware,4.0,2021,20,13,9.789,14.0,0.11488511488511488
+SWMP reserves,Delaware,4.0,2022,20,14,8.088,12.0,0.008991008991008992
+SWMP reserves,Delaware,4.0,2023,20,9,7.077,11.0,0.2137862137862138
+SWMP reserves,Delaware,4.0,2024,20,17,7.784,12.0,0.000999000999000999
+SWMP reserves,Delaware,5.0,2021,20,15,10.059,14.0,0.015984015984015984
+SWMP reserves,Delaware,5.0,2022,20,16,10.286,14.0,0.006993006993006993
+SWMP reserves,Delaware,5.0,2023,20,15,10.854,15.0,0.03596403596403597
+SWMP reserves,Delaware,5.0,2024,20,18,9.979,14.0,0.000999000999000999
+SWMP reserves,Elkhorn Slough,2.0,2022,20,1,1.363,2.0,1.0
+SWMP reserves,Elkhorn Slough,3.2,2022,20,0,2.83,5.0,1.0
+SWMP reserves,Elkhorn Slough,4.0,2022,20,0,4.455,8.0,1.0
+SWMP reserves,Elkhorn Slough,5.0,2022,20,3,7.836,12.0,0.995004995004995
+SWMP reserves,Grand Bay,2.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Grand Bay,2.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Grand Bay,2.0,2024,18,0,0.0,0.0,1.0
+SWMP reserves,Grand Bay,3.2,2022,20,3,1.905,3.0,0.1968031968031968
+SWMP reserves,Grand Bay,3.2,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Grand Bay,3.2,2024,18,7,6.412,7.0,0.4885114885114885
+SWMP reserves,Grand Bay,4.0,2022,20,1,1.296,3.0,0.939060939060939
+SWMP reserves,Grand Bay,4.0,2023,20,2,1.253,3.0,0.35664335664335667
+SWMP reserves,Grand Bay,4.0,2024,18,5,4.035,7.0,0.34865134865134867
+SWMP reserves,Grand Bay,5.0,2022,20,8,4.908,8.0,0.07392607392607392
+SWMP reserves,Grand Bay,5.0,2023,20,11,4.758,8.0,0.000999000999000999
+SWMP reserves,Grand Bay,5.0,2024,18,4,4.47,8.0,0.7232767232767233
+SWMP reserves,Great Bay,2.0,2022,16,0,0.0,0.0,1.0
+SWMP reserves,Great Bay,3.2,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Great Bay,3.2,2022,20,1,0.607,1.0,0.6073926073926074
+SWMP reserves,Great Bay,4.0,2021,20,1,0.596,1.0,0.5964035964035964
+SWMP reserves,Great Bay,4.0,2022,20,2,0.796,2.0,0.16983016983016982
+SWMP reserves,Great Bay,5.0,2021,20,11,9.708,12.0,0.24675324675324675
+SWMP reserves,Great Bay,5.0,2022,20,2,1.383,4.0,0.4085914085914086
+SWMP reserves,Guana Tolomato Matanzas,2.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Guana Tolomato Matanzas,2.0,2022,17,0,0.0,0.0,1.0
+SWMP reserves,Guana Tolomato Matanzas,2.0,2023,20,1,1.0,1.0,1.0
+SWMP reserves,Guana Tolomato Matanzas,2.0,2024,20,0,0.0,0.0,1.0
+SWMP reserves,Guana Tolomato Matanzas,3.2,2021,20,2,2.0,2.0,1.0
+SWMP reserves,Guana Tolomato Matanzas,3.2,2022,17,1,1.891,4.0,0.9370629370629371
+SWMP reserves,Guana Tolomato Matanzas,3.2,2023,20,8,7.1,10.0,0.4015984015984016
+SWMP reserves,Guana Tolomato Matanzas,3.2,2024,20,4,3.778,5.0,0.6413586413586414
+SWMP reserves,Guana Tolomato Matanzas,4.0,2021,20,13,11.698,15.0,0.2987012987012987
+SWMP reserves,Guana Tolomato Matanzas,4.0,2022,17,10,7.198,10.0,0.07192807192807193
+SWMP reserves,Guana Tolomato Matanzas,4.0,2023,20,4,4.638,8.0,0.7312687312687313
+SWMP reserves,Guana Tolomato Matanzas,4.0,2024,20,5,4.954,8.0,0.6443556443556444
+SWMP reserves,Guana Tolomato Matanzas,5.0,2021,20,15,12.84,16.0,0.17582417582417584
+SWMP reserves,Guana Tolomato Matanzas,5.0,2022,17,12,10.135,13.0,0.22777222777222778
+SWMP reserves,Guana Tolomato Matanzas,5.0,2023,20,14,11.286,15.0,0.13886113886113885
+SWMP reserves,Guana Tolomato Matanzas,5.0,2024,20,13,11.481,15.0,0.3086913086913087
+SWMP reserves,Heʻeia,2.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Heʻeia,2.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Heʻeia,3.2,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Heʻeia,3.2,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Heʻeia,4.0,2022,20,0,0.018,0.0,1.0
+SWMP reserves,Heʻeia,4.0,2023,20,0,0.064,1.0,1.0
+SWMP reserves,Heʻeia,5.0,2022,20,3,0.757,2.0249999999999773,0.025974025974025976
+SWMP reserves,Heʻeia,5.0,2023,20,4,0.495,2.0,0.001998001998001998
+SWMP reserves,Hudson River,2.0,2022,20,0,0.325,1.0,1.0
+SWMP reserves,Hudson River,2.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Hudson River,3.2,2022,20,2,1.987,4.0,0.6673326673326674
+SWMP reserves,Hudson River,3.2,2023,20,2,1.926,4.0,0.6313686313686314
+SWMP reserves,Hudson River,4.0,2022,20,3,5.207,8.0,0.951048951048951
+SWMP reserves,Hudson River,4.0,2023,20,4,4.448,8.0,0.7012987012987013
+SWMP reserves,Hudson River,5.0,2022,20,10,10.022,14.0,0.5924075924075924
+SWMP reserves,Hudson River,5.0,2023,20,7,7.928,12.0,0.7592407592407593
+SWMP reserves,Jacques Cousteau,2.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Jacques Cousteau,3.2,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Jacques Cousteau,3.2,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Jacques Cousteau,3.2,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Jacques Cousteau,4.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Jacques Cousteau,4.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Jacques Cousteau,4.0,2023,20,0,0.389,1.0,1.0
+SWMP reserves,Jacques Cousteau,5.0,2021,20,10,9.925,12.0,0.6723276723276723
+SWMP reserves,Jacques Cousteau,5.0,2022,20,7,5.763,8.0,0.27672327672327673
+SWMP reserves,Jacques Cousteau,5.0,2023,20,10,7.344,10.0,0.059940059940059943
+SWMP reserves,Jacques Cousteau,5.0,2024,20,2,1.972,3.0,0.7382617382617382
+SWMP reserves,Kachemak Bay,2.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Kachemak Bay,3.2,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Kachemak Bay,4.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Kachemak Bay,5.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,North Inlet-Winyah Bay,2.0,2021,20,5,4.068,6.0,0.33166833166833165
+SWMP reserves,North Inlet-Winyah Bay,2.0,2022,20,3,5.36,7.0,0.998001998001998
+SWMP reserves,North Inlet-Winyah Bay,2.0,2023,20,0,2.824,5.0,1.0
+SWMP reserves,North Inlet-Winyah Bay,3.2,2021,20,6,8.288,12.0,0.9200799200799201
+SWMP reserves,North Inlet-Winyah Bay,3.2,2022,20,7,10.062,14.0,0.949050949050949
+SWMP reserves,North Inlet-Winyah Bay,3.2,2023,20,8,9.461,14.0,0.8171828171828172
+SWMP reserves,North Inlet-Winyah Bay,4.0,2021,20,15,12.194,16.0,0.11788211788211789
+SWMP reserves,North Inlet-Winyah Bay,4.0,2022,20,12,12.634,16.024999999999977,0.7182817182817183
+SWMP reserves,North Inlet-Winyah Bay,4.0,2023,20,13,11.749,16.0,0.37462537462537465
+SWMP reserves,North Inlet-Winyah Bay,5.0,2021,20,18,13.789,17.0,0.02197802197802198
+SWMP reserves,North Inlet-Winyah Bay,5.0,2022,20,17,14.115,18.0,0.1068931068931069
+SWMP reserves,North Inlet-Winyah Bay,5.0,2023,20,18,13.861,18.0,0.03796203796203796
+SWMP reserves,Padilla Bay,2.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,2.0,2023,18,0,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,3.2,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,3.2,2023,18,0,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,4.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,4.0,2023,18,0,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,5.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Padilla Bay,5.0,2023,18,0,0.0,0.0,1.0
+SWMP reserves,Rookery Bay,2.0,2021,20,1,1.312,3.0,0.7882117882117882
+SWMP reserves,Rookery Bay,2.0,2022,20,0,1.212,3.0,1.0
+SWMP reserves,Rookery Bay,2.0,2023,16,0,2.986,5.0,1.0
+SWMP reserves,Rookery Bay,2.0,2024,20,0,0.311,2.0,1.0
+SWMP reserves,Rookery Bay,3.2,2021,20,1,2.151,5.0,0.8881118881118881
+SWMP reserves,Rookery Bay,3.2,2022,20,8,5.833,9.0,0.14985014985014986
+SWMP reserves,Rookery Bay,3.2,2023,16,9,6.728,10.0,0.15884115884115885
+SWMP reserves,Rookery Bay,3.2,2024,20,12,8.313,12.0,0.03696303696303696
+SWMP reserves,Rookery Bay,4.0,2021,20,10,6.35,10.0,0.057942057942057944
+SWMP reserves,Rookery Bay,4.0,2022,20,13,9.299,14.0,0.06593406593406594
+SWMP reserves,Rookery Bay,4.0,2023,16,11,9.028,13.0,0.21478521478521478
+SWMP reserves,Rookery Bay,4.0,2024,20,16,10.182,14.0,0.002997002997002997
+SWMP reserves,Rookery Bay,5.0,2021,20,20,14.636,18.0,0.001998001998001998
+SWMP reserves,Rookery Bay,5.0,2022,20,20,17.891,20.0,0.10989010989010989
+SWMP reserves,Rookery Bay,5.0,2023,16,15,12.752,15.0,0.13086913086913088
+SWMP reserves,Rookery Bay,5.0,2024,20,20,16.993,19.0,0.017982017982017984
+SWMP reserves,San Francisco Bay,2.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,San Francisco Bay,2.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,San Francisco Bay,2.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,San Francisco Bay,2.0,2024,16,0,0.0,0.0,1.0
+SWMP reserves,San Francisco Bay,3.2,2021,20,0,0.0,0.0,1.0
+SWMP reserves,San Francisco Bay,3.2,2022,20,0,0.241,1.0,1.0
+SWMP reserves,San Francisco Bay,3.2,2023,20,0,0.321,1.0,1.0
+SWMP reserves,San Francisco Bay,3.2,2024,16,1,0.702,2.0,0.6013986013986014
+SWMP reserves,San Francisco Bay,4.0,2021,20,1,1.323,2.0,1.0
+SWMP reserves,San Francisco Bay,4.0,2022,20,2,1.704,3.0,0.5874125874125874
+SWMP reserves,San Francisco Bay,4.0,2023,20,3,5.89,9.0,0.974025974025974
+SWMP reserves,San Francisco Bay,4.0,2024,16,1,1.598,3.0,0.971028971028971
+SWMP reserves,San Francisco Bay,5.0,2021,20,8,3.995,6.0,0.002997002997002997
+SWMP reserves,San Francisco Bay,5.0,2022,20,3,3.479,6.0,0.8061938061938062
+SWMP reserves,San Francisco Bay,5.0,2023,20,2,9.086,13.0,1.0
+SWMP reserves,San Francisco Bay,5.0,2024,16,5,4.369,7.0,0.4385614385614386
+SWMP reserves,South Slough,2.0,2021,20,0,0.0,0.0,1.0
+SWMP reserves,South Slough,2.0,2022,16,0,0.0,0.0,1.0
+SWMP reserves,South Slough,3.2,2021,20,1,2.435,3.0,1.0
+SWMP reserves,South Slough,3.2,2022,20,1,1.0,1.0,1.0
+SWMP reserves,South Slough,4.0,2021,20,7,7.446,10.0,0.7322677322677322
+SWMP reserves,South Slough,4.0,2022,20,1,1.088,2.0,0.9110889110889111
+SWMP reserves,South Slough,5.0,2021,20,6,10.318,14.0,0.998001998001998
+SWMP reserves,South Slough,5.0,2022,20,3,3.487,6.0,0.7622377622377622
+SWMP reserves,Tijuana River,2.0,2021,20,15,11.517,15.0,0.06593406593406594
+SWMP reserves,Tijuana River,2.0,2022,20,0,0.0,0.0,1.0
+SWMP reserves,Tijuana River,3.2,2021,20,18,10.849,15.0,0.000999000999000999
+SWMP reserves,Tijuana River,3.2,2022,20,1,0.656,2.0,0.5354645354645354
+SWMP reserves,Tijuana River,4.0,2021,20,15,10.99,15.0,0.03896103896103896
+SWMP reserves,Tijuana River,4.0,2022,20,2,1.502,4.0,0.44755244755244755
+SWMP reserves,Tijuana River,5.0,2021,20,14,11.405,15.0,0.17482517482517482
+SWMP reserves,Tijuana River,5.0,2022,20,18,8.067,12.0,0.000999000999000999
+SWMP reserves,Waquoit Bay,2.0,2021,20,1,1.334,2.0,1.0
+SWMP reserves,Waquoit Bay,3.2,2021,20,0,0.769,2.0,1.0
+SWMP reserves,Waquoit Bay,4.0,2021,20,1,1.168,3.0,0.7822177822177823
+SWMP reserves,Waquoit Bay,5.0,2021,20,3,2.797,6.0,0.5634365634365635
+SWMP reserves,Weeks Bay,2.0,2021,20,1,1.587,2.0,1.0
+SWMP reserves,Weeks Bay,2.0,2022,20,2,4.541,7.0,0.999000999000999
+SWMP reserves,Weeks Bay,2.0,2023,20,4,4.433,6.0,1.0
+SWMP reserves,Weeks Bay,3.2,2021,20,4,4.568,7.0,0.8321678321678322
+SWMP reserves,Weeks Bay,3.2,2022,20,8,7.737,11.0,0.5624375624375625
+SWMP reserves,Weeks Bay,3.2,2023,20,9,9.232,12.024999999999977,0.6683316683316683
+SWMP reserves,Weeks Bay,4.0,2021,20,5,6.57,10.0,0.8681318681318682
+SWMP reserves,Weeks Bay,4.0,2022,20,8,9.946,14.0,0.8891108891108891
+SWMP reserves,Weeks Bay,4.0,2023,20,11,10.878,15.0,0.5894105894105894
+SWMP reserves,Weeks Bay,5.0,2021,20,13,12.266,16.0,0.45754245754245754
+SWMP reserves,Weeks Bay,5.0,2022,20,12,10.497,14.024999999999977,0.3146853146853147
+SWMP reserves,Weeks Bay,5.0,2023,20,14,12.887,17.0,0.3956043956043956
+SWMP reserves,Wells,2.0,2022,17,0,0.0,0.0,1.0
+SWMP reserves,Wells,2.0,2024,16,0,0.0,0.0,1.0
+SWMP reserves,Wells,3.2,2021,20,0,0.0,0.0,1.0
+SWMP reserves,Wells,3.2,2022,17,1,1.0,1.0,1.0
+SWMP reserves,Wells,3.2,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Wells,3.2,2024,16,0,0.0,0.0,1.0
+SWMP reserves,Wells,4.0,2021,20,1,1.0,1.0,1.0
+SWMP reserves,Wells,4.0,2022,17,1,1.005,2.0,0.7592407592407593
+SWMP reserves,Wells,4.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Wells,4.0,2024,16,0,0.0,0.0,1.0
+SWMP reserves,Wells,5.0,2021,20,1,0.596,1.0,0.5964035964035964
+SWMP reserves,Wells,5.0,2022,17,6,5.17,8.0,0.3876123876123876
+SWMP reserves,Wells,5.0,2023,20,0,0.0,0.0,1.0
+SWMP reserves,Wells,5.0,2024,16,2,2.44,4.0,0.8681318681318682
+Maryland 2020-24,Maryland,2.0,2020,20,11,7.414,11.0,0.04695304695304695
+Maryland 2020-24,Maryland,2.0,2021,20,2,1.891,4.0,0.6193806193806194
+Maryland 2020-24,Maryland,2.0,2022,20,10,7.569,11.0,0.14085914085914086
+Maryland 2020-24,Maryland,2.0,2023,20,9,4.887,8.0,0.022977022977022976
+Maryland 2020-24,Maryland,2.0,2024,20,1,3.119,6.0,0.98001998001998
+Maryland 2020-24,Maryland,3.2,2020,20,14,12.91,17.0,0.3906093906093906
+Maryland 2020-24,Maryland,3.2,2021,20,9,9.549,13.024999999999977,0.6963036963036963
+Maryland 2020-24,Maryland,3.2,2022,20,18,11.307,15.0,0.000999000999000999
+Maryland 2020-24,Maryland,3.2,2023,20,13,12.761,16.0,0.5694305694305695
+Maryland 2020-24,Maryland,3.2,2024,20,3,11.361,15.0,1.0
+Maryland 2020-24,Maryland,4.0,2020,20,13,12.082,16.0,0.4125874125874126
+Maryland 2020-24,Maryland,4.0,2021,20,6,10.234,14.0,0.99000999000999
+Maryland 2020-24,Maryland,4.0,2022,20,17,14.966,18.0,0.19880119880119881
+Maryland 2020-24,Maryland,4.0,2023,20,15,13.901,17.0,0.39760239760239763
+Maryland 2020-24,Maryland,4.0,2024,20,8,9.832,14.0,0.8541458541458542
+Maryland 2020-24,Maryland,5.0,2020,20,16,12.285,16.0,0.060939060939060936
+Maryland 2020-24,Maryland,5.0,2021,20,8,11.264,15.0,0.9630369630369631
+Maryland 2020-24,Maryland,5.0,2022,20,16,13.179,17.0,0.12787212787212787
+Maryland 2020-24,Maryland,5.0,2023,20,19,14.641,18.0,0.017982017982017984
+Maryland 2020-24,Maryland,5.0,2024,20,10,10.653,14.0,0.7092907092907093
+Narragansett 2008-11,Narragansett Bay,2.0,2008,19,4,4.982,8.0,0.8381618381618382
+Narragansett 2008-11,Narragansett Bay,2.0,2009,20,5,4.511,7.0,0.5074925074925075
+Narragansett 2008-11,Narragansett Bay,2.0,2010,17,2,2.896,3.0,1.0
+Narragansett 2008-11,Narragansett Bay,2.0,2011,19,7,5.601,8.0,0.2547452547452547
+Narragansett 2008-11,Narragansett Bay,3.2,2008,19,10,10.029,14.0,0.5934065934065934
+Narragansett 2008-11,Narragansett Bay,3.2,2009,20,12,11.363,13.0,0.46153846153846156
+Narragansett 2008-11,Narragansett Bay,3.2,2010,17,8,8.512,10.0,0.8481518481518482
+Narragansett 2008-11,Narragansett Bay,3.2,2011,19,10,12.291,16.0,0.922077922077922
+Narragansett 2008-11,Narragansett Bay,4.0,2008,19,13,10.224,14.0,0.14285714285714285
+Narragansett 2008-11,Narragansett Bay,4.0,2009,20,10,9.667,12.0,0.5484515484515484
+Narragansett 2008-11,Narragansett Bay,4.0,2010,17,8,9.227,12.0,0.9230769230769231
+Narragansett 2008-11,Narragansett Bay,4.0,2011,19,14,14.665,18.0,0.7432567432567433
+Narragansett 2008-11,Narragansett Bay,5.0,2008,19,13,13.85,17.0,0.8051948051948052
+Narragansett 2008-11,Narragansett Bay,5.0,2009,20,13,12.03,15.0,0.3906093906093906
+Narragansett 2008-11,Narragansett Bay,5.0,2010,17,11,10.066,13.0,0.3786213786213786
+Narragansett 2008-11,Narragansett Bay,5.0,2011,19,17,17.005,19.0,0.6713286713286714

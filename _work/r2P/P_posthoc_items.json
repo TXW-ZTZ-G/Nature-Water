@@ -1,0 +1,172 @@
+{
+ "label": "POST HOC (requested 2026-11-30 after the external technical note)",
+ "T2_sample_size_equivalent": {
+  "n0": 13,
+  "target_BER": 0.11489657738095238,
+  "first_crossing_n": 46,
+  "first_equivalent": 3.5384615384615383,
+  "sustained_crossing_n": 57,
+  "sustained_equivalent": 4.384615384615385,
+  "n_above_target_after_first_crossing": [
+   48,
+   49,
+   50,
+   51,
+   56
+  ],
+  "per_visit_k": [
+   0.7,
+   2.4
+  ],
+  "first_extra_visits_per_site": 33,
+  "first_cost_k": [
+   23.099999999999998,
+   79.2
+  ],
+  "sustained_extra_visits_per_site": 44,
+  "sustained_cost_k": [
+   30.799999999999997,
+   105.6
+  ]
+ },
+ "T4_truth_tolerance": [
+  {
+   "tolerance": 0.05,
+   "exceeding_sites": 46,
+   "exceeding_reserves": 18,
+   "non_exceeding_sites": 31,
+   "FA_12": 0.4810185185185185,
+   "FA_07": 0.24722222222222223,
+   "FI_12": 0.0,
+   "FI_07": 0.0047619047619047615,
+   "dBER": 0.11451719576719575,
+   "dBER_lo": 0.07080613425925925,
+   "dBER_hi": 0.1606293625356125,
+   "dBER_class": "MATERIAL",
+   "dFA": 0.23379629629629628,
+   "dFA_lo": 0.14479166666666676,
+   "dFA_hi": 0.3282905701754386,
+   "dFA_class": "MATERIAL RISE",
+   "dFI": -0.0047619047619047615,
+   "dFI_lo": -0.012820512820512822,
+   "dFI_hi": 0.0,
+   "dFI_class": "NULL"
+  },
+  {
+   "tolerance": 0.1,
+   "exceeding_sites": 34,
+   "exceeding_reserves": 14,
+   "non_exceeding_sites": 43,
+   "FA_12": 0.3267857142857143,
+   "FA_07": 0.06994047619047619,
+   "FI_12": 0.013020833333333336,
+   "FI_07": 0.09479166666666666,
+   "dBER": 0.08753720238095239,
+   "dBER_lo": 0.03013783482142858,
+   "dBER_hi": 0.15481729983660128,
+   "dBER_class": "MATERIAL",
+   "dFA": 0.25684523809523807,
+   "dFA_lo": 0.15500000000000003,
+   "dFA_hi": 0.3724374999999999,
+   "dFA_class": "MATERIAL RISE",
+   "dFI": -0.08177083333333332,
+   "dFI_lo": -0.13645833333333332,
+   "dFI_hi": -0.03593750000000001,
+   "dFI_class": "MATERIAL FALL"
+  },
+  {
+   "tolerance": 0.15,
+   "exceeding_sites": 30,
+   "exceeding_reserves": 14,
+   "non_exceeding_sites": 47,
+   "FA_12": 0.2898809523809524,
+   "FA_07": 0.04910714285714286,
+   "FI_12": 0.018137254901960786,
+   "FI_07": 0.14950980392156862,
+   "dBER": 0.054700630252100854,
+   "dBER_lo": -0.03010168650793648,
+   "dBER_hi": 0.14193053002450973,
+   "dBER_class": "INCONCLUSIVE",
+   "dFA": 0.24077380952380956,
+   "dFA_lo": 0.1288186553030303,
+   "dFA_hi": 0.37188100961538456,
+   "dFA_class": "MATERIAL RISE",
+   "dFI": -0.13137254901960785,
+   "dFI_lo": -0.2600046296296296,
+   "dFI_hi": -0.04814636752136754,
+   "dFI_class": "MATERIAL FALL"
+  },
+  {
+   "tolerance": 0.2,
+   "exceeding_sites": 29,
+   "exceeding_reserves": 13,
+   "non_exceeding_sites": 48,
+   "FA_12": 0.25833333333333336,
+   "FA_07": 0.010576923076923078,
+   "FI_12": 0.02254901960784314,
+   "FI_07": 0.1556372549019608,
+   "dBER": 0.057334087481146295,
+   "dBER_lo": -0.029884240414915945,
+   "dBER_hi": 0.14887076914098973,
+   "dBER_class": "INCONCLUSIVE",
+   "dFA": 0.2477564102564103,
+   "dFA_lo": 0.12685019841269843,
+   "dFA_hi": 0.3880992965367964,
+   "dFA_class": "MATERIAL RISE",
+   "dFI": -0.13308823529411765,
+   "dFI_lo": -0.2615209694989107,
+   "dFI_hi": -0.049999999999999996,
+   "dFI_class": "MATERIAL FALL"
+  }
+ ],
+ "DNL_detected_not_listed": {
+  "definition": "12:00 four-weekly starts at truly exceeding sites with n >= 10 that were not listed (k < kmin(n))",
+  "exceeding_sites": 34,
+  "starts": 680,
+  "assessable_starts": 578,
+  "missed_starts": 216,
+  "missed_share_k_ge_1_pooled": 0.8842592592592593,
+  "missed_share_k_ge_1_reserve_weighted": 0.8494457297088877,
+  "shortfall_distribution": {
+   "1.0": 71,
+   "2.0": 69,
+   "3.0": 54,
+   "4.0": 22
+  },
+  "kmin_distribution": {
+   "3.0": 19,
+   "4.0": 189,
+   "5.0": 8
+  },
+  "insufficient_starts": 102,
+  "insufficient_share_k_ge_1": 0.803921568627451
+ },
+ "HOV_heldout_dFA_dFI": {
+  "dBER": 0.12974537037037043,
+  "dBER_interval_reproduced": [
+   0.07249181058114035,
+   0.18748199796365908
+  ],
+  "dFA": 0.3258333333333334,
+  "dFA_lo": 0.22297560307017553,
+  "dFA_hi": 0.4389288651315789,
+  "dFA_class": "MATERIAL RISE",
+  "dFI": -0.06634259259259258,
+  "dFI_lo": -0.12611359126984129,
+  "dFI_hi": -0.018750000000000003,
+  "dFI_class": "MATERIAL FALL"
+ },
+ "T3_paired_flip": {
+  "definition": "share of four-weekly schedule starts assessable at both hours (n >= 10, identical dates) whose 12:00 and 07:00 BINOM90 decisions differ",
+  "schedules_total": 1540,
+  "schedules_assessable_both": 1215,
+  "schedules_differing": 264,
+  "pooled_rate": 0.21728395061728395,
+  "reserve_weighted_rate": 0.21279890903729912,
+  "sites": 77,
+  "sites_with_assessable_schedules": 73,
+  "reserves": 20,
+  "listed_12_not_07": 16,
+  "listed_07_not_12": 248
+ }
+}

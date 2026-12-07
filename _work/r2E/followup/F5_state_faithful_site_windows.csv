@@ -1,0 +1,817 @@
+network,station,state,L,unit,rule,cadence,design,truth,impaired,Plist,Pnot,Pins
+Delaware,delblwq,DE,4.0,grab,DE,4,6,0.11307289608850257,True,0.95,0.05,0.0
+Delaware,delblwq,DE,4.0,grab,DE,4,7,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,4,8,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,4,10,0.11307289608850257,True,0.8,0.2,0.0
+Delaware,delblwq,DE,4.0,grab,DE,4,12,0.11307289608850257,True,0.25,0.75,0.0
+Delaware,delblwq,DE,4.0,grab,DE,4,14,0.11307289608850257,True,0.1,0.9,0.0
+Delaware,delblwq,DE,4.0,grab,DE,4,16,0.11307289608850257,True,0.0,1.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,4,cb_half_early_07_12,0.11307289608850257,True,0.925,0.075,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,6,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,7,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,8,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,10,0.11307289608850257,True,0.9,0.1,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,12,0.11307289608850257,True,0.5,0.5,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,14,0.11307289608850257,True,0.3,0.7,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,16,0.11307289608850257,True,0.0,1.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,2,cb_half_early_07_12,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,6,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,7,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,8,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,10,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,12,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,14,0.11307289608850257,True,0.6,0.4,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,16,0.11307289608850257,True,0.2,0.8,0.0
+Delaware,delblwq,DE,4.0,grab,DE,1,cb_half_early_07_12,0.11307289608850257,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,6,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,7,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,8,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,10,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,12,0.3731127969158065,True,0.7,0.3,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,14,0.3731127969158065,True,0.3,0.7,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,16,0.3731127969158065,True,0.1,0.9,0.0
+Delaware,deldswq,DE,4.0,grab,DE,4,cb_half_early_07_12,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,6,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,7,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,8,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,10,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,12,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,14,0.3731127969158065,True,0.6,0.4,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,16,0.3731127969158065,True,0.3,0.7,0.0
+Delaware,deldswq,DE,4.0,grab,DE,2,cb_half_early_07_12,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,6,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,7,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,8,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,10,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,12,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,14,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,16,0.3731127969158065,True,0.6,0.4,0.0
+Delaware,deldswq,DE,4.0,grab,DE,1,cb_half_early_07_12,0.3731127969158065,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,6,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,7,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,8,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,10,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,12,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,14,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,16,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,4,cb_half_early_07_12,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,6,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,7,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,8,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,10,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,12,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,14,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,16,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,2,cb_half_early_07_12,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,6,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,7,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,8,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,10,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,12,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,14,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,16,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delllwq,DE,4.0,grab,DE,1,cb_half_early_07_12,0.6237991546048418,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,6,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,7,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,8,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,10,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,12,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,14,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,16,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,4,cb_half_early_07_12,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,6,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,7,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,8,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,10,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,12,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,14,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,16,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,2,cb_half_early_07_12,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,6,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,7,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,8,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,10,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,12,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,14,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,16,0.6918608460177764,True,1.0,0.0,0.0
+Delaware,delslwq,DE,4.0,grab,DE,1,cb_half_early_07_12,0.6918608460177764,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,14,1.0,True,0.8,0.2,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,16,1.0,True,0.45,0.55,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,4,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,14,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,16,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,2,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,14,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,16,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkapwq,CA,7.0,grab_daymin,CA,1,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,14,1.0,True,0.35,0.65,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,16,1.0,True,0.0,1.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,4,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,14,1.0,True,0.8,0.2,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,16,1.0,True,0.5,0.5,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,2,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,14,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,16,1.0,True,0.6,0.4,0.0
+Elkhorn Slough,elknmwq,CA,7.0,grab_daymin,CA,1,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,14,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,16,1.0,True,0.85,0.15,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,4,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,14,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,16,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,2,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,14,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,16,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elksmwq,CA,7.0,grab_daymin,CA,1,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,10,1.0,True,0.95,0.05,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,12,1.0,True,0.35,0.65,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,14,1.0,True,0.05,0.95,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,16,1.0,True,0.0,1.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,4,cb_half_early_07_12,1.0,True,0.975,0.025,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,12,1.0,True,0.9,0.1,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,14,1.0,True,0.1,0.9,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,16,1.0,True,0.0,1.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,2,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,6,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,7,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,8,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,10,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,12,1.0,True,1.0,0.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,14,1.0,True,0.0,1.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,16,1.0,True,0.0,1.0,0.0
+Elkhorn Slough,elkvmwq,CA,7.0,grab_daymin,CA,1,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,6,0.2191684989006596,True,0.8,0.2,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,7,0.2191684989006596,True,0.9,0.1,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,8,0.2191684989006596,True,0.8,0.2,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,10,0.2191684989006596,True,0.65,0.35,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,12,0.2191684989006596,True,0.4,0.6,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,14,0.2191684989006596,True,0.1,0.9,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,16,0.2191684989006596,True,0.1,0.9,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,4,cb_half_early_07_12,0.2191684989006596,True,0.65,0.35,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,6,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,7,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,8,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,10,0.2191684989006596,True,0.9,0.1,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,12,0.2191684989006596,True,0.7,0.3,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,14,0.2191684989006596,True,0.1,0.9,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,16,0.2191684989006596,True,0.1,0.9,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,2,cb_half_early_07_12,0.2191684989006596,True,0.95,0.05,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,6,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,7,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,8,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,10,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,12,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,14,0.2191684989006596,True,0.2,0.8,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,16,0.2191684989006596,True,0.0,1.0,0.0
+Grand Bay,gndbcwq,MS,4.0,grab,MS,1,cb_half_early_07_12,0.2191684989006596,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,6,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,7,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,8,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,10,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,12,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,14,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,16,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,4,cb_half_early_07_12,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,6,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,7,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,8,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,10,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,12,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,14,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,16,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,2,cb_half_early_07_12,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,6,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,7,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,8,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,10,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,12,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,14,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,16,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndbhwq,MS,4.0,grab,MS,1,cb_half_early_07_12,0.8193107333060221,True,1.0,0.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,6,0.04049054057198706,False,0.1,0.9,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,7,0.04049054057198706,False,0.1,0.9,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,8,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,10,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,12,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,14,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,16,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,4,cb_half_early_07_12,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,6,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,7,0.04049054057198706,False,0.1,0.9,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,8,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,10,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,12,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,14,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,16,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,2,cb_half_early_07_12,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,6,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,7,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,8,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,10,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,12,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,14,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,16,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndblwq,MS,4.0,grab,MS,1,cb_half_early_07_12,0.04049054057198706,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,6,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,7,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,8,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,10,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,12,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,14,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,16,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,4,cb_half_early_07_12,0.0068225790027493976,False,0.0,0.75,0.25
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,6,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,7,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,8,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,10,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,12,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,14,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,16,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,2,cb_half_early_07_12,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,6,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,7,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,8,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,10,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,12,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,14,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,16,0.0068225790027493976,False,0.0,1.0,0.0
+Grand Bay,gndpcwq,MS,4.0,grab,MS,1,cb_half_early_07_12,0.0068225790027493976,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,6,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,7,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,8,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,10,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,12,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,14,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,16,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,4,cb_half_early_07_12,0.0,False,0.0,0.2,0.8
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,6,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,7,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,8,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,10,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,12,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,14,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,16,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,2,cb_half_early_07_12,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,6,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,7,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,8,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,10,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,12,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,14,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,16,0.0,False,0.0,1.0,0.0
+Great Bay,grbgbwq,NH,5.0,grab_daymin,NH,1,cb_half_early_07_12,0.0,False,0.0,1.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,6,0.49794238683127573,True,0.35,0.0,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,7,0.49794238683127573,True,0.35,0.0,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,8,0.49794238683127573,True,0.35,0.0,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,10,0.49794238683127573,True,0.35,0.0,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,12,0.49794238683127573,True,0.3,0.05,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,14,0.49794238683127573,True,0.3,0.05,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,16,0.49794238683127573,True,0.25,0.1,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,4,cb_half_early_07_12,0.49794238683127573,True,0.325,0.025,0.65
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,6,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,7,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,8,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,10,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,12,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,14,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,16,0.49794238683127573,True,0.9,0.1,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,2,cb_half_early_07_12,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,6,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,7,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,8,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,10,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,12,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,14,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,16,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grblrwq,NH,5.0,grab_daymin,NH,1,cb_half_early_07_12,0.49794238683127573,True,1.0,0.0,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,6,0.30864197530864196,True,0.05,0.3,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,7,0.30864197530864196,True,0.05,0.3,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,8,0.30864197530864196,True,0.05,0.3,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,10,0.30864197530864196,True,0.0,0.35,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,12,0.30864197530864196,True,0.0,0.35,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,14,0.30864197530864196,True,0.0,0.35,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,16,0.30864197530864196,True,0.0,0.35,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,4,cb_half_early_07_12,0.30864197530864196,True,0.025,0.325,0.65
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,6,0.30864197530864196,True,0.3,0.7,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,7,0.30864197530864196,True,0.3,0.7,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,8,0.30864197530864196,True,0.5,0.5,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,10,0.30864197530864196,True,0.0,1.0,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,12,0.30864197530864196,True,0.1,0.9,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,14,0.30864197530864196,True,0.1,0.9,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,16,0.30864197530864196,True,0.0,1.0,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,2,cb_half_early_07_12,0.30864197530864196,True,0.15,0.85,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,6,0.30864197530864196,True,0.4,0.6,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,7,0.30864197530864196,True,0.4,0.6,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,8,0.30864197530864196,True,0.2,0.8,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,10,0.30864197530864196,True,0.0,1.0,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,12,0.30864197530864196,True,0.2,0.8,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,14,0.30864197530864196,True,0.0,1.0,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,16,0.30864197530864196,True,0.0,1.0,0.0
+Great Bay,grborwq,NH,5.0,grab_daymin,NH,1,cb_half_early_07_12,0.30864197530864196,True,0.3,0.7,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,6,0.3770491803278688,True,0.05,0.3,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,7,0.3770491803278688,True,0.1,0.25,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,8,0.3770491803278688,True,0.15,0.2,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,10,0.3770491803278688,True,0.1,0.25,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,12,0.3770491803278688,True,0.0,0.35,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,14,0.3770491803278688,True,0.0,0.35,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,16,0.3770491803278688,True,0.0,0.35,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,4,cb_half_early_07_12,0.3770491803278688,True,0.075,0.275,0.65
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,6,0.3770491803278688,True,0.5,0.5,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,7,0.3770491803278688,True,0.4,0.6,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,8,0.3770491803278688,True,0.4,0.6,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,10,0.3770491803278688,True,0.3,0.7,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,12,0.3770491803278688,True,0.2,0.8,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,14,0.3770491803278688,True,0.0,1.0,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,16,0.3770491803278688,True,0.0,1.0,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,2,cb_half_early_07_12,0.3770491803278688,True,0.4,0.6,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,6,0.3770491803278688,True,0.8,0.2,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,7,0.3770491803278688,True,0.6,0.4,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,8,0.3770491803278688,True,0.6,0.4,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,10,0.3770491803278688,True,0.6,0.4,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,12,0.3770491803278688,True,0.0,1.0,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,14,0.3770491803278688,True,0.0,1.0,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,16,0.3770491803278688,True,0.0,1.0,0.0
+Great Bay,grbsqwq,NH,5.0,grab_daymin,NH,1,cb_half_early_07_12,0.3770491803278688,True,0.5,0.5,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,6,0.09137785884663954,False,0.4,0.6,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,7,0.09137785884663954,False,0.4,0.6,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,8,0.09137785884663954,False,0.55,0.45,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,10,0.09137785884663954,False,0.25,0.75,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,12,0.09137785884663954,False,0.05,0.95,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,14,0.09137785884663954,False,0.0,1.0,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,16,0.09137785884663954,False,0.2,0.8,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,4,cb_half_early_07_12,0.09137785884663954,False,0.325,0.675,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,6,0.09137785884663954,False,0.5,0.5,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,7,0.09137785884663954,False,0.6,0.4,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,8,0.09137785884663954,False,0.8,0.2,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,10,0.09137785884663954,False,0.6,0.4,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,12,0.09137785884663954,False,0.3,0.7,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,14,0.09137785884663954,False,0.0,1.0,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,16,0.09137785884663954,False,0.4,0.6,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,2,cb_half_early_07_12,0.09137785884663954,False,0.65,0.35,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,6,0.09137785884663954,False,1.0,0.0,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,7,0.09137785884663954,False,1.0,0.0,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,8,0.09137785884663954,False,1.0,0.0,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,10,0.09137785884663954,False,1.0,0.0,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,12,0.09137785884663954,False,0.6,0.4,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,14,0.09137785884663954,False,0.6,0.4,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,16,0.09137785884663954,False,0.8,0.2,0.0
+Hudson River,hudtnwq,NY,4.0,grab,NY,1,cb_half_early_07_12,0.09137785884663954,False,0.9,0.1,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,6,0.17192361487740132,True,0.7,0.3,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,7,0.17192361487740132,True,0.7,0.3,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,8,0.17192361487740132,True,0.75,0.25,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,10,0.17192361487740132,True,0.75,0.25,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,12,0.17192361487740132,True,0.65,0.35,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,14,0.17192361487740132,True,0.45,0.55,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,16,0.17192361487740132,True,0.3,0.7,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,4,cb_half_early_07_12,0.17192361487740132,True,0.95,0.05,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,6,0.17192361487740132,True,0.9,0.1,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,7,0.17192361487740132,True,0.9,0.1,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,8,0.17192361487740132,True,0.9,0.1,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,10,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,12,0.17192361487740132,True,0.9,0.1,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,14,0.17192361487740132,True,0.6,0.4,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,16,0.17192361487740132,True,0.4,0.6,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,2,cb_half_early_07_12,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,6,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,7,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,8,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,10,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,12,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,14,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,16,0.17192361487740132,True,1.0,0.0,0.0
+Hudson River,hudtswq,NY,4.0,grab,NY,1,cb_half_early_07_12,0.17192361487740132,True,0.9,0.1,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,6,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,7,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,8,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,10,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,12,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,14,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,16,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,4,cb_half_early_07_12,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,6,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,7,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,8,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,10,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,12,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,14,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,16,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,2,cb_half_early_07_12,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,6,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,7,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,8,0.004618044497019883,False,0.2,0.8,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,10,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,12,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,14,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,16,0.004618044497019883,False,0.0,1.0,0.0
+Jacques Cousteau,jacb6wq,NJ,4.0,grab,NJ,1,cb_half_early_07_12,0.004618044497019883,False,0.1,0.9,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,6,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,7,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,8,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,10,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,12,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,14,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,16,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,4,cb_half_early_07_12,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,6,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,7,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,8,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,10,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,12,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,14,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,16,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,2,cb_half_early_07_12,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,6,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,7,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,8,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,10,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,12,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,14,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,16,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacb9wq,NJ,4.0,grab,NJ,1,cb_half_early_07_12,0.00025093530431608723,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,6,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,7,0.007649388048956083,False,0.05,0.95,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,8,0.007649388048956083,False,0.05,0.95,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,10,0.007649388048956083,False,0.05,0.95,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,12,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,14,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,16,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,4,cb_half_early_07_12,0.007649388048956083,False,0.025,0.975,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,6,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,7,0.007649388048956083,False,0.1,0.9,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,8,0.007649388048956083,False,0.2,0.8,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,10,0.007649388048956083,False,0.1,0.9,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,12,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,14,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,16,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,2,cb_half_early_07_12,0.007649388048956083,False,0.1,0.9,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,6,0.007649388048956083,False,0.2,0.8,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,7,0.007649388048956083,False,0.6,0.4,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,8,0.007649388048956083,False,0.8,0.2,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,10,0.007649388048956083,False,0.2,0.8,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,12,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,14,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,16,0.007649388048956083,False,0.0,1.0,0.0
+Jacques Cousteau,jacnewq,NJ,4.0,grab,NJ,1,cb_half_early_07_12,0.007649388048956083,False,0.2,0.8,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,6,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,7,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,8,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,10,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,12,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,14,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,16,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,4,cb_half_early_07_12,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,6,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,7,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,8,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,10,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,12,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,14,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,16,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,2,cb_half_early_07_12,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,6,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,7,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,8,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,10,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,12,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,14,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,16,0.3508771929824561,True,0.0,1.0,0.0
+San Francisco Bay,sfbccwq,CA,5.0,grab_daymin,CA,1,cb_half_early_07_12,0.3508771929824561,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,6,0.6774193548387096,True,0.7,0.3,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,7,0.6774193548387096,True,0.65,0.35,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,8,0.6774193548387096,True,0.5,0.5,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,10,0.6774193548387096,True,0.1,0.9,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,12,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,14,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,16,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,4,cb_half_early_07_12,0.6774193548387096,True,0.325,0.675,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,6,0.6774193548387096,True,0.6,0.4,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,7,0.6774193548387096,True,0.5,0.5,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,8,0.6774193548387096,True,0.4,0.6,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,10,0.6774193548387096,True,0.1,0.9,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,12,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,14,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,16,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,2,cb_half_early_07_12,0.6774193548387096,True,0.25,0.75,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,6,0.6774193548387096,True,0.8,0.2,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,7,0.6774193548387096,True,0.8,0.2,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,8,0.6774193548387096,True,0.4,0.6,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,10,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,12,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,14,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,16,0.6774193548387096,True,0.0,1.0,0.0
+South Slough,soschwq,OR,6.5,grab_daymin,OR,1,cb_half_early_07_12,0.6774193548387096,True,0.4,0.6,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,6,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,7,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,8,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,10,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,12,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,14,0.9881889763779528,True,0.55,0.45,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,16,0.9881889763779528,True,0.15,0.85,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,4,cb_half_early_07_12,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,6,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,7,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,8,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,10,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,12,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,14,0.9881889763779528,True,0.3,0.7,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,16,0.9881889763779528,True,0.0,1.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,2,cb_half_early_07_12,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,6,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,7,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,8,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,10,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,12,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,14,0.9881889763779528,True,0.4,0.6,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,16,0.9881889763779528,True,0.0,1.0,0.0
+South Slough,sosecwq,OR,6.5,grab_daymin,OR,1,cb_half_early_07_12,0.9881889763779528,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,6,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,7,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,8,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,10,0.9363057324840764,True,0.65,0.35,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,12,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,14,0.9363057324840764,True,0.1,0.9,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,16,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,4,cb_half_early_07_12,0.9363057324840764,True,0.925,0.075,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,6,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,7,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,8,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,10,0.9363057324840764,True,0.8,0.2,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,12,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,14,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,16,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,2,cb_half_early_07_12,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,6,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,7,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,8,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,10,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,12,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,14,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,16,0.9363057324840764,True,0.0,1.0,0.0
+South Slough,sosvawq,OR,6.5,grab_daymin,OR,1,cb_half_early_07_12,0.9363057324840764,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,6,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,7,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,8,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,10,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,12,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,14,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,16,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,4,cb_half_early_07_12,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,6,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,7,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,8,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,10,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,12,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,14,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,16,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,2,cb_half_early_07_12,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,6,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,7,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,8,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,10,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,12,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,14,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,16,0.9898305084745763,True,1.0,0.0,0.0
+South Slough,soswiwq,OR,6.5,grab_daymin,OR,1,cb_half_early_07_12,0.9898305084745763,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,6,1.0,True,0.4,0.35,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,7,1.0,True,0.25,0.5,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,8,1.0,True,0.15,0.6,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,10,1.0,True,0.1,0.65,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,12,1.0,True,0.0,0.75,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,14,1.0,True,0.0,0.75,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,16,1.0,True,0.0,0.75,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,4,cb_half_early_07_12,1.0,True,0.125,0.625,0.25
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,6,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,7,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,8,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,10,1.0,True,0.6,0.4,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,12,1.0,True,0.6,0.4,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,14,1.0,True,0.4,0.6,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,16,1.0,True,0.6,0.4,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,2,cb_half_early_07_12,1.0,True,0.95,0.05,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,6,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,7,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,8,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,10,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,12,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,14,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,16,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrbrwq,CA,5.0,grab_daymin,CA,1,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,6,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,7,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,8,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,10,1.0,True,0.7,0.3,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,12,1.0,True,0.25,0.75,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,14,1.0,True,0.1,0.9,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,16,1.0,True,0.05,0.95,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,4,cb_half_early_07_12,1.0,True,0.75,0.25,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,6,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,7,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,8,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,10,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,12,1.0,True,0.9,0.1,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,14,1.0,True,0.6,0.4,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,16,1.0,True,0.7,0.3,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,2,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,6,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,7,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,8,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,10,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,12,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,14,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,16,1.0,True,1.0,0.0,0.0
+Tijuana River,tjroswq,CA,5.0,grab_daymin,CA,1,cb_half_early_07_12,1.0,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,6,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,7,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,8,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,10,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,12,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,14,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,16,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,4,cb_half_early_07_12,0.9873949579831933,True,0.375,0.625,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,6,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,7,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,8,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,10,0.9873949579831933,True,0.6,0.4,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,12,0.9873949579831933,True,0.1,0.9,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,14,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,16,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,2,cb_half_early_07_12,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,6,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,7,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,8,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,10,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,12,0.9873949579831933,True,0.2,0.8,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,14,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,16,0.9873949579831933,True,0.0,1.0,0.0
+Tijuana River,tjrprwq,CA,5.0,grab_daymin,CA,1,cb_half_early_07_12,0.9873949579831933,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,6,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,7,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,8,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,10,0.9535864978902954,True,0.15,0.85,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,12,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,14,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,16,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,4,cb_half_early_07_12,0.9535864978902954,True,0.35,0.65,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,6,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,7,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,8,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,10,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,12,0.9535864978902954,True,0.1,0.9,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,14,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,16,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,2,cb_half_early_07_12,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,6,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,7,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,8,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,10,0.9535864978902954,True,1.0,0.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,12,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,14,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,16,0.9535864978902954,True,0.0,1.0,0.0
+Tijuana River,tjrsbwq,CA,5.0,grab_daymin,CA,1,cb_half_early_07_12,0.9535864978902954,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,6,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,7,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,8,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,10,0.36296521035598706,True,0.9,0.1,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,12,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,14,0.36296521035598706,True,0.7,0.3,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,16,0.36296521035598706,True,0.8,0.2,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,4,cb_half_early_07_12,0.36296521035598706,True,0.975,0.025,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,6,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,7,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,8,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,10,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,12,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,14,0.36296521035598706,True,0.9,0.1,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,16,0.36296521035598706,True,0.8,0.2,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,2,cb_half_early_07_12,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,6,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,7,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,8,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,10,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,12,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,14,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,16,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbfrwq,AL,5.0,hourly,AL,1,cb_half_early_07_12,0.36296521035598706,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,6,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,7,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,8,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,10,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,12,0.3752136752136752,True,0.6,0.4,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,14,0.3752136752136752,True,0.05,0.95,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,16,0.3752136752136752,True,0.0,1.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,4,cb_half_early_07_12,0.3752136752136752,True,0.975,0.025,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,6,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,7,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,8,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,10,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,12,0.3752136752136752,True,0.7,0.3,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,14,0.3752136752136752,True,0.0,1.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,16,0.3752136752136752,True,0.0,1.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,2,cb_half_early_07_12,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,6,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,7,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,8,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,10,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,12,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,14,0.3752136752136752,True,0.0,1.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,16,0.3752136752136752,True,0.0,1.0,0.0
+Weeks Bay,wkbmbwq,AL,5.0,hourly,AL,1,cb_half_early_07_12,0.3752136752136752,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,6,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,7,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,8,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,10,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,12,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,14,0.4797222222222222,True,0.8,0.2,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,16,0.4797222222222222,True,0.85,0.15,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,4,cb_half_early_07_12,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,6,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,7,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,8,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,10,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,12,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,14,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,16,0.4797222222222222,True,0.9,0.1,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,2,cb_half_early_07_12,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,6,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,7,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,8,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,10,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,12,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,14,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,16,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbmrwq,AL,5.5,hourly,AL,1,cb_half_early_07_12,0.4797222222222222,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,6,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,7,0.21576959395656278,True,0.95,0.05,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,8,0.21576959395656278,True,0.95,0.05,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,10,0.21576959395656278,True,0.7,0.3,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,12,0.21576959395656278,True,0.2,0.8,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,14,0.21576959395656278,True,0.05,0.95,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,16,0.21576959395656278,True,0.0,1.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,4,cb_half_early_07_12,0.21576959395656278,True,0.7,0.3,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,6,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,7,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,8,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,10,0.21576959395656278,True,0.8,0.2,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,12,0.21576959395656278,True,0.3,0.7,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,14,0.21576959395656278,True,0.1,0.9,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,16,0.21576959395656278,True,0.0,1.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,2,cb_half_early_07_12,0.21576959395656278,True,0.95,0.05,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,6,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,7,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,8,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,10,0.21576959395656278,True,1.0,0.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,12,0.21576959395656278,True,0.2,0.8,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,14,0.21576959395656278,True,0.0,1.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,16,0.21576959395656278,True,0.0,1.0,0.0
+Weeks Bay,wkbwbwq,AL,5.0,hourly,AL,1,cb_half_early_07_12,0.21576959395656278,True,1.0,0.0,0.0

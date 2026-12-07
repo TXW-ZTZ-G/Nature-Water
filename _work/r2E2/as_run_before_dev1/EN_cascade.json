@@ -1,0 +1,174 @@
+{
+ "metadata_steps": {
+  "metadata_stations": 1912,
+  "open_span_two_seasons": 165,
+  "with_series": 162,
+  "step1_label_tokens_removed": 13,
+  "after_tokens": 149,
+  "step1_thames_removed": 3,
+  "after_thames": 146,
+  "step1_witham_boston_removed": 1,
+  "after_step1": 145,
+  "step1b_not_river_removed": 10,
+  "after_step1b": 135,
+  "step1b_removed_by_reason": {
+   "tidal haven of the Witham (THE HAVEN_BOSTON)": [
+    "E04261A"
+   ],
+   "tidal Tyne at Newcastle, below the tidal limit": [
+    "E23089A"
+   ],
+   "a broad, i.e. a lake": [
+    "E08275A"
+   ],
+   "groundwater": [
+    "E01565A",
+    "E03315A",
+    "E03339A",
+    "E25999A"
+   ],
+   "wetland drainage dykes (LEIGHTON MOSS)": [
+    "E00310A",
+    "E01318A",
+    "E14107A"
+   ],
+   "a spring source": [
+    "E25999A"
+   ]
+  },
+  "step2_coast_removed": 6,
+  "after_step2": 129,
+  "step2b_merged_removed": 12,
+  "after_step2b": 117,
+  "after_step2b_with_mgL": 115,
+  "after_step2b_with_pct": 117,
+  "clusters_after_step2b": 18,
+  "clusters_after_step2b_list": {
+   "NT": 3,
+   "NU": 2,
+   "NY": 13,
+   "SD": 16,
+   "SE": 11,
+   "SJ": 2,
+   "SK": 11,
+   "SO": 7,
+   "SP": 4,
+   "ST": 3,
+   "SU": 5,
+   "SW": 1,
+   "SX": 11,
+   "SZ": 1,
+   "TF": 6,
+   "TL": 13,
+   "TM": 2,
+   "TQ": 6
+  },
+  "info_all_1912_step1_label_rules_excluded": 101,
+  "info_stations_not_on_ne10m_land": 0
+ },
+ "good": {
+  "a_mgL": {
+   "stations_in": 115,
+   "readings_values": 1852699,
+   "readings_quality": 0,
+   "readings_in_range": 0,
+   "readings_quarter_hour_in_season": 0,
+   "readings_after_dedup": 0,
+   "readings_measure_mismatch": 0,
+   "readings_bad_time": 0,
+   "readings_files": 475,
+   "stations_with_87_days": 0,
+   "site_days_87": 0,
+   "site_days_seven_hours": 0,
+   "stations_with_seven_hour_days": 0,
+   "stations_eligible_2021_2024": 0,
+   "clusters_eligible_2021_2024": 0,
+   "stations_eligible_descriptive": 0,
+   "clusters_eligible_descriptive": 0
+  },
+  "b_pct": {
+   "stations_in": 117,
+   "readings_values": 1889455,
+   "readings_quality": 0,
+   "readings_in_range": 0,
+   "readings_quarter_hour_in_season": 0,
+   "readings_after_dedup": 0,
+   "readings_measure_mismatch": 0,
+   "readings_bad_time": 0,
+   "readings_files": 482,
+   "stations_with_87_days": 0,
+   "site_days_87": 0,
+   "site_days_seven_hours": 0,
+   "stations_eligible_2021_2024": 0,
+   "clusters_eligible_2021_2024": 0,
+   "stations_eligible_both_a_and_b": 0
+  }
+ },
+ "good_unchecked": {
+  "a_mgL": {
+   "stations_in": 115,
+   "readings_values": 1852699,
+   "readings_quality": 1852699,
+   "readings_in_range": 1839978,
+   "readings_quarter_hour_in_season": 10470,
+   "readings_after_dedup": 10470,
+   "readings_measure_mismatch": 0,
+   "readings_bad_time": 0,
+   "readings_files": 475,
+   "stations_with_87_days": 0,
+   "site_days_87": 0,
+   "site_days_seven_hours": 0,
+   "stations_with_seven_hour_days": 0,
+   "stations_eligible_2021_2024": 0,
+   "clusters_eligible_2021_2024": 0,
+   "stations_eligible_descriptive": 0,
+   "clusters_eligible_descriptive": 0
+  },
+  "b_pct": {
+   "stations_in": 117,
+   "readings_values": 1889455,
+   "readings_quality": 1889455,
+   "readings_in_range": 1886773,
+   "readings_quarter_hour_in_season": 10472,
+   "readings_after_dedup": 10472,
+   "readings_measure_mismatch": 0,
+   "readings_bad_time": 0,
+   "readings_files": 482,
+   "stations_with_87_days": 0,
+   "site_days_87": 0,
+   "site_days_seven_hours": 0,
+   "stations_eligible_2021_2024": 0,
+   "clusters_eligible_2021_2024": 0,
+   "stations_eligible_both_a_and_b": 0
+  }
+ },
+ "quality_decision": {
+  "primary": "good_unchecked",
+  "sensitivity": [
+   "good"
+  ],
+  "floors": {
+   "good": {
+    "exceeding_sites": 0,
+    "exceeding_clusters": 0,
+    "non_exceeding_sites": 0,
+    "sites": 0,
+    "clusters": 0,
+    "evaluable": false
+   },
+   "good_unchecked": {
+    "exceeding_sites": 0,
+    "exceeding_clusters": 0,
+    "non_exceeding_sites": 0,
+    "sites": 0,
+    "clusters": 0,
+    "evaluable": false
+   }
+  },
+  "rule": "Good is primary unless it fails the full floor (>= 10 truly exceeding in >= 5 clusters and >= 10 others)"
+ },
+ "quality_mix_total": {
+  "%|Unchecked": 1889455,
+  "mg/L|Unchecked": 1852699
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "support": {
+  "values": 26026506,
+  "approved": 25773768,
+  "no_qualifier": 25655617,
+  "in_range": 25655242,
+  "quarter_hour_in_season": 22591527,
+  "missing_responses": 0,
+  "sites_selected": 660,
+  "states_selected": 48,
+  "sites_with_days": 560,
+  "site_days_87": 215915,
+  "site_days_seven_hours": 211181,
+  "sites_eligible": 517,
+  "states_eligible": 43,
+  "responses": {
+   "ok": 2440
+  }
+ },
+ "evaluability": {
+  "exceeding_sites": 50,
+  "exceeding_states": 21,
+  "non_exceeding_sites": 467,
+  "evaluable": true
+ }
+}

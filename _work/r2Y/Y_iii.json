@@ -1,0 +1,194 @@
+{
+ "part": "(iii) truth excluding the sampled days (post hoc)",
+ "integrity": {
+  "reserves": {
+   "sites": 77,
+   "clusters": 20,
+   "exceeding_full_record": 34,
+   "per_site_Plist_Pnot_Pins_07_12_exact": true,
+   "dBER": 0.08753720238095238,
+   "dBER_ci": [
+    0.03013783482142858,
+    0.15481729983660128
+   ],
+   "FA_07": 0.06994047619047619,
+   "FA_12": 0.3267857142857143,
+   "FI_07": 0.09479166666666666,
+   "FI_12": 0.013020833333333336,
+   "bit_identical": {
+    "FA_12": true,
+    "FA_07": true,
+    "FI_12": true,
+    "FI_07": true,
+    "BER_12": true,
+    "BER_07": true,
+    "dBER": true,
+    "lo": true,
+    "hi": true
+   },
+   "max_abs_diff": 0.0
+  },
+  "rivers": {
+   "sites": 517,
+   "clusters": 43,
+   "exceeding_full_record": 50,
+   "per_site_Plist_Pnot_Pins_07_12_exact": true,
+   "dBER": 0.14470701023507457,
+   "dBER_ci": [
+    0.08220030264210267,
+    0.21589806139573653
+   ],
+   "FA_07": 0.11869047619047618,
+   "FA_12": 0.412375283446712,
+   "FI_07": 0.004399985752494933,
+   "FI_12": 0.00012919896640826875,
+   "bit_identical": {
+    "FA_12": true,
+    "FA_07": true,
+    "FI_12": true,
+    "FI_07": true,
+    "BER_12": true,
+    "BER_07": true,
+    "dBER": true,
+    "lo": true,
+    "hi": true
+   },
+   "max_abs_diff": 0.0
+  }
+ },
+ "results": {
+  "reserves": {
+   "dataset": "reserves",
+   "sites": 77,
+   "clusters": 20,
+   "starts": 1540,
+   "sites_class_differs_between_starts": 0,
+   "sites_class_differs_from_full_record_any_start": 0,
+   "sites_class_differs_from_full_record_all_starts": 0,
+   "starts_class_differs_from_full_record": 0,
+   "sites_listed_class_change": [],
+   "exceeding_full_record": 34,
+   "sum_w": 34.0,
+   "truth_excluding_visits": {
+    "FA_07": 0.06994047619047619,
+    "FI_07": 0.09479166666666666,
+    "FA_12": 0.3267857142857143,
+    "FI_12": 0.013020833333333336,
+    "BER_07": 0.08236607142857143,
+    "BER_12": 0.1699032738095238,
+    "dBER": 0.08753720238095238,
+    "dFA": 0.25684523809523807,
+    "dFI": -0.08177083333333332,
+    "dBER_ci": [
+     0.027900885113660887,
+     0.15532478632478625
+    ],
+    "undefined_draws": 0
+   },
+   "frozen_truth_same_draws": {
+    "FA_07": 0.06994047619047619,
+    "FI_07": 0.09479166666666666,
+    "FA_12": 0.3267857142857143,
+    "FI_12": 0.013020833333333336,
+    "BER_07": 0.08236607142857143,
+    "BER_12": 0.1699032738095238,
+    "dBER": 0.08753720238095238,
+    "dFA": 0.25684523809523807,
+    "dFI": -0.08177083333333332,
+    "dBER_ci": [
+     0.027900885113660887,
+     0.15532478632478625
+    ],
+    "undefined_draws": 0
+   },
+   "difference_from_frozen_primary": {
+    "d_dBER": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "undefined_draws": 0
+   },
+   "bootstrap": {
+    "B": 10000,
+    "seed": 20261213,
+    "clusters_resampled": "reserves"
+   }
+  },
+  "rivers": {
+   "dataset": "rivers",
+   "sites": 517,
+   "clusters": 43,
+   "starts": 10340,
+   "sites_class_differs_between_starts": 2,
+   "sites_class_differs_from_full_record_any_start": 2,
+   "sites_class_differs_from_full_record_all_starts": 0,
+   "starts_class_differs_from_full_record": 10,
+   "sites_listed_class_change": [
+    {
+     "cluster": "Massachusetts",
+     "site": "USGS-01104430",
+     "T_time": 0.09835210982073041,
+     "T_start_min": 0.0952937299661484,
+     "T_start_max": 0.10208830729245369,
+     "w": 0.15
+    },
+    {
+     "cluster": "Ohio",
+     "site": "USGS-03230427",
+     "T_time": 0.1002124820872659,
+     "T_start_min": 0.09594740356464122,
+     "T_start_max": 0.10334253296534805,
+     "w": 0.65
+    }
+   ],
+   "exceeding_full_record": 50,
+   "sum_w": 49.8,
+   "truth_excluding_visits": {
+    "FA_07": 0.16067837465564738,
+    "FI_07": 0.004399985752494933,
+    "FA_12": 0.44125491932310107,
+    "FI_12": 0.00012919896640826875,
+    "BER_07": 0.08253918020407115,
+    "BER_12": 0.22069205914475468,
+    "dBER": 0.1381528789406835,
+    "dFA": 0.2805765446674537,
+    "dFI": -0.004270786786086664,
+    "dBER_ci": [
+     0.07580288432497737,
+     0.206134494302617
+    ],
+    "undefined_draws": 0
+   },
+   "frozen_truth_same_draws": {
+    "FA_07": 0.11869047619047618,
+    "FI_07": 0.004399985752494933,
+    "FA_12": 0.412375283446712,
+    "FI_12": 0.00012919896640826875,
+    "BER_07": 0.06154523097148556,
+    "BER_12": 0.20625224120656013,
+    "dBER": 0.14470701023507457,
+    "dFA": 0.2936848072562358,
+    "dFI": -0.004270786786086664,
+    "dBER_ci": [
+     0.08021871045683807,
+     0.2158000729678686
+    ],
+    "undefined_draws": 0
+   },
+   "difference_from_frozen_primary": {
+    "d_dBER": -0.006554131294391058,
+    "ci": [
+     -0.02427037064825934,
+     0.0003314393939393978
+    ],
+    "undefined_draws": 0
+   },
+   "bootstrap": {
+    "B": 10000,
+    "seed": 20261213,
+    "clusters_resampled": "jurisdictions"
+   }
+  }
+ }
+}

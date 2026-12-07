@@ -1,0 +1,93 @@
+{
+ "status": "post hoc (audit round, 2026-12-03)",
+ "description": "primary listing analysis (4.0 mg/l, four-weekly, binomial 90%, Monday-Friday x 4 start weeks, 07:00 vs 12:00) on all 25 reserves outside the set-asides, 2021-2024; reserve-cluster bootstrap B = 10,000, seed 20261129 (first draw)",
+ "reserves_in_scope": [
+  "ace",
+  "apa",
+  "ctr",
+  "del",
+  "elk",
+  "gnd",
+  "grb",
+  "gtm",
+  "hee",
+  "hud",
+  "jac",
+  "job",
+  "kac",
+  "mar",
+  "niw",
+  "noc",
+  "pdb",
+  "rkb",
+  "sap",
+  "sfb",
+  "sos",
+  "tjr",
+  "wel",
+  "wkb",
+  "wqb"
+ ],
+ "reserves_without_accepted_file": [
+  "ctr"
+ ],
+ "reserves_without_eligible_site": [
+  "mar"
+ ],
+ "added_reserves": [
+  {
+   "network": "Jobos Bay",
+   "sites": 3,
+   "impaired": 2
+  },
+  {
+   "network": "North Carolina",
+   "sites": 2,
+   "impaired": 1
+  },
+  {
+   "network": "Sapelo Island",
+   "sites": 3,
+   "impaired": 3
+  }
+ ],
+ "BER_a": 0.14034586056644877,
+ "BER_b": 0.07092864923747277,
+ "dBER": 0.06941721132897599,
+ "dBER_lo": 0.019235119047619043,
+ "dBER_hi": 0.1268686179017061,
+ "FA_a": 0.26911764705882346,
+ "FA_b": 0.05759803921568628,
+ "dFA": 0.21151960784313717,
+ "dFA_lo": 0.11718605324074068,
+ "dFA_hi": 0.3159756944444444,
+ "FI_a": 0.011574074074074077,
+ "FI_b": 0.08425925925925926,
+ "dFI": -0.07268518518518519,
+ "dFI_lo": -0.1222222222222222,
+ "dFI_hi": -0.030392156862745094,
+ "flip": 0.10869565217391304,
+ "flip_lo": 0.043478260869565216,
+ "flip_hi": 0.18478260869565216,
+ "loo_min": 0.05094209558823529,
+ "loo_max": 0.08173253676470589,
+ "influential": "",
+ "site_windows": 85,
+ "impaired": 40,
+ "clusters": 23,
+ "Pins_a": 0.28,
+ "Pins_b": 0.28,
+ "listed_impaired_07": 0.6487745098039217,
+ "listed_impaired_12": 0.43725490196078426,
+ "not_assessable_impaired_07": 0.29362745098039217,
+ "not_assessable_impaired_12": 0.29362745098039217,
+ "sites": 85,
+ "reserves": 23,
+ "impaired_sites": 40,
+ "impaired_reserves": 17,
+ "median_mean_n_4wk_12": 13.0,
+ "FA07": 0.05759803921568628,
+ "FA12": 0.26911764705882346,
+ "FI07": 0.08425925925925926,
+ "FI12": 0.011574074074074077
+}

@@ -1,0 +1,22 @@
+{
+ "status": "post hoc (audit round, 2026-12-03)",
+ "source": "_work/figs/v4/data/fig1e_heatmap.npz",
+ "impaired_sites": 84,
+ "max_strictly_before_0900": 66,
+ "max_reached_before_and_after_0900": 4,
+ "sites_tied": [
+  "USGS-02326516",
+  "USGS-02264000",
+  "USGS-02266200",
+  "heew2wq"
+ ],
+ "tied_max_share": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "max_at_or_after_0900": 14,
+ "max_before_0900_including_ties": 70,
+ "check_peak_qh_lt_36": 70
+}

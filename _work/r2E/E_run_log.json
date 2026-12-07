@@ -1,0 +1,33 @@
+{
+ "constant_mismatches_vs_rules_table": [],
+ "swmp_support": {
+  "orig_site_days": 28108,
+  "full_site_days": 28016,
+  "share_removed": 0.003273089511882765
+ },
+ "swmp_windows": {
+  "sites": 77,
+  "clusters": 20,
+  "site_days": 27686
+ },
+ "md_support": {
+  "orig_site_days": 9759,
+  "full_site_days": 9730,
+  "share_removed": 0.002971615944256545
+ },
+ "md_windows": {
+  "sites": 19,
+  "clusters": 1,
+  "site_days": 8796
+ },
+ "ri_support": {
+  "orig_site_days": 4605,
+  "full_site_days": 4601,
+  "share_removed": 0.0008686210640608261
+ },
+ "ri_windows": {
+  "sites": 11,
+  "clusters": 1,
+  "site_days": 4601
+ }
+}

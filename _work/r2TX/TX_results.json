@@ -1,0 +1,140 @@
+{
+ "USGS-08437710": {
+  "role": "primary (co-located with TCEQ 13260)",
+  "replayed": true,
+  "eligible_days_grab": 1975,
+  "eligible_days_24h": 2379,
+  "hours": {
+   "07:00": {
+    "P_grab_min_lists_3": 0.999,
+    "se_grab_min_lists_3": 0.0007067531393633852,
+    "P_grab_screening_concern_5": 1.0,
+    "se_grab_screening_concern_5": 0.0,
+    "P_grab_min_lists_1": 0.6005,
+    "se_grab_min_lists_1": 0.010952163028370241,
+    "mean_below_3": 15.01,
+    "mean_below_5": 22.447,
+    "mean_below_1": 6.1775,
+    "mean_realised_n": 35.9815,
+    "k36": 6,
+    "c36": 5,
+    "se_mean_below_3": 0.0649350312168984,
+    "se_mean_below_5": 0.06353041442315947,
+    "se_mean_realised_n": 0.0030138707185866777
+   },
+   "12:00": {
+    "P_grab_min_lists_3": 0.0,
+    "se_grab_min_lists_3": 0.0,
+    "P_grab_screening_concern_5": 0.0265,
+    "se_grab_screening_concern_5": 0.0035915003828483716,
+    "P_grab_min_lists_1": 0.0,
+    "se_grab_min_lists_1": 0.0,
+    "mean_below_3": 0.796,
+    "mean_below_5": 1.6915,
+    "mean_below_1": 0.281,
+    "mean_realised_n": 35.9875,
+    "k36": 6,
+    "c36": 5,
+    "se_mean_below_3": 0.02002229872474965,
+    "se_mean_below_5": 0.027965244544813573,
+    "se_mean_realised_n": 0.0024849471787626834
+   },
+   "uniform": {
+    "P_grab_min_lists_3": 0.6455,
+    "se_grab_min_lists_3": 0.010696488909918058,
+    "P_grab_screening_concern_5": 0.994,
+    "se_grab_screening_concern_5": 0.0017268468374467964,
+    "P_grab_min_lists_1": 0.0495,
+    "se_grab_min_lists_1": 0.004850244839180801,
+    "mean_below_3": 6.4375,
+    "mean_below_5": 11.247,
+    "mean_below_1": 2.6965,
+    "mean_realised_n": 35.9905,
+    "k36": 6,
+    "c36": 5,
+    "se_mean_below_3": 0.051724119782589256,
+    "se_mean_below_5": 0.06379287001799312,
+    "se_mean_realised_n": 0.0021696148539100558
+   }
+  },
+  "24h": {
+   "draws": 2000,
+   "P_24h_min_lists_3": 0.9325,
+   "se_24h_min_3": 0.005609979946488223,
+   "P_24h_min_lists_1": 0.336,
+   "se_24h_min_1": 0.01056181802532121,
+   "P_24h_avg_lists_5": 0.1695,
+   "se_24h_avg_5": 0.008389569416841366,
+   "k10": 3
+  }
+ },
+ "USGS-08446500": {
+  "role": "secondary (TCEQ 13257 by metadata; 6.6 km; US 67 boundary)",
+  "replayed": true,
+  "eligible_days_grab": 2287,
+  "eligible_days_24h": 2370,
+  "hours": {
+   "07:00": {
+    "P_grab_min_lists_3": 1.0,
+    "se_grab_min_lists_3": 0.0,
+    "P_grab_screening_concern_5": 1.0,
+    "se_grab_screening_concern_5": 0.0,
+    "P_grab_min_lists_1": 0.3695,
+    "se_grab_min_lists_1": 0.010792815897623754,
+    "mean_below_3": 16.199,
+    "mean_below_5": 24.1925,
+    "mean_below_1": 4.953,
+    "mean_realised_n": 36.0,
+    "k36": 6,
+    "c36": 5,
+    "se_mean_below_3": 0.065458703935844,
+    "se_mean_below_5": 0.06279883535433543,
+    "se_mean_realised_n": 0.0
+   },
+   "12:00": {
+    "P_grab_min_lists_3": 0.0,
+    "se_grab_min_lists_3": 0.0,
+    "P_grab_screening_concern_5": 0.083,
+    "se_grab_screening_concern_5": 0.006168914004912048,
+    "P_grab_min_lists_1": 0.0,
+    "se_grab_min_lists_1": 0.0,
+    "mean_below_3": 0.3,
+    "mean_below_5": 2.3755,
+    "mean_below_1": 0.0,
+    "mean_realised_n": 36.0,
+    "k36": 6,
+    "c36": 5,
+    "se_mean_below_3": 0.012023821611412553,
+    "se_mean_below_5": 0.0325004309818655,
+    "se_mean_realised_n": 0.0
+   },
+   "uniform": {
+    "P_grab_min_lists_3": 0.351,
+    "se_grab_min_lists_3": 0.010672370870617268,
+    "P_grab_screening_concern_5": 0.9825,
+    "se_grab_screening_concern_5": 0.002932042803234629,
+    "P_grab_min_lists_1": 0.004,
+    "se_grab_min_lists_1": 0.001411382301150188,
+    "mean_below_3": 4.8975,
+    "mean_below_5": 9.5715,
+    "mean_below_1": 1.5065,
+    "mean_realised_n": 35.996,
+    "k36": 6,
+    "c36": 5,
+    "se_mean_below_3": 0.04440138079281042,
+    "se_mean_below_5": 0.056555664142270375,
+    "se_mean_realised_n": 0.0014117352790977227
+   }
+  },
+  "24h": {
+   "draws": 2000,
+   "P_24h_min_lists_3": 0.9815,
+   "se_24h_min_3": 0.003013117156700015,
+   "P_24h_min_lists_1": 0.4035,
+   "se_24h_min_1": 0.010970135596244926,
+   "P_24h_avg_lists_5": 0.037,
+   "se_24h_avg_5": 0.0042208411483968455,
+   "k10": 3
+  }
+ }
+}

@@ -1,0 +1,43 @@
+cohort,check,mismatches,rows
+SWMP reserves,E2 sustained(45 min) == readings.sustained,0,80100
+SWMP reserves,E2 low_bins == readings.low_bins,0,80100
+SWMP reserves,low_8 == (oxygen_8 < L),0,80100
+SWMP reserves,low_10 == (oxygen_10 < L),0,80100
+SWMP reserves,low_12 == (oxygen_12 < L),0,80100
+SWMP reserves,low_14 == (oxygen_14 < L),0,80100
+SWMP reserves,low_16 == (oxygen_16 < L),0,80100
+SWMP reserves,rebuilt n == scores.visits,0,240420
+SWMP reserves,rebuilt low == scores.low_count,0,240420
+SWMP reserves,rebuilt det_sustained == scores.detected_sustained_days,0,240420
+SWMP reserves,rebuilt sus_sustained == scores.sustained_visit_days,0,240420
+SWMP reserves,rebuilt min == scores.min_oxygen,0,240420
+SWMP reserves,"rebuilt min regret == A_cells_by_schedule (hours 8, 12)",0,24768
+SWMP reserves,"rebuilt count regret == A_cells_by_schedule (hours 8, 12)",0,24768
+Maryland 2020-24,E2 sustained(45 min) == readings.sustained,0,35068
+Maryland 2020-24,E2 low_bins == readings.low_bins,0,35068
+Maryland 2020-24,low_8 == (oxygen_8 < L),0,35068
+Maryland 2020-24,low_10 == (oxygen_10 < L),0,35068
+Maryland 2020-24,low_12 == (oxygen_12 < L),0,35068
+Maryland 2020-24,low_14 == (oxygen_14 < L),0,35068
+Maryland 2020-24,low_16 == (oxygen_16 < L),0,35068
+Maryland 2020-24,rebuilt n == scores.visits,0,92220
+Maryland 2020-24,rebuilt low == scores.low_count,0,92220
+Maryland 2020-24,rebuilt det_sustained == scores.detected_sustained_days,0,92220
+Maryland 2020-24,rebuilt sus_sustained == scores.sustained_visit_days,0,92220
+Maryland 2020-24,rebuilt min == scores.min_oxygen,0,92220
+Maryland 2020-24,"rebuilt min regret == A_cells_by_schedule (hours 8, 12)",0,2400
+Maryland 2020-24,"rebuilt count regret == A_cells_by_schedule (hours 8, 12)",0,2400
+Narragansett 2008-11,E2 sustained(45 min) == readings.sustained,0,9600
+Narragansett 2008-11,E2 low_bins == readings.low_bins,0,9600
+Narragansett 2008-11,low_8 == (oxygen_8 < L),0,9600
+Narragansett 2008-11,low_10 == (oxygen_10 < L),0,9600
+Narragansett 2008-11,low_12 == (oxygen_12 < L),0,9600
+Narragansett 2008-11,low_14 == (oxygen_14 < L),0,9600
+Narragansett 2008-11,low_16 == (oxygen_16 < L),0,9600
+Narragansett 2008-11,rebuilt n == scores.visits,0,33720
+Narragansett 2008-11,rebuilt low == scores.low_count,0,33720
+Narragansett 2008-11,rebuilt det_sustained == scores.detected_sustained_days,0,33720
+Narragansett 2008-11,rebuilt sus_sustained == scores.sustained_visit_days,0,33720
+Narragansett 2008-11,rebuilt min == scores.min_oxygen,0,33720
+Narragansett 2008-11,"rebuilt min regret == A_cells_by_schedule (hours 8, 12)",0,1800
+Narragansett 2008-11,"rebuilt count regret == A_cells_by_schedule (hours 8, 12)",0,1800

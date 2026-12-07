@@ -1,0 +1,439 @@
+{
+ "frame": "rivers",
+ "excluded_n4_below_10": {
+  "sites": 85,
+  "exceeding": 12,
+  "non_exceeding": 73
+ },
+ "sites_total": 356,
+ "no_deployment_by_D": {
+  "3": 0,
+  "7": 0,
+  "14": 0,
+  "28": 1,
+  "whole": 0
+ },
+ "sites_by_D": {
+  "3": 356,
+  "7": 356,
+  "14": 356,
+  "28": 355,
+  "whole": 356
+ },
+ "evaluability": {
+  "exceeding_sites": 30,
+  "exceeding_clusters": 13,
+  "non_exceeding_sites": 326,
+  "non_exceeding_clusters": 36,
+  "evaluable": true
+ },
+ "verdict": "A3",
+ "primary": {
+  "contrast": "primary: 12 + site-TR90 (D = 14) vs 12 + BINOM90",
+  "a": "site12_14",
+  "b": "12+BINOM90",
+  "sites": 356,
+  "clusters": 36,
+  "dBER": -0.022828524629305902,
+  "dBER_lo": -0.048136192843614714,
+  "dBER_hi": 0.006186843274636187,
+  "dBER_class": "NULL",
+  "dBER_undefined_draws": 0,
+  "dFA": -0.04759615384615379,
+  "dFA_lo": -0.09802135416666667,
+  "dFA_hi": 0.010559294871794802,
+  "dFA_class": "INCONCLUSIVE",
+  "dFA_undefined_draws": 0,
+  "dFI": 0.0019391045875420876,
+  "dFI_lo": 0.000664021164021164,
+  "dFI_hi": 0.0034639936380170748,
+  "dFI_class": "INCONCLUSIVE",
+  "dFI_undefined_draws": 0
+ },
+ "key_a": {
+  "reduced_both": false,
+  "reduced_one_without_raising_other": false,
+  "contrast": "key (a): 12 + site-TR90 (D = 14) vs 12 + RAW",
+  "a": "site12_14",
+  "b": "12+RAW",
+  "sites": 356,
+  "clusters": 36,
+  "dBER": 0.12914979098056215,
+  "dBER_lo": 0.06432697341266204,
+  "dBER_hi": 0.19900342111592115,
+  "dBER_class": "MATERIAL RISE",
+  "dBER_undefined_draws": 0,
+  "dFA": 0.2645833333333334,
+  "dFA_lo": 0.1345828598484849,
+  "dFA_hi": 0.4031953124999998,
+  "dFA_class": "MATERIAL RISE",
+  "dFA_undefined_draws": 0,
+  "dFI": -0.0062837513722090324,
+  "dFI_lo": -0.011354144713746525,
+  "dFI_hi": -0.0020020683626782434,
+  "dFI_class": "INCONCLUSIVE",
+  "dFI_undefined_draws": 0
+ },
+ "key_b": {
+  "beyond_frontier": false,
+  "frontier": [
+   "12+BINOM90",
+   "12+TR90",
+   "alt+RAW",
+   "alt+BINOM80",
+   "alt+BINOM90",
+   "alt+TR90",
+   "07+RAW",
+   "07+BINOM80",
+   "07+BINOM90"
+  ],
+  "dominated_by": [
+   "12+BINOM80",
+   "12+TR90",
+   "alt+BINOM90",
+   "alt+TR90",
+   "07+TR90"
+  ],
+  "nearest_FI_frontier_design": "alt+BINOM80",
+  "points": {
+   "12+RAW": {
+    "FA": 0.4083333333333333,
+    "FI": 0.008372792828437989,
+    "BER": 0.20835306308088566
+   },
+   "12+BINOM80": {
+    "FA": 0.6076923076923078,
+    "FI": 0.0005247608574221478,
+    "BER": 0.30410853427486495
+   },
+   "12+BINOM90": {
+    "FA": 0.7205128205128205,
+    "FI": 0.00014993686868686868,
+    "BER": 0.3603313786907537
+   },
+   "12+TR90": {
+    "FA": 0.5999999999999999,
+    "FI": 0.0006693519294325746,
+    "BER": 0.30033467596471625
+   },
+   "alt+RAW": {
+    "FA": 0.14807692307692305,
+    "FI": 0.01844372787333137,
+    "BER": 0.08326032547512721
+   },
+   "alt+BINOM80": {
+    "FA": 0.4091346153846154,
+    "FI": 0.002488407742944033,
+    "BER": 0.2058115115637797
+   },
+   "alt+BINOM90": {
+    "FA": 0.5368589743589743,
+    "FI": 0.000777304292929293,
+    "BER": 0.26881813932595183
+   },
+   "alt+TR90": {
+    "FA": 0.6067307692307693,
+    "FI": 0.0003104380498533724,
+    "BER": 0.30352060364031136
+   },
+   "07+RAW": {
+    "FA": 0.07724358974358976,
+    "FI": 0.029193474847036674,
+    "BER": 0.05321853229531322
+   },
+   "07+BINOM80": {
+    "FA": 0.2403846153846154,
+    "FI": 0.008338388202299494,
+    "BER": 0.12436150179345744
+   },
+   "07+BINOM90": {
+    "FA": 0.31346153846153846,
+    "FI": 0.003987418831168831,
+    "BER": 0.15872447864635364
+   },
+   "07+TR90": {
+    "FA": 0.6169871794871794,
+    "FI": 0.00110479797979798,
+    "BER": 0.3090459887334887
+   }
+  },
+  "site_point": {
+   "FA": 0.6729166666666667,
+   "FI": 0.0020890414562289563,
+   "BER": 0.3375028540614478
+  },
+  "contrast": "key (b): vs nearest-FI frontier design alt+BINOM80",
+  "a": "site12_14",
+  "b": "alt+BINOM80",
+  "sites": 356,
+  "clusters": 36,
+  "dBER": 0.13169134249766812,
+  "dBER_lo": 0.0892214637070106,
+  "dBER_hi": 0.17473017837558852,
+  "dBER_class": "MATERIAL RISE",
+  "dBER_undefined_draws": 0,
+  "dFA": 0.26378205128205134,
+  "dFA_lo": 0.1798074363425926,
+  "dFA_hi": 0.34916875,
+  "dFA_class": "MATERIAL RISE",
+  "dFA_undefined_draws": 0,
+  "dFI": -0.00039936628671507655,
+  "dFI_lo": -0.0040733788144259415,
+  "dFI_hi": 0.0021373588636945493,
+  "dFI_class": "NULL",
+  "dFI_undefined_draws": 0
+ },
+ "diagnostic": {
+  "short_works": false,
+  "whole_works": false,
+  "reading": "the hour-to-day relation was not stable between periods",
+  "contrast": "diagnostic: 12 + site-TR90 (whole calibration period) vs 12 + BINOM90",
+  "a": "site12_whole",
+  "b": "12+BINOM90",
+  "sites": 356,
+  "clusters": 36,
+  "dBER": -0.025345243074577806,
+  "dBER_lo": -0.07562291986687154,
+  "dBER_hi": 0.021086273157845822,
+  "dBER_class": "INCONCLUSIVE",
+  "dBER_undefined_draws": 0,
+  "dFA": -0.05128205128205132,
+  "dFA_lo": -0.15192307692307694,
+  "dFA_hi": 0.04166666666666674,
+  "dFA_class": "INCONCLUSIVE",
+  "dFA_undefined_draws": 0,
+  "dFI": 0.0005915651328957781,
+  "dFI_lo": 0.00010793418051482566,
+  "dFI_hi": 0.001204010693047991,
+  "dFI_class": "INCONCLUSIVE",
+  "dFI_undefined_draws": 0
+ },
+ "stability": {
+  "median_drift_12_D14": 0.0,
+  "median_drift_12_whole": 0.0,
+  "median_untranslated_drift_12": 0.0,
+  "median_drift_07_D14": 0.0,
+  "median_untranslated_drift_07": 0.0,
+  "held": "held",
+  "reading": "the translation did not make readings more representative than the untranslated criterion"
+ },
+ "fallback_share": {
+  "3": 0.9316011235955055,
+  "7": 0.9040730337078652,
+  "14": 0.8721910112359551,
+  "28": 0.8287323943661973,
+  "whole": 0.7078651685393258
+ },
+ "L_spread": {
+  "L07_3": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L07_7": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L07_14": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L07_28": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L07_whole": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L12_3": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L12_7": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L12_14": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L12_28": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  },
+  "L12_whole": {
+   "p25": 4.0,
+   "median": 4.0,
+   "p75": 4.0
+  }
+ },
+ "sites_in_grab_frame": 441,
+ "sites_with_calibration_days": 441,
+ "network_L": {
+  "Alabama": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Alaska": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Arkansas": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "California": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Colorado": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Connecticut": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Delaware": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "District of Columbia": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Florida": {
+   "7": 3.55,
+   "12": 4.1
+  },
+  "Georgia": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Illinois": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Indiana": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Iowa": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Kansas": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Kentucky": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Maine": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Maryland": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Massachusetts": {
+   "7": 3.5,
+   "12": 4.2
+  },
+  "Michigan": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Missouri": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Montana": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Nebraska": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "New Jersey": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "New York": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "North Carolina": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "North Dakota": {
+   "7": 3.7,
+   "12": 4.1
+  },
+  "Ohio": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Oklahoma": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Oregon": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Pennsylvania": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Puerto Rico": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "South Carolina": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Tennessee": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Texas": {
+   "7": 3.7,
+   "12": 4.1
+  },
+  "Utah": {
+   "7": 3.55,
+   "12": 4.1
+  },
+  "Virginia": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Washington": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "West Virginia": {
+   "7": 3.55,
+   "12": 4.2
+  },
+  "Wisconsin": {
+   "7": 3.55,
+   "12": 4.2
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "n0": 13,
+ "equivalent": 3.5384615384615383,
+ "equivalent_lo": 1.231,
+ "extra_visits": 33.0,
+ "extra_visits_at_lower_limit": 3.003000000000001,
+ "per_visit_k_low": 0.7,
+ "per_visit_k_high": 2.4,
+ "cost_k_low": 23.099999999999998,
+ "cost_k_high": 79.2,
+ "cost_k_low_at_lower_limit": 2.1021000000000005,
+ "cost_k_high_at_lower_limit": 7.207200000000002
+}

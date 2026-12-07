@@ -1,0 +1,404 @@
+{
+ "cadence": 4,
+ "w": 0.5,
+ "truth": "T_time",
+ "dropped": 2,
+ "B": 10000,
+ "selected": {
+  "FA": 0.015625000000000003,
+  "FI": 0.22552083333333334,
+  "loss": 0.12057291666666667
+ },
+ "comparators": {
+  "12+BINOM90": {
+   "FA": 0.4821428571428572,
+   "FI": 0.013020833333333336,
+   "loss": 0.24758184523809526
+  },
+  "12+RAW": {
+   "FA": 0.14077380952380952,
+   "FI": 0.08750000000000001,
+   "loss": 0.11413690476190477
+  },
+  "alt+RAW": {
+   "FA": 0.015625000000000003,
+   "FI": 0.22552083333333334,
+   "loss": 0.12057291666666667
+  },
+  "07+BINOM90": {
+   "FA": 0.22529761904761905,
+   "FI": 0.09479166666666666,
+   "loss": 0.16004464285714287
+  }
+ },
+ "folds": {
+  "Apalachicola Bay": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Ashepoo Combahee Edisto Basin": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Delaware": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Elkhorn Slough": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.05,
+   "grid_edge": false
+  },
+  "Grand Bay": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Great Bay": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Guana Tolomato Matanzas": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "He\u02bbeia": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Hudson River": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Jacques Cousteau": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Kachemak Bay": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "North Inlet-Winyah Bay": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Padilla Bay": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Rookery Bay": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "San Francisco Bay": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "South Slough": {
+   "design": "alt+RAW",
+   "L07": 3.05,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Tijuana River": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Waquoit Bay": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Weeks Bay": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.1,
+   "grid_edge": false
+  },
+  "Wells": {
+   "design": "alt+RAW",
+   "L07": 3.2,
+   "L12": 4.1,
+   "grid_edge": false
+  }
+ },
+ "boot_selection_share": {
+  "12+RAW": 0.029624373240589835,
+  "alt+RAW": 0.9054733739346065,
+  "07+BINOM80": 0.027713877993434135,
+  "07+RAW": 0.0040627266276249815,
+  "07+BINOM90": 0.005014075281310678,
+  "alt+BINOM80": 0.028041391464375114,
+  "alt+BINOM90": 7.018145805878087e-05
+ },
+ "boot_L07": {
+  "p2.5": 2.75,
+  "median": 3.2,
+  "p97.5": 3.4
+ },
+ "boot_L12": {
+  "p2.5": 4.0,
+  "median": 4.1,
+  "p97.5": 4.45
+ },
+ "boot_folds_at_grid_edge": 0,
+ "dL_vs_12+BINOM90": {
+  "delta": -0.1270089285714286,
+  "lo": -0.20639601400518345,
+  "hi": -0.04905817522321435,
+  "cls": "MATERIAL"
+ },
+ "dL_vs_12+RAW": {
+  "delta": 0.006436011904761896,
+  "lo": -0.03220536191239316,
+  "hi": 0.057362345579257304,
+  "cls": "NULL"
+ },
+ "dL_vs_alt+RAW": {
+  "delta": 0.0,
+  "lo": -0.015392227564102563,
+  "hi": 0.027852932338800655,
+  "cls": "NULL"
+ },
+ "dL_vs_07+BINOM90": {
+  "delta": -0.0394717261904762,
+  "lo": -0.11199247685185187,
+  "hi": 0.02205023871527776,
+  "cls": "INCONCLUSIVE"
+ },
+ "regret": 0.006436011904761896,
+ "frontier_dominated": [
+  "12+BINOM90",
+  "12+TR90",
+  "07+BINOM80",
+  "07+BINOM90"
+ ],
+ "test_by_design": {
+  "12+RAW": {
+   "FA": 0.14077380952380952,
+   "FI": 0.08750000000000001,
+   "loss": 0.11413690476190477
+  },
+  "12+BINOM80": {
+   "FA": 0.40029761904761907,
+   "FI": 0.020833333333333332,
+   "loss": 0.2105654761904762
+  },
+  "12+BINOM90": {
+   "FA": 0.4821428571428572,
+   "FI": 0.013020833333333336,
+   "loss": 0.24758184523809526
+  },
+  "12+TR90": {
+   "FA": 0.4288690476190476,
+   "FI": 0.019270833333333338,
+   "loss": 0.22406994047619047
+  },
+  "alt+RAW": {
+   "FA": 0.015625000000000003,
+   "FI": 0.22552083333333334,
+   "loss": 0.12057291666666667
+  },
+  "alt+BINOM80": {
+   "FA": 0.23005952380952382,
+   "FI": 0.059375,
+   "loss": 0.14471726190476192
+  },
+  "alt+BINOM90": {
+   "FA": 0.2846726190476191,
+   "FI": 0.035416666666666666,
+   "loss": 0.16004464285714287
+  },
+  "alt+TR90": {
+   "FA": 0.40654761904761905,
+   "FI": 0.0140625,
+   "loss": 0.2103050595238095
+  },
+  "07+RAW": {
+   "FA": 0.005952380952380952,
+   "FI": 0.3119791666666667,
+   "loss": 0.1589657738095238
+  },
+  "07+BINOM80": {
+   "FA": 0.1886904761904762,
+   "FI": 0.12473958333333333,
+   "loss": 0.15671502976190477
+  },
+  "07+BINOM90": {
+   "FA": 0.22529761904761905,
+   "FI": 0.09479166666666666,
+   "loss": 0.16004464285714287
+  },
+  "07+TR90": {
+   "FA": 0.46815476190476185,
+   "FI": 0.007291666666666667,
+   "loss": 0.23772321428571425
+  }
+ },
+ "temporal": {
+  "design": "alt+RAW",
+  "L07": 3.05,
+  "L12": 4.1,
+  "dL_vs_12_BINOM90": -0.1270089285714286,
+  "lo": -0.20678636955492424,
+  "hi": -0.051853783700980434
+ },
+ "per_reserve": [
+  {
+   "reserve": "Apalachicola Bay",
+   "design": "alt+RAW",
+   "dFA": -0.050000000000000044,
+   "dFI": 0.2875
+  },
+  {
+   "reserve": "Ashepoo Combahee Edisto Basin",
+   "design": "alt+RAW",
+   "dFA": -0.1875,
+   "dFI": NaN
+  },
+  {
+   "reserve": "Delaware",
+   "design": "alt+RAW",
+   "dFA": -0.40625,
+   "dFI": NaN
+  },
+  {
+   "reserve": "Elkhorn Slough",
+   "design": "alt+RAW",
+   "dFA": -0.85,
+   "dFI": 0.2375
+  },
+  {
+   "reserve": "Grand Bay",
+   "design": "alt+RAW",
+   "dFA": -0.3,
+   "dFI": 0.125
+  },
+  {
+   "reserve": "Great Bay",
+   "design": "alt+RAW",
+   "dFA": NaN,
+   "dFI": 0.1875
+  },
+  {
+   "reserve": "Guana Tolomato Matanzas",
+   "design": "alt+RAW",
+   "dFA": -0.09999999999999998,
+   "dFI": 0.15
+  },
+  {
+   "reserve": "He\u02bbeia",
+   "design": "alt+RAW",
+   "dFA": -0.19999999999999996,
+   "dFI": 0.25
+  },
+  {
+   "reserve": "Hudson River",
+   "design": "alt+RAW",
+   "dFA": -0.7,
+   "dFI": 0.15833333333333333
+  },
+  {
+   "reserve": "Jacques Cousteau",
+   "design": "alt+RAW",
+   "dFA": NaN,
+   "dFI": 0.00625
+  },
+  {
+   "reserve": "Kachemak Bay",
+   "design": "alt+RAW",
+   "dFA": NaN,
+   "dFI": 0.1
+  },
+  {
+   "reserve": "North Inlet-Winyah Bay",
+   "design": "alt+RAW",
+   "dFA": -0.4125,
+   "dFI": NaN
+  },
+  {
+   "reserve": "Padilla Bay",
+   "design": "alt+RAW",
+   "dFA": NaN,
+   "dFI": 0.0
+  },
+  {
+   "reserve": "Rookery Bay",
+   "design": "alt+RAW",
+   "dFA": -0.175,
+   "dFI": NaN
+  },
+  {
+   "reserve": "San Francisco Bay",
+   "design": "alt+RAW",
+   "dFA": -0.75,
+   "dFI": 0.11666666666666665
+  },
+  {
+   "reserve": "South Slough",
+   "design": "alt+RAW",
+   "dFA": NaN,
+   "dFI": 0.16874999999999998
+  },
+  {
+   "reserve": "Tijuana River",
+   "design": "alt+RAW",
+   "dFA": -0.9416666666666667,
+   "dFI": 0.675
+  },
+  {
+   "reserve": "Waquoit Bay",
+   "design": "alt+RAW",
+   "dFA": -0.825,
+   "dFI": 0.2125
+  },
+  {
+   "reserve": "Weeks Bay",
+   "design": "alt+RAW",
+   "dFA": -0.6333333333333334,
+   "dFI": 0.575
+  },
+  {
+   "reserve": "Wells",
+   "design": "alt+RAW",
+   "dFA": NaN,
+   "dFI": 0.15
+  }
+ ],
+ "loo_aggregation": {
+  "min": -0.1455288461538462,
+  "max": -0.11291132478632483
+ },
+ "verdict": "S2"
+}

@@ -1,0 +1,27 @@
+{
+ "label": "POST HOC",
+ "definition": "The design search's selected design (alternating 07:00/12:00 visits, 10% rule; selected in every split) against midday visits under the",
+ "sites": 77,
+ "reserves": 20,
+ "exceeding_sites": 34,
+ "neither_share": {
+  "sel_FA": 0.015625,
+  "sel_FI": 0.22552083333333334,
+  "mid_FA": 0.3267857142857143,
+  "mid_FI": 0.013020833333333336,
+  "dBER": -0.049330357142857134,
+  "lo": -0.1332269530408317,
+  "hi": 0.03462236559920021,
+  "undefined": 0
+ },
+ "not_listed": {
+  "sel_FA": 0.015625,
+  "sel_FI": 0.22552083333333334,
+  "mid_FA": 0.4821428571428572,
+  "mid_FI": 0.013020833333333336,
+  "dBER": -0.1270089285714286,
+  "lo": -0.20610158880471385,
+  "hi": -0.051343018110021815,
+  "undefined": 0
+ }
+}

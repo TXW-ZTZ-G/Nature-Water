@@ -1,0 +1,19 @@
+{
+ "rows": 84,
+ "rivers": 50,
+ "river_jurisdictions": 21,
+ "reserves_sites": 34,
+ "reserves": 14,
+ "max_gap_unweighted_vs_T_time": 0.003150235515280375,
+ "median_gap": 1.5493412803185835e-05,
+ "nan_cells": 0,
+ "min_days_present_any_cell": 135,
+ "peak_quarter_hour_median": {
+  "river": 6.75,
+  "estuary": 6.75
+ },
+ "peak_before_09": {
+  "river": 38,
+  "estuary": 32
+ }
+}

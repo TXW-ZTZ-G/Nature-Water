@@ -1,0 +1,6 @@
+{
+ "rule": "shortest D for which section 3 holds on 2021-2024",
+ "passing_D": [],
+ "chosen_D": null,
+ "note": "no D passes on 2021-2024: candidate (a) fails development"
+}

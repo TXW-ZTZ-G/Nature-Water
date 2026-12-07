@@ -1,0 +1,14 @@
+{
+ "status": "post hoc (audit round, 2026-12-03)",
+ "listing_sites": 77,
+ "with_2017_2020_calibration": 75,
+ "without_2017_2020_calibration": [
+  "heephwq",
+  "hudflwq"
+ ],
+ "excluded_mean_n_below_10": 16,
+ "after_exclusion": 59,
+ "without_admissible_14_day_deployment": 1,
+ "primary_sites": 58,
+ "primary_reserves": 17
+}

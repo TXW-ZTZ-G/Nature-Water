@@ -1,0 +1,6 @@
+{
+ "rule": "fewest sonde-days, ties lower BER on 2021-2024",
+ "passing": [],
+ "chosen": null,
+ "note": "no (b) setting passes on 2021-2024: candidates (b1) and (b2) fail development"
+}
